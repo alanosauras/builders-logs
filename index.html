@@ -17,9 +17,10 @@ article{display:grid;grid-template-columns:50px clamp(164px,17vw,182px) minmax(0
  .links{gap:10px;font-size:13px}
  .categories button{padding:5px 8px}
 }
-.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}</style>
+.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}.prop{display:inline-block;width:.9em;height:.9em;vertical-align:-.06em;color:#171717}.perf-legend{display:inline-flex;align-items:center;gap:.3em}.boat-title{display:flex;align-items:center;gap:4px}.boat-title h2{min-width:0}.boat-title .prop{flex:none}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="propeller" viewBox="0 0 32 32"><g fill="currentColor"><path id="blade" d="M14 14C16 10 14 7 12 4C11 2 14 1 18 1C24 1 27 5 25 9C23 12 19 14 17 16Z"/><use href="#blade" transform="rotate(120 16 16)"/><use href="#blade" transform="rotate(240 16 16)"/><circle cx="16" cy="16" r="4.5"/></g><circle cx="16" cy="16" r="2" fill="white"/></symbol></svg>
 <h1>B&amp;B Builder Logs</h1>
-<p class="intro">Explore boats built from B&amp;B plans and kits through builders’ photos, videos, and accounts from the workshop and the water. <a href="https://forms.gle/RQWB4Fr8MJyc5sxDA">Submit your finished boat</a>.</p>
+<p class="intro">Explore boats built from B&amp;B plans and kits through builders’ photos, videos, and accounts from the workshop and the water. <a href="https://forms.gle/RQWB4Fr8MJyc5sxDA">Submit your finished boat</a>. <span class="perf-legend"><svg class="prop" aria-hidden="true"><use href="#propeller"/></svg> Builder-reported performance</span></p>
 <nav class="categories" aria-label="Boat category"></nav><header><label for="design">Boat design</label><select id="design"><option value="">All designs</option></select><label><input type="checkbox" id="show-previews" checked> Show log previews</label><output id="count"></output></header>
 <main></main><dialog><h2></h2><p></p><form method="dialog"><button>Close</button></form></dialog>
 <script type="module">
@@ -95,14 +96,20 @@ function render(){
  for(const b of rows){
   const row=add(main,'article'),hull=add(row,'div');
   add(hull,'small','Hull');add(hull,'strong',!Number.isFinite(number(b))?'Unknown':'#'+b.hull);
-  const info=add(row,'div');add(info,'h2',b.design,'line').title=b.design;
+  const info=add(row,'div'),title=add(info,'div',null,'boat-title');
+  if(b.performance){
+   const icon=document.querySelector('.perf-legend svg').cloneNode(true);
+   icon.removeAttribute('aria-hidden');icon.setAttribute('role','img');icon.setAttribute('aria-label','Builder-reported performance');title.append(icon);
+  }
+  add(title,'h2',b.design,'line').title=b.design;
   if(b.name)add(info,'small',b.name,'line').title=b.name;
   if(b.location)add(info,'small',b.location,'location');
   const preview=previewSwitch.checked && previews[b.thread];
   const links=add(info,'div',null,'links');
   for(const [key,label] of [['thread','Build log'],['album','Album'],['video','Video']])if(!(preview && key==='thread') && /^https?:\/\//i.test(b[key]))add(links,'a',label).href=b[key];
   const notes=add(row,'div',null,'notes');
-  const description=preview ? [preview.summary,b.comments].filter(Boolean).join('\n\n') : b.comments;
+  const performanceNote=typeof b.performance==='string' ? 'Builder-reported performance: '+b.performance : '';
+  const description=[preview && preview.summary,performanceNote,b.comments].filter(Boolean).join('\n\n');
   if(description){
    const excerpt=add(notes,'p',null,'excerpt');
    if(preview){
