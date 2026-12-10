@@ -243,10 +243,33 @@ function updateReadMore(){
 }
 const lightbox=document.querySelector('#lightbox');
 const fullPhoto=lightbox.querySelector('img');
+let storeOrigin;
+function reportHeight(){
+ if(!storeOrigin)return;
+ const body=document.body, style=getComputedStyle(body);
+ const height=Math.ceil(body.getBoundingClientRect().height+parseFloat(style.marginTop)+parseFloat(style.marginBottom));
+ parent.postMessage({type:'builder-logs-size',height},storeOrigin);
+}
+window.addEventListener('message',event=>{
+ if(parent===window || event.source!==parent || event.data?.type!=='builder-logs-connect')return;
+ if(!['https://bandbyachtdesigns.com','https://www.bandbyachtdesigns.com'].includes(event.origin))return;
+ storeOrigin=event.origin;
+ reportHeight();
+});
+if(parent!==window){
+ new ResizeObserver(reportHeight).observe(document.body);
+ for(const origin of ['https://bandbyachtdesigns.com','https://www.bandbyachtdesigns.com']){
+  parent.postMessage({type:'builder-logs-ready'},origin);
+ }
+}
 main.addEventListener('click',event=>{
  const link=event.target.closest('.gallery a[href]');
  if(!link||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
  event.preventDefault();
+ if(storeOrigin){
+  parent.postMessage({type:'builder-logs-photo',url:link.href,alt:link.querySelector('img').alt},storeOrigin);
+  return;
+ }
  fullPhoto.alt=link.querySelector('img').alt;
  fullPhoto.src=link.href;
  lightbox.showModal();
