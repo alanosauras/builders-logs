@@ -174,13 +174,14 @@
     "video": null,
     "localPhotos": [
       "photos/7c0afe8362e2f3f8.webp",
-      "photos/5ff2ef2cdc169eea.webp"
+      "photos/5ff2ef2cdc169eea.webp",
+      "photos/birder-2-91-forum-3.webp"
     ],
     "category": "Paddle",
     "photoSlots": [
       "photos/7c0afe8362e2f3f8.webp",
       "photos/5ff2ef2cdc169eea.webp",
-      null
+      "photos/birder-2-91-forum-3.webp"
     ]
   },
   {
@@ -299,13 +300,14 @@
     "video": null,
     "localPhotos": [
       "photos/fe814a7ace3610c3.webp",
-      "photos/ba261add7915ce6f.webp"
+      "photos/ba261add7915ce6f.webp",
+      "photos/core-sound-17-401-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/fe814a7ace3610c3.webp",
       "photos/ba261add7915ce6f.webp",
-      null
+      "photos/core-sound-17-401-forum-3.webp"
     ]
   },
   {
@@ -401,12 +403,13 @@
     "video": "https://youtu.be/2f1jspk80BU",
     "localPhotos": [
       "photos/3891b9db081d049f.webp",
+      "photos/core-sound-17-204-forum-2.webp",
       "photos/589a22c580e57e92.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/3891b9db081d049f.webp",
-      false,
+      "photos/core-sound-17-204-forum-2.webp",
       "photos/589a22c580e57e92.webp"
     ]
   },
@@ -483,13 +486,15 @@
     "album": null,
     "video": null,
     "localPhotos": [
-      "photos/356329eb476dc05d.webp"
+      "photos/356329eb476dc05d.webp",
+      "photos/core-sound-17-102-forum-2.webp",
+      "photos/core-sound-17-102-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/356329eb476dc05d.webp",
-      null,
-      null
+      "photos/core-sound-17-102-forum-2.webp",
+      "photos/core-sound-17-102-forum-3.webp"
     ]
   },
   {
@@ -502,13 +507,15 @@
     "album": null,
     "video": null,
     "localPhotos": [
-      "photos/1bb1c3af1a3fc853.webp"
+      "photos/1bb1c3af1a3fc853.webp",
+      "photos/core-sound-17-mk3-14-forum-2.webp",
+      "photos/core-sound-17-mk3-14-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/1bb1c3af1a3fc853.webp",
-      null,
-      null
+      "photos/core-sound-17-mk3-14-forum-2.webp",
+      "photos/core-sound-17-mk3-14-forum-3.webp"
     ]
   },
   {
@@ -521,13 +528,15 @@
     "album": null,
     "video": null,
     "localPhotos": [
-      "photos/61d6636cfcb42db8.webp"
+      "photos/61d6636cfcb42db8.webp",
+      "photos/core-sound-17-mk3-9-forum-2.webp",
+      "photos/core-sound-17-mk3-9-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/61d6636cfcb42db8.webp",
-      null,
-      null
+      "photos/core-sound-17-mk3-9-forum-2.webp",
+      "photos/core-sound-17-mk3-9-forum-3.webp"
     ]
   },
   {
@@ -603,13 +612,15 @@
     "album": null,
     "video": null,
     "localPhotos": [
-      "photos/3a3ea984d1616f1a.webp"
+      "photos/3a3ea984d1616f1a.webp",
+      "photos/core-sound-17-mk3-1-forum-2.webp",
+      "photos/core-sound-17-mk3-1-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/3a3ea984d1616f1a.webp",
-      null,
-      null
+      "photos/core-sound-17-mk3-1-forum-2.webp",
+      "photos/core-sound-17-mk3-1-forum-3.webp"
     ]
   },
   {
@@ -740,13 +751,15 @@
     "album": null,
     "video": null,
     "localPhotos": [
-      "photos/9b70df0de63a8883.webp"
+      "photos/9b70df0de63a8883.webp",
+      "photos/core-sound-20-mk3-24-forum-2.webp",
+      "photos/core-sound-20-mk3-24-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/9b70df0de63a8883.webp",
-      null,
-      null
+      "photos/core-sound-20-mk3-24-forum-2.webp",
+      "photos/core-sound-20-mk3-24-forum-3.webp"
     ]
   },
   {
@@ -760,13 +773,14 @@
     "video": null,
     "localPhotos": [
       "photos/c3bf9d260eb44078.webp",
-      "photos/b99d4d1858fffc0a.webp"
+      "photos/b99d4d1858fffc0a.webp",
+      "photos/core-sound-20-mk3-23-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/c3bf9d260eb44078.webp",
       "photos/b99d4d1858fffc0a.webp",
-      null
+      "photos/core-sound-20-mk3-23-forum-3.webp"
     ]
   },
   {
@@ -800,13 +814,15 @@
     "album": null,
     "video": "https://youtu.be/Vo-CZPmOcS8",
     "localPhotos": [
-      "photos/d44d7b8e5222e36a.webp"
+      "photos/d44d7b8e5222e36a.webp",
+      "photos/core-sound-20-mk3-11-forum-2.webp",
+      "photos/core-sound-20-mk3-11-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/d44d7b8e5222e36a.webp",
-      null,
-      null
+      "photos/core-sound-20-mk3-11-forum-2.webp",
+      "photos/core-sound-20-mk3-11-forum-3.webp"
     ]
   },
   {
@@ -883,13 +899,14 @@
     "video": null,
     "localPhotos": [
       "photos/46bb1b6b027a134d.webp",
-      "photos/006925209b8f33be.webp"
+      "photos/006925209b8f33be.webp",
+      "photos/core-sound-20-mk3-2-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/46bb1b6b027a134d.webp",
       "photos/006925209b8f33be.webp",
-      null
+      "photos/core-sound-20-mk3-2-forum-3.webp"
     ]
   },
   {
@@ -1299,12 +1316,13 @@
     "video": null,
     "localPhotos": [
       "photos/25e076b980b2406c.webp",
+      "photos/marissa-63-forum-2.webp",
       "photos/5540ca5425a37d78.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
       "photos/25e076b980b2406c.webp",
-      false,
+      "photos/marissa-63-forum-2.webp",
       "photos/5540ca5425a37d78.webp"
     ]
   },
@@ -1445,13 +1463,14 @@
     "video": null,
     "localPhotos": [
       "photos/8a485c0b2df4e318.webp",
-      "photos/ede9efebfa52607a.webp"
+      "photos/ede9efebfa52607a.webp",
+      "photos/ocracoke-20-unkn2-forum-3.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
       "photos/8a485c0b2df4e318.webp",
       "photos/ede9efebfa52607a.webp",
-      false
+      "photos/ocracoke-20-unkn2-forum-3.webp"
     ]
   },
   {
@@ -1631,12 +1650,16 @@
     "thread": "https://messing-about.com/forums/topic/8258-ocracoke-24/#comments",
     "album": null,
     "video": "https://www.youtube.com/watch?v=CcOj7s1smBU",
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/ocracoke-24-rogue-forum-1.webp",
+      "photos/ocracoke-24-rogue-forum-2.webp",
+      "photos/ocracoke-24-rogue-forum-3.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      null,
-      null
+      "photos/ocracoke-24-rogue-forum-1.webp",
+      "photos/ocracoke-24-rogue-forum-2.webp",
+      "photos/ocracoke-24-rogue-forum-3.webp"
     ]
   },
   {
@@ -1649,13 +1672,15 @@
     "album": null,
     "video": null,
     "localPhotos": [
-      "photos/8162b94097514e84.webp"
+      "photos/8162b94097514e84.webp",
+      "photos/ocracoke-24-13-forum-2.webp",
+      "photos/ocracoke-24-13-forum-3.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
       "photos/8162b94097514e84.webp",
-      null,
-      null
+      "photos/ocracoke-24-13-forum-2.webp",
+      "photos/ocracoke-24-13-forum-3.webp"
     ]
   },
   {
@@ -1668,13 +1693,15 @@
     "album": null,
     "video": null,
     "localPhotos": [
-      "photos/a8f3d0c93f9ad576.webp"
+      "photos/a8f3d0c93f9ad576.webp",
+      "photos/ocracoke-24-7-forum-2.webp",
+      "photos/ocracoke-24-7-forum-3.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
       "photos/a8f3d0c93f9ad576.webp",
-      null,
-      null
+      "photos/ocracoke-24-7-forum-2.webp",
+      "photos/ocracoke-24-7-forum-3.webp"
     ]
   },
   {
@@ -1811,13 +1838,15 @@
     "album": "https://photos.google.com/share/AF1QipPCGuGQURQmEFe_LzFGl0_Eto-XrH3X7cb7ItH04JGOYeaRiR5xPg_MdLT-SrYu8Q?key=V0M3NVJOVGZTRUpNYmRoOHp0MXM2b3QycGlJS21R",
     "video": null,
     "localPhotos": [
-      "photos/f895dc2db70b1ab9.webp"
+      "photos/f895dc2db70b1ab9.webp",
+      "photos/ocracoke-256-2-forum-2.webp",
+      "photos/ocracoke-256-2-forum-3.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
       "photos/f895dc2db70b1ab9.webp",
-      false,
-      null
+      "photos/ocracoke-256-2-forum-2.webp",
+      "photos/ocracoke-256-2-forum-3.webp"
     ]
   },
   {
@@ -1830,13 +1859,15 @@
     "album": null,
     "video": null,
     "localPhotos": [
-      "photos/b8b728552dba1c93.webp"
+      "photos/b8b728552dba1c93.webp",
+      "photos/outer-banks-20-unkn1-forum-2.webp",
+      "photos/outer-banks-20-unkn1-forum-3.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
       "photos/b8b728552dba1c93.webp",
-      null,
-      null
+      "photos/outer-banks-20-unkn1-forum-2.webp",
+      "photos/outer-banks-20-unkn1-forum-3.webp"
     ]
   },
   {
@@ -1913,13 +1944,14 @@
     "video": null,
     "localPhotos": [
       "photos/195c10c27b6fcbc1.webp",
-      "photos/7d27f0d485004318.webp"
+      "photos/7d27f0d485004318.webp",
+      "photos/outer-banks-20-47-forum-3.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
       "photos/195c10c27b6fcbc1.webp",
       "photos/7d27f0d485004318.webp",
-      null
+      "photos/outer-banks-20-47-forum-3.webp"
     ]
   },
   {
@@ -1953,13 +1985,15 @@
     "album": null,
     "video": null,
     "localPhotos": [
-      "photos/19f602d679a78925.webp"
+      "photos/19f602d679a78925.webp",
+      "photos/outer-banks-20-26-forum-2.webp",
+      "photos/outer-banks-20-26-forum-3.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
       "photos/19f602d679a78925.webp",
-      null,
-      null
+      "photos/outer-banks-20-26-forum-2.webp",
+      "photos/outer-banks-20-26-forum-3.webp"
     ]
   },
   {
@@ -1972,12 +2006,13 @@
     "album": null,
     "video": null,
     "localPhotos": [
+      "photos/outer-banks-20-12-forum-1.webp",
       "photos/2bb54c5cc0097048.webp",
       "photos/34675b0970ca7d76.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
+      "photos/outer-banks-20-12-forum-1.webp",
       "photos/2bb54c5cc0097048.webp",
       "photos/34675b0970ca7d76.webp"
     ]
@@ -2034,13 +2069,15 @@
     "album": null,
     "video": null,
     "localPhotos": [
-      "photos/beda6dd014a8bb5b.webp"
+      "photos/beda6dd014a8bb5b.webp",
+      "photos/outer-banks-24-2-forum-2.webp",
+      "photos/outer-banks-24-2-forum-3.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
       "photos/beda6dd014a8bb5b.webp",
-      null,
-      null
+      "photos/outer-banks-24-2-forum-2.webp",
+      "photos/outer-banks-24-2-forum-3.webp"
     ]
   },
   {
@@ -2075,13 +2112,14 @@
     "video": null,
     "localPhotos": [
       "photos/6c8e1da4b17b615e.webp",
-      "photos/1b6e9fe157f58dc7.webp"
+      "photos/1b6e9fe157f58dc7.webp",
+      "photos/paw-cats-8-799-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/6c8e1da4b17b615e.webp",
       "photos/1b6e9fe157f58dc7.webp",
-      null
+      "photos/paw-cats-8-799-forum-3.webp"
     ]
   },
   {
@@ -2301,13 +2339,15 @@
     "album": null,
     "video": "https://youtu.be/uutQ1r6CDFs",
     "localPhotos": [
-      "photos/6058cecb8298b227.webp"
+      "photos/6058cecb8298b227.webp",
+      "photos/spindrift-10-1385-forum-2.webp",
+      "photos/spindrift-10-1385-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/6058cecb8298b227.webp",
-      null,
-      null
+      "photos/spindrift-10-1385-forum-2.webp",
+      "photos/spindrift-10-1385-forum-3.webp"
     ]
   },
   {
@@ -2320,13 +2360,15 @@
     "album": null,
     "video": null,
     "localPhotos": [
-      "photos/c18a3ce7409bcc87.webp"
+      "photos/c18a3ce7409bcc87.webp",
+      "photos/spindrift-10-1329-forum-2.webp",
+      "photos/spindrift-10-1329-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/c18a3ce7409bcc87.webp",
-      null,
-      null
+      "photos/spindrift-10-1329-forum-2.webp",
+      "photos/spindrift-10-1329-forum-3.webp"
     ]
   },
   {
@@ -2555,13 +2597,14 @@
     "video": null,
     "localPhotos": [
       "photos/c57b4195898d2810.webp",
-      "photos/bbf715286cabd5a5.webp"
+      "photos/bbf715286cabd5a5.webp",
+      "photos/spindrift-11n-unkn1-forum-3.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/c57b4195898d2810.webp",
       "photos/bbf715286cabd5a5.webp",
-      null
+      "photos/spindrift-11n-unkn1-forum-3.webp"
     ]
   },
   {
@@ -2667,12 +2710,14 @@
     "album": "https://lille-oe.de/2024-02-02/",
     "video": null,
     "localPhotos": [
+      "photos/spindrift-9n-1579-forum-1.webp",
+      "photos/spindrift-9n-1579-forum-2.webp",
       "photos/66846c1e07aeefe8.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
+      "photos/spindrift-9n-1579-forum-1.webp",
+      "photos/spindrift-9n-1579-forum-2.webp",
       "photos/66846c1e07aeefe8.webp"
     ]
   },
