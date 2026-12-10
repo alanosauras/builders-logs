@@ -2,6 +2,7 @@
 <html lang="en">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>B&amp;B Builder Logs</title>
+<base target="_blank">
 <style>
 *{box-sizing:border-box}body{background:white;color:#252e35;font:15px/1.45 Arial,sans-serif;margin:32px auto;padding:0 20px;max-width:1120px}h1{font:600 30px Georgia,serif;margin:0 0 6px}.intro{margin:0 0 16px}
 header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-bottom:16px;border-bottom:2px solid #657782}select,button{font:inherit}select{background:white;border:1px solid #aab3ba;border-radius:3px;padding:6px}output{margin-left:auto;color:#59636b}
@@ -29,9 +30,11 @@ article{display:grid;grid-template-columns:50px clamp(164px,17vw,182px) minmax(0
 }
 @media(max-width:679px){
  body{margin:16px auto;padding:0 12px}
- article{grid-template-columns:minmax(0,1fr);grid-template-areas:"info" "photos" "notes";grid-template-rows:auto auto minmax(0,1fr);height:auto;min-height:250px;align-items:start;gap:5px 8px;padding:9px 0}
+ article{grid-template-columns:minmax(0,1fr);grid-template-areas:"info" "photos" "notes";grid-template-rows:auto auto auto;height:auto;align-items:start;gap:5px 8px;padding:9px 0}
  article>div:first-child{display:none}
  article>div:nth-child(2){grid-area:info}
+ article:has(.notes:empty){grid-template-areas:"info" "photos";grid-template-rows:auto auto}
+ .notes:empty{display:none}
  .notes{grid-area:notes}
  .gallery{grid-area:photos;width:100%;max-width:440px}
  .gallery img,.gallery .missing,.gallery .unused{height:78px}
@@ -56,9 +59,10 @@ function add(parent,tag,text,style){const el=document.createElement(tag);if(text
 const previewsRequest=fetch('log-previews.json',{cache:'no-cache'})
  .then(response=>response.json()).catch(()=>({}));
 function number(build){return /^\d+$/.test(build.hull)?Number(build.hull):-Infinity}
-const [builds, updates, additionalBuilds] = await Promise.all(
+const [importedBuilds, updates, additionalBuilds] = await Promise.all(
  ['builds.json','spindrift-updates.json','additional-builds.json'].map(path => fetch(path,{cache:"no-cache"}).then(response => response.json()))
 );
+const builds = importedBuilds.filter(build => build.published !== false);
 for (const entry of [...updates.additions, ...additionalBuilds]) {
  if (!builds.some(build => build.design === entry.design && build.hull === entry.hull)) builds.push(entry);
 }

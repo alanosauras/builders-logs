@@ -147,9 +147,21 @@
     "location": null,
     "comments": "Fred Schultz built the hull. B&B painted and rigged it in 2018. Brooks Hall sailed it to a 2023 Everglades Challenge finish in 2 days, 21 hours and 22 minutes.",
     "category": "Sailboats",
-    "localPhotos": [],
-    "photoSlots": [],
-    "imageCaptions": [],
+    "localPhotos": [
+      "photos/cs385-0.webp",
+      "photos/cs385-10.webp",
+      "photos/cs385-25.webp"
+    ],
+    "photoSlots": [
+      "photos/cs385-0.webp",
+      "photos/cs385-10.webp",
+      "photos/cs385-25.webp"
+    ],
+    "imageCaptions": [
+      "B&B shop · hull before finish",
+      "B&B shop · cockpit fitting",
+      "B&B shop · rigged and afloat"
+    ],
     "resources": [
       {
         "label": "Race report",
@@ -157,7 +169,7 @@
       },
       {
         "label": "Shop album",
-        "url": "https://photos.app.goo.gl/Zwp4MyeBtXDxw3mM6"
+        "url": "https://photos.google.com/share/AF1QipMGh2Ydeij_SvGBphBM3a96_DbDGSZwYTTuzehUZxmBRzFRBKzbfi9kcfye6j0MTw?key=Skc4ZjN1ajBpMi14eWQtazdHYkN1c2UzbG4xSnFR"
       }
     ]
   },
