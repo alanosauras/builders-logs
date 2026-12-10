@@ -67,7 +67,7 @@
     "category": "Sailboats",
     "hull": "1737",
     "name": null,
-    "location": null,
+    "location": "Panama City, FL, USA",
     "comments": "A father and son built their first boat together over nearly two years. Their illustrated construction diary follows the project from kit parts to the rigged dinghy.",
     "thread": "https://boatbuildlog.com/builds/spindrift-10-a-first-boat-build/",
     "album": null,
@@ -81,6 +81,499 @@
       "photos/spindrift-10-1737-1-verified.webp",
       "photos/spindrift-10-1737-2-verified.webp",
       "photos/spindrift-10-1737-3-verified.webp"
+    ],
+    "resources": [
+      {
+        "label": "Completion announcement",
+        "url": "https://messing-about.com/forums/threads/spindrift-10-1737-completed.18614/"
+      }
+    ]
+  },
+  {
+    "design": "Spindrift 10N",
+    "hull": "1620",
+    "name": null,
+    "location": "Loveland, CO, USA",
+    "comments": "A seven-part kit build follows this nesting dinghy through sailmaking, assembly of the three-section mast, fitting the sail track and a test sail.",
+    "category": "Sailboats",
+    "localPhotos": [
+      "review-photos/item-1-10.webp",
+      "review-photos/item-1-11.webp"
+    ],
+    "photoSlots": [
+      "review-photos/item-1-10.webp",
+      "review-photos/item-1-11.webp"
+    ],
+    "imageCaptions": [
+      "Video thumbnail · Test sail",
+      "Video thumbnail · Start the series"
+    ],
+    "resources": [
+      {
+        "label": "Test sail",
+        "url": "https://www.youtube.com/watch?v=C1qlzXrye6o"
+      },
+      {
+        "label": "Start the series",
+        "url": "https://www.youtube.com/watch?v=Q7UnFk-sg9E"
+      }
+    ]
+  },
+  {
+    "design": "Core Sound 20",
+    "hull": "36",
+    "name": "Gavia",
+    "location": "Grand Traverse Bay, Michigan, USA",
+    "comments": "Built by Terry Dunn in 2002–03, Gavia later underwent a restoration. Her new owner documented the work and subsequent family sailing on Grand Traverse Bay.",
+    "category": "Sailboats",
+    "localPhotos": [],
+    "photoSlots": [],
+    "imageCaptions": [],
+    "resources": [
+      {
+        "label": "Restoration diary",
+        "url": "https://messing-about.com/forums/threads/cs-20-mk1-36-gavia-restoration.14177/"
+      },
+      {
+        "label": "Family sailing log",
+        "url": "https://messing-about.com/forums/threads/gavia-sail-log.16850/"
+      }
+    ]
+  },
+  {
+    "design": "Core Sound 17",
+    "hull": "385",
+    "name": null,
+    "location": null,
+    "comments": "Fred Schultz built the hull. B&B painted and rigged it in 2018. Brooks Hall sailed it to a 2023 Everglades Challenge finish in 2 days, 21 hours and 22 minutes.",
+    "category": "Sailboats",
+    "localPhotos": [],
+    "photoSlots": [],
+    "imageCaptions": [],
+    "resources": [
+      {
+        "label": "Race report",
+        "url": "https://bandbyachtdesigns.substack.com/p/b-and-b-boats-prep-for-the-2025-everglades"
+      },
+      {
+        "label": "Shop album",
+        "url": "https://photos.app.goo.gl/Zwp4MyeBtXDxw3mM6"
+      }
+    ]
+  },
+  {
+    "design": "Core Sound 17 Mk3",
+    "hull": "10",
+    "name": null,
+    "location": null,
+    "comments": "Michael Collins bought the boat from Aaron Pufal, and B&B finished her at the shop. Michael and Brian Collins are pictured sailing hull #10 in the 2020 Everglades Challenge.",
+    "category": "Sailboats",
+    "localPhotos": [],
+    "photoSlots": [],
+    "imageCaptions": [],
+    "resources": [
+      {
+        "label": "Race photo and report",
+        "url": "https://bandbyachtdesigns.substack.com/p/b-and-b-boats-prep-for-the-2025-everglades"
+      },
+      {
+        "label": "Design page",
+        "url": "https://bandbyachtdesigns.com/cs17mk3"
+      }
+    ]
+  },
+  {
+    "design": "Core Sound 17 Mk3",
+    "hull": "26",
+    "name": "Nyatne",
+    "location": "Victoria, Australia",
+    "comments": "Peter Batchelor’s video archive follows construction and rigging through to sailing off Werribee and Half Moon Bay, with a follow-up after six months.",
+    "category": "Sailboats",
+    "localPhotos": [
+      "review-photos/extra-5-0.webp",
+      "review-photos/item-5-3.webp",
+      "review-photos/item-5-2.webp"
+    ],
+    "photoSlots": [
+      "review-photos/extra-5-0.webp",
+      "review-photos/item-5-3.webp",
+      "review-photos/item-5-2.webp"
+    ],
+    "imageCaptions": [
+      "Peter Batchelor · bringing the CNC-cut kit home",
+      "Peter Batchelor · building frame",
+      "Kelvin Gedye · Nyatne"
+    ],
+    "resources": [
+      {
+        "label": "Build and sailing videos",
+        "url": "https://batchelors.net/boats/core-sound-17-mk3"
+      },
+      {
+        "label": "Boat profile",
+        "url": "https://www.woodenboat.asn.au/members-boats?catid=75&id=1288%3Anyatne-a-core-sound-17-mk3&view=article"
+      }
+    ]
+  },
+  {
+    "design": "Ocracoke 20 B",
+    "hull": "137",
+    "name": null,
+    "location": "Turkey",
+    "comments": "Koray Gömeç discusses his finished Ocracoke 20-B in an interview with B&B. The construction feature shows how the hull was built.",
+    "category": "Powerboats",
+    "localPhotos": [
+      "review-photos/item-6-12.webp"
+    ],
+    "photoSlots": [
+      "review-photos/item-6-12.webp"
+    ],
+    "imageCaptions": [
+      "Video thumbnail · Builder interview"
+    ],
+    "resources": [
+      {
+        "label": "Builder interview",
+        "url": "https://www.youtube.com/watch?v=qob7tPFzpYw"
+      },
+      {
+        "label": "Construction feature",
+        "url": "https://wessexresins.co.uk/2023/07/21/ocracoke-20-b/"
+      }
+    ]
+  },
+  {
+    "design": "Lapwing",
+    "hull": "1",
+    "name": "Lapwing",
+    "location": null,
+    "comments": "Tom Lathrop built the original Lapwing and later passed her on to his son, who sailed her on the Maine coast.",
+    "category": "Sailboats",
+    "localPhotos": [
+      "review-photos/item-7-13.webp"
+    ],
+    "photoSlots": [
+      "review-photos/item-7-13.webp"
+    ],
+    "imageCaptions": [
+      "Video thumbnail · Video"
+    ],
+    "resources": [
+      {
+        "label": "Owner’s account",
+        "url": "https://messing-about.com/forums/topic/10583-freely-rotating-masts-within-tabernacles-for-cs-17-mk-3/"
+      },
+      {
+        "label": "Video",
+        "url": "https://www.youtube.com/watch?v=d65fp7ZwU8Q"
+      }
+    ]
+  },
+  {
+    "design": "Spindrift 12",
+    "hull": "91",
+    "name": null,
+    "location": "Castine, ME, USA",
+    "comments": "Meredithe Stuart-Smith built the hull at the WoodenBoat School. Joe Thompson finished the boat, pictured sailing at Castine.",
+    "category": "Sailboats",
+    "localPhotos": [],
+    "photoSlots": [],
+    "imageCaptions": [],
+    "resources": [
+      {
+        "label": "Small Boats feature",
+        "url": "https://smallboatsmonthly.com/article/spindrift-12/"
+      }
+    ]
+  },
+  {
+    "design": "EC22",
+    "hull": "1",
+    "name": "Southern Skimmer",
+    "location": null,
+    "comments": "Graham Byrnes sailed Southern Skimmer to a 2007 Everglades Challenge finish in 2 days, 8 hours and 56 minutes.",
+    "category": "Sailboats",
+    "localPhotos": [
+      "review-photos/item-9-4.webp"
+    ],
+    "photoSlots": [
+      "review-photos/item-9-4.webp"
+    ],
+    "imageCaptions": [
+      "B&B Yacht Designs · 2007 Everglades Challenge"
+    ],
+    "resources": [
+      {
+        "label": "Race history",
+        "url": "https://bandbyachtdesigns.com/watertribe"
+      },
+      {
+        "label": "Design history",
+        "url": "https://bandbyachtdesigns.com/mark3design"
+      }
+    ]
+  },
+  {
+    "design": "Core Sound 15",
+    "hull": "153",
+    "name": "Amazing Grace",
+    "location": null,
+    "comments": "Alan Stewart built this Core Sound 15 for a customer. The 2014 Messabout video shows her sailing in company.",
+    "category": "Sailboats",
+    "localPhotos": [
+      "review-photos/item-10-14.webp"
+    ],
+    "photoSlots": [
+      "review-photos/item-10-14.webp"
+    ],
+    "imageCaptions": [
+      "Video thumbnail · Messabout video"
+    ],
+    "resources": [
+      {
+        "label": "Messabout account",
+        "url": "https://sailnaway.blogspot.com/2014/10/"
+      },
+      {
+        "label": "Messabout video",
+        "url": "https://www.youtube.com/watch?v=ifT5UmeUd0M"
+      }
+    ]
+  },
+  {
+    "design": "Amanda",
+    "hull": "1",
+    "name": "Mandy",
+    "location": null,
+    "comments": "The blue B&B demonstration boat is pictured under sail. Alan found her well balanced and close-winded.",
+    "category": "Sailboats",
+    "localPhotos": [
+      "review-photos/item-11-6.webp"
+    ],
+    "photoSlots": [
+      "review-photos/item-11-6.webp"
+    ],
+    "imageCaptions": [
+      "B&B Yacht Designs · Mandy under sail"
+    ],
+    "resources": [
+      {
+        "label": "B&B photos and sailing notes",
+        "url": "https://bandbyachtdesigns.com/amanda"
+      }
+    ]
+  },
+  {
+    "design": "Amanda",
+    "hull": "unkn12",
+    "name": "Sase-Amanda",
+    "location": "Mystic, CT, USA",
+    "comments": "The green Amanda built at Mystic in 2011 carries twin electric motors and solar panels.",
+    "category": "Sailboats",
+    "localPhotos": [
+      "review-photos/item-12-7.webp"
+    ],
+    "photoSlots": [
+      "review-photos/item-12-7.webp"
+    ],
+    "imageCaptions": [
+      "B&B Yacht Designs · Sase-Amanda"
+    ],
+    "resources": [
+      {
+        "label": "B&B photos and description",
+        "url": "https://bandbyachtdesigns.com/amanda"
+      }
+    ]
+  },
+  {
+    "design": "Core Sound 17",
+    "hull": "366",
+    "name": "Half Fast",
+    "location": null,
+    "comments": "Built by Matt Pinkley, Half Fast finished second in the 2017 North Carolina Challenge. The crew’s video follows the race.",
+    "category": "Sailboats",
+    "localPhotos": [
+      "review-photos/item-13-15.webp"
+    ],
+    "photoSlots": [
+      "review-photos/item-13-15.webp"
+    ],
+    "imageCaptions": [
+      "Video thumbnail · Crew video"
+    ],
+    "resources": [
+      {
+        "label": "Race report",
+        "url": "https://bandbyachtdesigns.substack.com/p/start-of-the-north-carolina-challenge"
+      },
+      {
+        "label": "Crew video",
+        "url": "https://youtu.be/UtrvJI-zUK8"
+      }
+    ]
+  },
+  {
+    "design": "Core Sound 17",
+    "hull": "121",
+    "name": "Southbound",
+    "location": null,
+    "comments": "Ken Potts built Southbound, later purchased by Alan Stewart. Alan and Taylor sailed her to first place in the 2017 North Carolina Challenge.",
+    "category": "Sailboats",
+    "localPhotos": [],
+    "photoSlots": [],
+    "imageCaptions": [],
+    "finishedWeight": "The shop weighed the bare boat at 445 lb without masts, sails, sprits, rudder or anchor. The all-up weight was estimated at 500 lb.",
+    "resources": [
+      {
+        "label": "Race report",
+        "url": "https://bandbyachtdesigns.substack.com/p/start-of-the-north-carolina-challenge"
+      },
+      {
+        "label": "Sailing account",
+        "url": "https://sailnaway.blogspot.com/2012/"
+      },
+      {
+        "label": "Shop weigh-in",
+        "url": "https://sailnaway.blogspot.com/2014/08/"
+      },
+      {
+        "label": "B&B boat tour page",
+        "url": "https://bandbyachtdesigns.com/core-sound-17/"
+      }
+    ]
+  },
+  {
+    "design": "Core Sound 17",
+    "hull": "34",
+    "name": "Green Heron",
+    "location": null,
+    "comments": "Graham Byrnes sailed Green Heron to victory in the 2006 Everglades Challenge.",
+    "category": "Sailboats",
+    "localPhotos": [
+      "review-photos/item-15-5.webp"
+    ],
+    "photoSlots": [
+      "review-photos/item-15-5.webp"
+    ],
+    "imageCaptions": [
+      "B&B Yacht Designs · 2006 Everglades Challenge"
+    ],
+    "resources": [
+      {
+        "label": "Race history",
+        "url": "https://bandbyachtdesigns.com/watertribe"
+      }
+    ]
+  },
+  {
+    "design": "Core Sound 20 Mk3",
+    "hull": "16",
+    "name": "Dawn Patrol 2",
+    "location": "Chapel Hill, NC, USA",
+    "comments": "The Stewart family sailed Dawn Patrol 2 in the 2026 Everglades Challenge and on Lake Erie.",
+    "category": "Sailboats",
+    "localPhotos": [],
+    "photoSlots": [],
+    "imageCaptions": [],
+    "resources": [
+      {
+        "label": "Lake Erie account",
+        "url": "https://bandbyachtdesigns.substack.com/p/launching-yacht-dog"
+      },
+      {
+        "label": "Everglades Challenge",
+        "url": "https://bandbyachtdesigns.substack.com/p/everglades-challenge-2026-live"
+      }
+    ]
+  },
+  {
+    "design": "Ocracoke 20",
+    "hull": "unkn17",
+    "name": null,
+    "location": null,
+    "comments": "Bill Hill’s Ocracoke 20 runs at the 2017 Messabout with a Yamaha 115 and a 13 × 19 propeller. A second video shows the boat on the Pungo River.",
+    "category": "Powerboats",
+    "localPhotos": [
+      "review-photos/item-17-16.webp",
+      "review-photos/item-17-17.webp"
+    ],
+    "photoSlots": [
+      "review-photos/item-17-16.webp",
+      "review-photos/item-17-17.webp"
+    ],
+    "imageCaptions": [
+      "Video thumbnail · Messabout video",
+      "Video thumbnail · Pungo River video"
+    ],
+    "resources": [
+      {
+        "label": "Messabout video",
+        "url": "https://www.youtube.com/watch?v=oga0DSbk78k"
+      },
+      {
+        "label": "Pungo River video",
+        "url": "https://www.youtube.com/watch?v=wkFRTFW7qyQ"
+      }
+    ]
+  },
+  {
+    "design": "Spindrift 10",
+    "hull": "1005",
+    "name": null,
+    "location": null,
+    "comments": "Joe Anderson documented the launch and first sail, including two capsize and recovery trials.",
+    "category": "Sailboats",
+    "localPhotos": [
+      "review-photos/item-18-8.webp",
+      "review-photos/item-18-9.webp",
+      "review-photos/launch-18-0.webp"
+    ],
+    "photoSlots": [
+      "review-photos/item-18-8.webp",
+      "review-photos/item-18-9.webp",
+      "review-photos/launch-18-0.webp"
+    ],
+    "imageCaptions": [
+      "Joe Anderson · launch report",
+      "Joe Anderson · launch report",
+      "Joe Anderson · launch report"
+    ],
+    "resources": [
+      {
+        "label": "Launch report",
+        "url": "https://sundogboatbuilding.blogspot.com/2014/08/launch-of-spindrift-10.html"
+      }
+    ]
+  },
+  {
+    "design": "Core Sound 17",
+    "hull": "unkn19",
+    "name": null,
+    "location": "Port Phillip Bay, Australia",
+    "comments": "Two sailing videos follow a Core Sound 17 on Port Phillip Bay, including the passage from Altona to Williamstown. The hull and builder have yet to be identified.",
+    "category": "Sailboats",
+    "localPhotos": [
+      "review-photos/item-19-18.webp",
+      "review-photos/item-19-19.webp"
+    ],
+    "photoSlots": [
+      "review-photos/item-19-18.webp",
+      "review-photos/item-19-19.webp"
+    ],
+    "imageCaptions": [
+      "Video thumbnail · Sailing footage",
+      "Video thumbnail · Second video"
+    ],
+    "resources": [
+      {
+        "label": "Sailing footage",
+        "url": "https://www.youtube.com/watch?v=-HO3vcMy2Ys"
+      },
+      {
+        "label": "Second video",
+        "url": "https://www.youtube.com/watch?v=qewCToLpfKE"
+      }
     ]
   }
 ]

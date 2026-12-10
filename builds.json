@@ -288,6 +288,12 @@
       "photos/298caf178610be52.webp",
       "photos/3b39bd0a54cc46c8.webp",
       "photos/780f39fb0c517be4.webp"
+    ],
+    "resources": [
+      {
+        "label": "Sailing diary",
+        "url": "https://messing-about.com/forums/topic/12475-cs15-%E2%80%94-sailing-the-%E2%80%9Cnorma-t%E2%80%9D/"
+      }
     ]
   },
   {
@@ -314,7 +320,7 @@
   {
     "design": "Core Sound 17",
     "hull": "381",
-    "name": "CarrieB",
+    "name": "Carrie B",
     "comments": "\"I'm very impressed with the kit.  The plywood cuts are clean and precise.  The deckbeams have rabbets and bevels cut, very clean.  Many pieces are marked with pencil for location of stringers, beams, bulkheads, etc.  Scarfs are all made.  I could never replicate this kind of accuracy; then again, I don't have a CNC table.  Well worth the $$.\"\n\"It's fast, it's weatherly, it daysails, it camps.  It's a wonderful boat, solo or with a group.\"",
     "location": "Milwaukee, WI, USA",
     "thread": "https://messing-about.com/forums/topic/8602-cs-17/",
@@ -330,6 +336,12 @@
       "photos/8e1ad844030f83d1.webp",
       "photos/a4e3b37abc0658a5.webp",
       "photos/54b595c0f5a5c12f.webp"
+    ],
+    "resources": [
+      {
+        "label": "Sailor profile",
+        "url": "https://www.maptattoo.com/2026/09/26/sailorsjourney/"
+      }
     ]
   },
   {
@@ -439,7 +451,7 @@
     "design": "Core Sound 17",
     "hull": "191",
     "name": "Arjay",
-    "comments": "",
+    "comments": "Built from a kit and launched in 2018, Arjay won at the Mid-Atlantic Small Craft Festival in St. Michaels, Maryland, that year.",
     "location": "",
     "thread": "https://messing-about.com/forums/topic/10131-cs-17-191-build/#comments",
     "album": null,
@@ -454,13 +466,19 @@
       "photos/37ba5eb3614415cc.webp",
       "photos/b7e281d78ac9d4bb.webp",
       "photos/10f7970b3025268b.webp"
+    ],
+    "resources": [
+      {
+        "label": "B&B feature",
+        "url": "https://bandbyachtdesigns.substack.com/p/b-and-b-boats-prep-for-the-2025-everglades"
+      }
     ]
   },
   {
     "design": "Core Sound 17",
     "hull": "122",
-    "name": "Kristy Ann",
-    "comments": "",
+    "name": "Kirsty Ann",
+    "comments": "Built from a kit in 2005–06 and sold in November 2018.",
     "location": "",
     "thread": "https://www.batchelors.net/boats/core-sound-17",
     "album": null,
@@ -475,6 +493,12 @@
       "photos/dfbab9cf37c948d5.webp",
       "photos/6e98f6e6a701a31e.webp",
       "photos/0d46a4e11952bab6.webp"
+    ],
+    "resources": [
+      {
+        "label": "Builder’s archive",
+        "url": "https://batchelors.net/boats/core-sound-17"
+      }
     ]
   },
   {
@@ -791,9 +815,9 @@
   {
     "design": "Core Sound 20 Mk3",
     "hull": "15",
-    "name": null,
-    "comments": "Boat still under construction. Eesh, who's in charge of that anyway?",
-    "location": "New Bern, NC`, USA",
+    "name": "Yacht Dog",
+    "comments": "Yacht Dog made her maiden voyage on Lake Erie. B&B’s launch account follows the first outing.",
+    "location": "New Bern, NC, USA",
     "thread": "https://messing-about.com/forums/topic/10046-taylor-and-alans-Core Sound 20-mk3-15/?tab=comments#comment-93498",
     "album": "https://lh3.googleusercontent.com/pw/ACtC-3dZ10MMQY_X4FDtC7ni9h7jUjMqRaOWdclQYqedZ4_2W91CjcGsyMnEjqFonPtARmx8V5kqs1VMk9lwdJdpGxVkYX_AfIgaQxC7Nhyyy6QMiLwAL21ioYL9jOgu5OUQfAafFBU7WkrsPROj9EyU3wwIBg=w2221-h1249-no?authuser=0",
     "video": null,
@@ -807,6 +831,12 @@
       "photos/19f84824f0386f9a.webp",
       "photos/6ee915d6fb900198.webp",
       "photos/7702f7337a678483.webp"
+    ],
+    "resources": [
+      {
+        "label": "Maiden voyage",
+        "url": "https://bandbyachtdesigns.substack.com/p/launching-yacht-dog"
+      }
     ]
   },
   {
@@ -876,7 +906,7 @@
     "design": "Core Sound 20 Mk3",
     "hull": "3",
     "name": "Skeena",
-    "comments": "",
+    "comments": "The first sail appears on page 33. The builder’s daughter rated it ten out of ten.",
     "location": "USA",
     "thread": "https://messing-about.com/forums/topic/9419-core-sound-20-mark-iii-3-skeena/#comments",
     "album": null,
@@ -891,6 +921,12 @@
       "photos/b6ba35af56d3a35b.webp",
       "photos/ab10144995e26132.webp",
       "photos/89094da2430a368c.webp"
+    ],
+    "resources": [
+      {
+        "label": "First sail",
+        "url": "https://messing-about.com/forums/threads/core-sound-20-mark-iii-3-skeena.9419/page-33"
+      }
     ]
   },
   {
@@ -937,7 +973,7 @@
     "design": "EC22",
     "hull": "5",
     "name": "Scorpa",
-    "comments": "",
+    "comments": "The EC22 sailing in this Messabout footage is Joe Anderson’s Scorpa.",
     "location": "",
     "thread": "https://sundogboatbuilding.blogspot.com/2009/01/",
     "album": null,
@@ -952,6 +988,12 @@
       "photos/4254c217d0d5aad3.webp",
       "photos/af876d62543c7738.webp",
       "photos/fc35d10e4dae912e.webp"
+    ],
+    "resources": [
+      {
+        "label": "Messabout footage",
+        "url": "https://www.youtube.com/watch?v=LeFWR4Nbbqc"
+      }
     ]
   },
   {
@@ -1519,7 +1561,7 @@
     "design": "Ocracoke 20",
     "hull": "143",
     "name": null,
-    "comments": "23 mph at 4000 rpm. 36mph top end. ",
+    "comments": "23 mph at 4000 rpm. 36mph top end.  B&B’s feature shows the transition from the rounded chine to the spray rail.",
     "location": "Awendaw, SC, USA",
     "thread": null,
     "album": "https://photos.app.goo.gl/B3QfsQf8niL9Exx86",
@@ -1535,7 +1577,13 @@
       "photos/4fff831f80b5ff39.webp",
       "photos/979ba383a3524446.webp"
     ],
-    "performance": true
+    "performance": true,
+    "resources": [
+      {
+        "label": "B&B Messabout feature",
+        "url": "https://bandbyachtdesigns.substack.com/p/boats-and-barbeque-messabout-2025"
+      }
+    ]
   },
   {
     "design": "Ocracoke 20",
@@ -2469,6 +2517,12 @@
       false,
       false,
       false
+    ],
+    "resources": [
+      {
+        "label": "Essence of Sailing · episode 22",
+        "url": "https://www.youtube.com/watch?v=Gjl8Y-jJXmo"
+      }
     ]
   },
   {
@@ -2671,8 +2725,8 @@
   {
     "design": "Spindrift 11N",
     "hull": "1573",
-    "name": null,
-    "comments": "A Spindrift 11 Kit supplied by Fyne Boat Kits in the UK. Currently under construction. ",
+    "name": "Piglet",
+    "comments": "Built from a Fyne Boat Kits nesting kit, Piglet launched at Dapdune Wharf in Guildford. The builder reported on rowing her and planned to add the sailing rig.",
     "location": "UK",
     "thread": "https://forum.fyneboatkits.co.uk/viewtopic.php?id=761",
     "album": null,
@@ -2687,6 +2741,12 @@
       "photos/03aaa9e5169711f9.webp",
       "photos/28bd963d43071f65.webp",
       "photos/c91740ae4bed0cd4.webp"
+    ],
+    "resources": [
+      {
+        "label": "Launch and rowing report",
+        "url": "https://forum.fyneboatkits.co.uk/viewtopic.php?id=797"
+      }
     ]
   },
   {
@@ -2753,7 +2813,7 @@
   {
     "design": "Spindrift 9N",
     "hull": "1579",
-    "name": null,
+    "name": "Isosaari",
     "comments": "We built the dinghy in exactly a month (CNC cutting on January 6th, splashed on February 7th). The dinghy both rows beautifully, and fits on our deck without problems. we also took the chance to measure the weight of the dinghy: 14kg for the bow section, 22.5kg for the stern section. So 36.5kg (80lbs) for the whole dinghy. ",
     "location": "Berlin, Germany",
     "thread": "https://messing-about.com/forums/topic/15611-spindrift-9n-1579-build/#comments",
@@ -2770,7 +2830,13 @@
       "photos/spindrift-9n-1579-forum-2.webp",
       "photos/66846c1e07aeefe8.webp"
     ],
-    "finishedWeight": true
+    "finishedWeight": true,
+    "resources": [
+      {
+        "label": "Owner’s dinghy page",
+        "url": "https://lille-oe.de/dinghy/"
+      }
+    ]
   },
   {
     "design": "Spindrift 9N",
@@ -2791,7 +2857,8 @@
       "photos/818aa6b801bc9d86.webp",
       "photos/7acb0a529f068208.webp",
       "photos/b515bd5030902529.webp"
-    ]
+    ],
+    "resources": []
   },
   {
     "design": "SR20",

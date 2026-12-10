@@ -12,7 +12,7 @@ el(a,'div','#'+p.id+' · '+(isNew?'New log':'Edit to live log'),'label');const c
 const gallery=el(group,'div',null,'photos');for(const path of current.photoSlots||current.localPhotos||[]){if(!path)continue;const a=el(gallery,'a');a.href=path;a.target='_blank';a.rel='noopener';const img=el(a,'img');img.src=path;img.loading='lazy';img.alt=current.design+' photo'}
 if(isNew){
  const images=p.reviewImages||[],count=new Set(images.filter(x=>x.kind==='photo').map(x=>x.path)).size;
- el(group,'p',count>=3?'Three photos available for review.':'Photo hold · '+count+' of 3 boat photos.','label');
+ el(group,'p',count>=3?'Three photos available for review.':count+' of 3 preferred boat photos.','label');
  const media=el(group,'div',null,'review-media');
  for(const image of images){const fig=el(media,'figure'),a=el(fig,'a');a.href=image.path;a.target='_blank';a.rel='noopener';const img=el(a,'img');img.src=image.path;img.alt=image.credit;img.loading='lazy';el(fig,'figcaption',image.credit)}
 }
@@ -21,6 +21,6 @@ for(const [k,label] of [['thread','Build log'],['album','Album'],['video','Video
 for(const k of ['performance','finishedWeight','comments'])if(typeof current[k]==='string')el(group,'p',current[k]);const changes=isNew?group:el(a,'section',null,'new');
 if(!isNew){for(const [k,label] of [['name','Boat name'],['location','Location'],['comments','Replacement description'],['note','Add to description']])if(p[k]){el(changes,'div',label,'label');el(changes,'p',p[k])}}
 for(const r of p.resources||[])link(changes,r.label,r.url)}
-const n=batch.filter(p=>p.action==='add').length;status.textContent=n+' new logs · '+(batch.length-n)+' existing logs with edits';
+const n=batch.filter(p=>p.action==='add').length;status.textContent=batch.length===0?'All reviewed changes have been published.':n+' new logs · '+(batch.length-n)+' existing logs with edits';
 }catch(e){status.textContent='Could not load the complete review: '+e.message}
 </script></html>
