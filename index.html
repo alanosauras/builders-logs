@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>B&amp;B Builders Log</title>
+<title>B&amp;B Builder Logs</title>
 <style>
-*{box-sizing:border-box}body{background:white;color:#252e35;font:15px/1.45 Arial,sans-serif;margin:32px auto;padding:0 20px;max-width:1120px}h1{font:600 30px Georgia,serif;margin:0 0 18px}
+*{box-sizing:border-box}body{background:white;color:#252e35;font:15px/1.45 Arial,sans-serif;margin:32px auto;padding:0 20px;max-width:1120px}h1{font:600 30px Georgia,serif;margin:0 0 6px}.intro{margin:0 0 16px}
 header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-bottom:16px;border-bottom:2px solid #657782}select,button{font:inherit}select{background:white;border:1px solid #aab3ba;border-radius:3px;padding:6px}output{margin-left:auto;color:#59636b}
-article{display:grid;grid-template-columns:50px clamp(164px,17vw,182px) minmax(0,1fr) clamp(240px,30vw,330px);align-items:center;gap:9px;height:100px;border-bottom:1px solid #dce0e3}h2,p{margin:0}h2{font-size:16px}small{display:block;color:#606970}.line{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.links{display:flex;gap:8px;white-space:nowrap}a,button{color:#285575}button{padding:0;border:0;background:none;text-decoration:underline;cursor:pointer}.excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.gallery img,.missing,.unused{width:100%;aspect-ratio:5/4;height:auto;object-fit:cover;display:block}dialog{max-width:min(540px,92vw);max-height:80vh;border:1px solid #aab3ba;padding:22px}dialog p{white-space:pre-line;margin:12px 0}
+article{display:grid;grid-template-columns:50px clamp(164px,17vw,182px) minmax(0,1fr) clamp(240px,30vw,330px);align-items:center;gap:9px;height:100px;border-bottom:1px solid #aab4ba}h2,p{margin:0}h2{font-size:16px}small{display:block;color:#606970}.line{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.links{display:flex;gap:8px;white-space:nowrap}a,button{color:#285575}button{padding:0;border:0;background:none;text-decoration:underline;cursor:pointer}.excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.gallery img,.missing,.unused{width:100%;aspect-ratio:5/4;height:auto;object-fit:cover;display:block}dialog{max-width:min(540px,92vw);max-height:80vh;border:1px solid #aab3ba;padding:22px}dialog p{white-space:pre-line;margin:12px 0}
 @media(max-width:679px){
  body{margin:16px auto;padding:0 12px}
- article{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"info hull" "notes notes" "photos photos";grid-template-rows:auto minmax(0,1fr) auto;height:250px;align-items:start;gap:5px 8px;padding:9px 0}
+ article{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"info hull" "photos photos" "notes notes";grid-template-rows:auto auto minmax(0,1fr);height:250px;align-items:start;gap:5px 8px;padding:9px 0}
  article>div:first-child{grid-area:hull;display:flex;align-items:baseline;gap:4px}
  article>div:nth-child(2){grid-area:info}
  .notes{grid-area:notes}
@@ -18,7 +18,8 @@ article{display:grid;grid-template-columns:50px clamp(164px,17vw,182px) minmax(0
  .categories button{padding:5px 8px}
 }
 .missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}</style>
-<h1>B&amp;B Builders Log</h1>
+<h1>B&amp;B Builder Logs</h1>
+<p class="intro">Explore boats built from B&amp;B plans and kits through builders’ photos, videos, and accounts from the workshop and the water. <a href="https://forms.gle/RQWB4Fr8MJyc5sxDA">Submit your finished boat</a>.</p>
 <nav class="categories" aria-label="Boat category"></nav><header><label for="design">Boat design</label><select id="design"><option value="">All designs</option></select><label><input type="checkbox" id="show-previews" checked> Show log previews</label><output id="count"></output></header>
 <main></main><dialog><h2></h2><p></p><form method="dialog"><button>Close</button></form></dialog>
 <script type="module">
