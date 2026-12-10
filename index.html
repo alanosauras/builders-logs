@@ -15,7 +15,20 @@ article{display:grid;grid-template-columns:50px minmax(160px,235px) minmax(0,1fr
 const select=document.querySelector('select'), main=document.querySelector('main'), dialog=document.querySelector('dialog');
 function add(parent,tag,text,style){const el=document.createElement(tag);if(text)el.textContent=text;if(style)el.className=style;parent.append(el);return el}
 function number(build){return /^\d+$/.test(build.hull)?Number(build.hull):-1}
-const builds=await fetch('builds.json').then(response=>response.json());
+const [builds, updates] = await Promise.all(
+ ['builds.json','spindrift-updates.json'].map(path => fetch(path).then(response => response.json()))
+);
+for (const entry of updates.additions) {
+ if (!builds.some(build => build.design === entry.design && build.hull === entry.hull)) builds.push(entry);
+}
+for (const update of updates.photos) {
+ const build = builds.find(entry => entry.design === update.design && entry.hull === update.hull);
+ if (build) {
+  build.photoSlots = update.paths;
+  build.localPhotos = update.paths;
+  build.comments = [build.comments, update.credit].filter(Boolean).join(' ');
+ }
+}
 builds.sort((a,b)=>number(b)-number(a)||a.design.localeCompare(b.design));
 const params=new URL(location).searchParams;
 const initialDesign=params.get('design');
