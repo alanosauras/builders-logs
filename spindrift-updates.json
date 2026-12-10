@@ -5,7 +5,7 @@
       "category": "Sailboats",
       "hull": "809",
       "name": null,
-      "comments": "Keith Chiswell built this nesting tender for the family\u2019s Cape Dory 330. It stows under the boom. His photo sequence shows how he joins the two sections on deck and launches the dinghy single-handed.",
+      "comments": "This nesting tender stows under the boom of a Cape Dory 330. The photo sequence shows how the two sections are joined on deck and launched single-handed.",
       "location": null,
       "thread": "https://www.banksandreedboatworks.com/spindrift-10",
       "album": "https://www.banksandreedboatworks.com/prototype-dinghy-launching",
@@ -26,21 +26,42 @@
       "category": "Sailboats",
       "hull": "1621",
       "name": null,
-      "comments": "Bryan Rolfe built this nesting dinghy from a kit as a tender for his Westsail 32. His forum diary follows construction through sailing in Monterey Bay. He also documented the build on The Adventures of Lutra.",
+      "comments": "Built from a kit as a tender for a Westsail 32. The forum diary follows the build through sailing in Monterey Bay. Images from the accompanying build video.",
       "location": "Monterey, California, USA",
       "thread": "https://messing-about.com/forums/threads/spindrift-10n-1621-build-log.14381/",
       "album": null,
       "video": "https://www.youtube.com/watch?v=Aa8_Fm3RlO8",
       "localPhotos": [
-        "photos/spindrift-10n-1621-1.webp",
-        "photos/spindrift-10n-1621-2.webp",
-        "photos/spindrift-10n-1621-3.webp"
+        "photos/s10n-1621-large-1.webp",
+        "photos/s10n-1621-large-2.webp",
+        "photos/s10n-1621-large-3.webp"
       ],
       "photoSlots": [
-        "photos/spindrift-10n-1621-1.webp",
-        "photos/spindrift-10n-1621-2.webp",
-        "photos/spindrift-10n-1621-3.webp"
+        "photos/s10n-1621-large-1.webp",
+        "photos/s10n-1621-large-2.webp",
+        "photos/s10n-1621-large-3.webp"
       ]
+    },
+    {
+      "design": "Spindrift 10N",
+      "category": "Sailboats",
+      "hull": "1722",
+      "name": "Shanty Seeker",
+      "location": null,
+      "thread": null,
+      "album": null,
+      "video": "https://www.youtube.com/watch?v=N-LoPo4H1S0",
+      "localPhotos": [
+        "photos/s10n-1722-large-1.webp",
+        "photos/s10n-1722-large-2.webp",
+        "photos/s10n-1722-large-3.webp"
+      ],
+      "photoSlots": [
+        "photos/s10n-1722-large-1.webp",
+        "photos/s10n-1722-large-2.webp",
+        "photos/s10n-1722-large-3.webp"
+      ],
+      "comments": "Built from a CNC kit in 205 hours at a reported total cost of $3,790. The builder reports 102 lb for the core boat without mast and sail, and 150 lb with all sailing gear."
     }
   ],
   "photos": [
