@@ -97,18 +97,20 @@ function render(){
   if(b.location)add(info,'small',b.location,'location');
   const preview=previewSwitch.checked && previews[b.thread];
   const links=add(info,'div',null,'links');
-  for(const [key,label] of [['thread','Build log'],['album','Album'],['video','Video']])if(!(preview && key==='thread') && /^https?:\/\//i.test(b[key]))add(links,'a',label).href=b[key];
+  for(const [key,label] of [['thread','Build log'],['album','Album'],['video','Video']])if((key!=='thread'||!preview||b.comments) && /^https?:\/\//i.test(b[key]))add(links,'a',label).href=(key==='thread' && preview?.url)||b[key];
   const notes=add(row,'div',null,'notes');
-  const description=preview ? [preview.summary,b.comments].filter(Boolean).join('\n\n') : b.comments;
+  const description=preview ? [b.comments,preview.summary].filter(Boolean).join('\n\n') : b.comments;
   if(description){
    const excerpt=add(notes,'p',null,'excerpt');
+   if(b.comments)excerpt.append(b.comments);
    if(preview){
+    if(b.comments)excerpt.append(document.createElement('br'));
     const count=preview.pages;
     const label=preview.label+(count?' · '+count+(count===1?' page':' pages'):'');
     add(excerpt,'a',label).href=preview.url||b.thread;
-    excerpt.append(' — ');
+    excerpt.append(' — '+preview.summary);
    }
-   excerpt.append(description);const more=add(notes,'button','Read more');more.hidden=true;more.onclick=()=>{dialog.querySelector('h2').textContent=[b.design,b.name].filter(Boolean).join(' · ');dialog.querySelector('p').textContent=description;dialog.showModal()}}
+   const more=add(notes,'button','Read more');more.hidden=true;more.onclick=()=>{dialog.querySelector('h2').textContent=[b.design,b.name].filter(Boolean).join(' · ');dialog.querySelector('p').textContent=description;dialog.showModal()}}
   const gallery=add(row,'div',null,'gallery');
   const slots=b.photoSlots||b.localPhotos||[];
   for(const [i,url] of slots.entries()){
