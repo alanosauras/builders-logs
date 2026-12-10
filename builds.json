@@ -972,7 +972,8 @@
       false,
       "photos/30cc1eda946d4def.webp",
       "photos/d49c89a90560734f.webp"
-    ]
+    ],
+    "finishedWeight": true
   },
   {
     "design": "Flyfisher",
@@ -1099,7 +1100,8 @@
       "photos/c4ec506288713c9a.webp",
       "photos/8ed1860c934d636a.webp",
       "photos/db68ab7a4cbb5c3d.webp"
-    ]
+    ],
+    "finishedWeight": "The builder weighed Rosebud at 66 lb after installing the oarlocks, shortly before launch."
   },
   {
     "design": "Lapwing",
@@ -1141,7 +1143,8 @@
       "photos/ff2f9cc3b9a72a98.webp",
       "photos/07df7a574a949992.webp",
       "photos/fc6cec97d89d1b2d.webp"
-    ]
+    ],
+    "finishedWeight": "The builder reports about 210 kg including masts, sails and sheets, or about 250 kg with safety gear and other equipment."
   },
   {
     "design": "Lapwing",
@@ -1399,7 +1402,8 @@
       "photos/c2ec883725838241.webp",
       "photos/076f79e409a8c379.webp"
     ],
-    "performance": "The owner reported 27 mph with a Honda 40 and an equipped weight of about 1,200 lb including the motor."
+    "performance": "The owner reported 27 mph with a Honda 40 and an equipped weight of about 1,200 lb including the motor.",
+    "finishedWeight": true
   },
   {
     "design": "Marissa",
@@ -1485,7 +1489,8 @@
       "photos/ede9efebfa52607a.webp",
       "photos/ocracoke-20-unkn2-forum-3.webp"
     ],
-    "performance": true
+    "performance": true,
+    "finishedWeight": true
   },
   {
     "design": "Ocracoke 20",
@@ -1573,7 +1578,8 @@
       "photos/c3ed40e65e4d225a.webp",
       "photos/f8428b687d009dc2.webp"
     ],
-    "performance": "At 8,500 ft with a Yamaha 115, the builder measured 31 mph at 5,100 rpm with a 15-pitch prop. With a 13-pitch prop, two additional people and 160 lb of bow ballast, the boat reached 35 mph at 5,700 rpm and the porpoising stopped."
+    "performance": "At 8,500 ft with a Yamaha 115, the builder measured 31 mph at 5,100 rpm with a 15-pitch prop. With a 13-pitch prop, two additional people and 160 lb of bow ballast, the boat reached 35 mph at 5,700 rpm and the porpoising stopped.",
+    "finishedWeight": true
   },
   {
     "design": "Ocracoke 20",
@@ -1725,7 +1731,8 @@
       "photos/ocracoke-24-7-forum-2.webp",
       "photos/ocracoke-24-7-forum-3.webp"
     ],
-    "performance": "The foam-and-glass hull with a Suzuki 150 ran 46 mph at 4,800 rpm with four people and 35 gallons of fuel aboard."
+    "performance": "The foam-and-glass hull with a Suzuki 150 ran 46 mph at 4,800 rpm with four people and 35 gallons of fuel aboard.",
+    "finishedWeight": "The builder estimated about 2,000 lb all up with 35 gallons of fuel."
   },
   {
     "design": "Ocracoke 256",
@@ -2043,7 +2050,8 @@
       "photos/2bb54c5cc0097048.webp",
       "photos/34675b0970ca7d76.webp"
     ],
-    "performance": "Ronny’s Raft cruised at 25 mph at 4,800 rpm with four adults, weekend and fishing gear, and 20 gallons of gasoline. It planed in seconds and trolled at 2 mph at 800 rpm."
+    "performance": "Ronny’s Raft cruised at 25 mph at 4,800 rpm with four adults, weekend and fishing gear, and 20 gallons of gasoline. It planed in seconds and trolled at 2 mph at 800 rpm.",
+    "finishedWeight": true
   },
   {
     "design": "Outer Banks 20",
@@ -2128,7 +2136,8 @@
       "photos/86f5494ee3fcc581.webp",
       "photos/0aee004ab7223cb5.webp"
     ],
-    "performance": true
+    "performance": true,
+    "finishedWeight": true
   },
   {
     "design": "Paw cats 8",
@@ -2391,14 +2400,14 @@
     "video": null,
     "localPhotos": [
       "photos/c18a3ce7409bcc87.webp",
-      "photos/spindrift-10-1329-2-verified.webp",
-      "photos/spindrift-10-1329-3-verified.webp"
+      "photos/seabiscuit-1329-oars.webp",
+      "photos/seabiscuit-1329-rig.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/c18a3ce7409bcc87.webp",
-      "photos/spindrift-10-1329-2-verified.webp",
-      "photos/spindrift-10-1329-3-verified.webp"
+      "photos/seabiscuit-1329-oars.webp",
+      "photos/seabiscuit-1329-rig.webp"
     ]
   },
   {
@@ -2420,7 +2429,8 @@
       "photos/902d7c1edcde5387.webp",
       "photos/a2008f88eba85e3c.webp",
       "photos/a58a878da5ab05af.webp"
-    ]
+    ],
+    "finishedWeight": true
   },
   {
     "design": "Spindrift 10N",
@@ -2736,7 +2746,8 @@
       "photos/c34c6bf4e9c8892a.webp",
       "photos/bb0fda413a0769ce.webp"
     ],
-    "performance": true
+    "performance": true,
+    "finishedWeight": true
   },
   {
     "design": "Spindrift 9N",
@@ -2757,7 +2768,8 @@
       "photos/spindrift-9n-1579-forum-1.webp",
       "photos/spindrift-9n-1579-forum-2.webp",
       "photos/66846c1e07aeefe8.webp"
-    ]
+    ],
+    "finishedWeight": true
   },
   {
     "design": "Spindrift 9N",

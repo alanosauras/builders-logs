@@ -61,7 +61,8 @@
         "photos/s10n-1722-large-2.webp",
         "photos/s10n-1722-large-3.webp"
       ],
-      "comments": "Built from a CNC kit in 205 hours at a reported total cost of $3,790. The builder reports 102 lb for the core boat without mast and sail, and 150 lb with all sailing gear."
+      "comments": "Built from a CNC kit in 205 hours at a reported total cost of $3,790. The builder reports 102 lb for the core boat without mast and sail, and 150 lb with all sailing gear.",
+      "finishedWeight": true
     }
   ],
   "photos": [
