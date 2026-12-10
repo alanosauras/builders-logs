@@ -964,12 +964,13 @@
     "album": "https://photos.app.goo.gl/WUDMXbKpkEE1kycN9",
     "video": null,
     "localPhotos": [
+      "photos/flyfisher-132-workshop.webp",
       "photos/30cc1eda946d4def.webp",
       "photos/d49c89a90560734f.webp"
     ],
     "category": "Paddle",
     "photoSlots": [
-      false,
+      "photos/flyfisher-132-workshop.webp",
       "photos/30cc1eda946d4def.webp",
       "photos/d49c89a90560734f.webp"
     ],
