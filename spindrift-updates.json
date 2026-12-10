@@ -1,0 +1,58 @@
+{
+  "additions": [
+    {
+      "design": "Spindrift 10N",
+      "category": "Sailboats",
+      "hull": "809",
+      "name": null,
+      "comments": "Keith Chiswell built this nesting tender for the family\u2019s Cape Dory 330. It stows under the boom. His photo sequence shows how he joins the two sections on deck and launches the dinghy single-handed.",
+      "location": null,
+      "thread": "https://www.banksandreedboatworks.com/spindrift-10",
+      "album": "https://www.banksandreedboatworks.com/prototype-dinghy-launching",
+      "video": null,
+      "localPhotos": [
+        "photos/spindrift-10n-809-1.webp",
+        "photos/spindrift-10n-809-2.webp",
+        "photos/spindrift-10n-809-3.webp"
+      ],
+      "photoSlots": [
+        "photos/spindrift-10n-809-1.webp",
+        "photos/spindrift-10n-809-2.webp",
+        "photos/spindrift-10n-809-3.webp"
+      ]
+    },
+    {
+      "design": "Spindrift 10N",
+      "category": "Sailboats",
+      "hull": "1621",
+      "name": null,
+      "comments": "Bryan Rolfe built this nesting dinghy from a kit as a tender for his Westsail 32. His forum diary follows construction through sailing in Monterey Bay. He also documented the build on The Adventures of Lutra.",
+      "location": "Monterey, California, USA",
+      "thread": "https://messing-about.com/forums/threads/spindrift-10n-1621-build-log.14381/",
+      "album": null,
+      "video": "https://www.youtube.com/watch?v=Aa8_Fm3RlO8",
+      "localPhotos": [
+        "photos/spindrift-10n-1621-1.webp",
+        "photos/spindrift-10n-1621-2.webp",
+        "photos/spindrift-10n-1621-3.webp"
+      ],
+      "photoSlots": [
+        "photos/spindrift-10n-1621-1.webp",
+        "photos/spindrift-10n-1621-2.webp",
+        "photos/spindrift-10n-1621-3.webp"
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "design": "Spindrift 10N",
+      "hull": "1335",
+      "paths": [
+        "photos/spindrift-10n-1335-1.webp",
+        "photos/spindrift-10n-1335-2.webp",
+        "photos/spindrift-10n-1335-3.webp"
+      ],
+      "credit": "Images from the Essence of Sailing video series."
+    }
+  ]
+}
