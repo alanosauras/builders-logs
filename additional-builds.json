@@ -1,0 +1,65 @@
+[
+  {
+    "design": "Jessy 12",
+    "hull": "35",
+    "category": "Powerboats",
+    "name": null,
+    "location": null,
+    "comments": "The builder shared these three views of the finished skiff, showing the hull, transom and cockpit.",
+    "thread": null,
+    "album": null,
+    "video": null,
+    "localPhotos": [
+      "photos/jessy-12-35-1.webp",
+      "photos/jessy-12-35-2.webp",
+      "photos/jessy-12-35-3.webp"
+    ],
+    "photoSlots": [
+      "photos/jessy-12-35-1.webp",
+      "photos/jessy-12-35-2.webp",
+      "photos/jessy-12-35-3.webp"
+    ]
+  },
+  {
+    "design": "Jessy 15",
+    "hull": "7",
+    "category": "Powerboats",
+    "name": null,
+    "location": "Block Island, Rhode Island, USA",
+    "comments": "This skiff serves as a taxi and workboat on Block Island, in daily use for six months of the year. The builder makes modifications each spring to suit the work.",
+    "thread": null,
+    "album": null,
+    "video": null,
+    "localPhotos": [
+      "photos/jessy-15-7-1.webp",
+      "photos/jessy-15-7-2.webp",
+      "photos/jessy-15-7-3.webp"
+    ],
+    "photoSlots": [
+      "photos/jessy-15-7-1.webp",
+      "photos/jessy-15-7-2.webp",
+      "photos/jessy-15-7-3.webp"
+    ]
+  },
+  {
+    "design": "Core Sound 20 Mk3",
+    "hull": "20",
+    "category": "Sailboats",
+    "name": "Nimbus",
+    "location": null,
+    "comments": "The builder reported a successful launch and first sail. These photos show Nimbus ready to launch and alongside the dock.",
+    "thread": null,
+    "album": null,
+    "video": null,
+    "localPhotos": [
+      "photos/core-sound-20-mk3-20-1.webp",
+      "photos/core-sound-20-mk3-20-2.webp",
+      "photos/core-sound-20-mk3-20-3.webp"
+    ],
+    "photoSlots": [
+      "photos/core-sound-20-mk3-20-1.webp",
+      "photos/core-sound-20-mk3-20-2.webp",
+      "photos/core-sound-20-mk3-20-3.webp"
+    ]
+  }
+]

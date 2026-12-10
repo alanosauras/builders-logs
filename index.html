@@ -7,7 +7,7 @@
 header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-bottom:16px;border-bottom:2px solid #657782}select,button{font:inherit}select{background:white;border:1px solid #aab3ba;border-radius:3px;padding:6px}output{margin-left:auto;color:#59636b}
 article{display:grid;grid-template-columns:50px minmax(160px,235px) minmax(0,1fr) 222px;align-items:center;gap:9px;height:100px;border-bottom:1px solid #dce0e3}h2,p{margin:0}h2{font-size:16px}small{display:block;color:#606970}.line{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.links{display:flex;gap:10px}a,button{color:#285575}button{padding:0;border:0;background:none;text-decoration:underline;cursor:pointer}.excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px}.gallery{display:flex;gap:4px}.gallery img,.missing,.unused{width:70px;height:56px;object-fit:cover;display:block}dialog{max-width:min(540px,92vw);max-height:80vh;border:1px solid #aab3ba;padding:22px}dialog p{white-space:pre-line;margin:12px 0}
 @media(max-width:760px){article{grid-template-columns:58px minmax(0,1fr) 72px;grid-template-rows:52px 48px;height:124px;gap:0 8px;align-content:center}.notes{grid-column:2;grid-row:2}.excerpt{-webkit-line-clamp:1}.gallery{grid-column:3;grid-row:1/3;flex-wrap:wrap;align-content:center}.gallery img,.missing,.unused{width:32px;height:32px}body{padding:0 12px}.links{gap:8px;font-size:13px}}
-.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}</style>
+.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}</style>
 <h1>B&amp;B Builders Log</h1>
 <nav class="categories" aria-label="Boat category"></nav><header><label for="design">Boat design</label><select id="design"><option value="">All designs</option></select><output id="count"></output></header>
 <main></main><dialog><h2></h2><p></p><form method="dialog"><button>Close</button></form></dialog>
@@ -15,10 +15,10 @@ article{display:grid;grid-template-columns:50px minmax(160px,235px) minmax(0,1fr
 const select=document.querySelector('select'), main=document.querySelector('main'), dialog=document.querySelector('dialog');
 function add(parent,tag,text,style){const el=document.createElement(tag);if(text)el.textContent=text;if(style)el.className=style;parent.append(el);return el}
 function number(build){return /^\d+$/.test(build.hull)?Number(build.hull):-1}
-const [builds, updates] = await Promise.all(
- ['builds.json','spindrift-updates.json'].map(path => fetch(path).then(response => response.json()))
+const [builds, updates, additionalBuilds] = await Promise.all(
+ ['builds.json','spindrift-updates.json','additional-builds.json'].map(path => fetch(path).then(response => response.json()))
 );
-for (const entry of updates.additions) {
+for (const entry of [...updates.additions, ...additionalBuilds]) {
  if (!builds.some(build => build.design === entry.design && build.hull === entry.hull)) builds.push(entry);
 }
 for (const update of updates.photos) {
@@ -29,27 +29,35 @@ for (const update of updates.photos) {
   build.comments = [build.comments, update.credit].filter(Boolean).join(' ');
  }
 }
+// The initial import was one batch. New records are appended in publication order.
+const recentBuilds = builds.slice(-10).reverse();
 builds.sort((a,b)=>number(b)-number(a)||a.design.localeCompare(b.design));
 const params=new URL(location).searchParams;
 const initialDesign=params.get('design');
 const categories=['Paddle','Sailboats','Powerboats'];
 let category=categories.includes(params.get('category'))?params.get('category'):builds.find(b=>b.design===initialDesign)?.category||'';
+let recent = params.get('view') === 'recent';
+if (recent) category = '';
 const nav=document.querySelector('nav');
 function updateDesigns(){
  select.length=1;
+ select.disabled=recent;
  const choices=builds.filter(b=>!category||b.category===category);
  for(const design of [...new Set(choices.map(b=>b.design))].sort())select.add(new Option(design,design));
- for(const button of nav.children)button.setAttribute('aria-pressed',String(button.value===category));
+ for(const button of nav.children)button.setAttribute('aria-pressed',String(recent ? button.value==='recent' : button.value===category));
 }
 for(const label of categories){
  const button=add(nav,'button',label);button.value=label;
- button.onclick=()=>{category=category===label?'':label;updateDesigns();saveFilters()};
+ button.onclick=()=>{recent=false;category=category===label?'':label;updateDesigns();saveFilters()};
 }
+const recentButton=add(nav,'button','Recently added');
+recentButton.value='recent';
+recentButton.onclick=()=>{recent=!recent;category='';updateDesigns();saveFilters()};
 updateDesigns();
-if([...select.options].some(option=>option.value===initialDesign))select.value=initialDesign;
+if(!recent && [...select.options].some(option=>option.value===initialDesign))select.value=initialDesign;
 function render(){
  main.replaceChildren();
- const rows=builds.filter(b=>(!category||b.category===category)&&(!select.value||b.design===select.value));
+ const rows=recent ? recentBuilds : builds.filter(b=>(!category||b.category===category)&&(!select.value||b.design===select.value));
  document.querySelector('output').textContent=rows.length+' builds';
  for(const b of rows){
   const row=add(main,'article'),hull=add(row,'div');
@@ -72,6 +80,6 @@ function render(){
   }
  }
 }
-function saveFilters(){const url=new URL(location);if(category)url.searchParams.set("category",category);else url.searchParams.delete("category");if(select.value)url.searchParams.set('design',select.value);else url.searchParams.delete('design');history.replaceState(null,'',url);render()}
+function saveFilters(){const url=new URL(location);if(recent)url.searchParams.set('view','recent');else url.searchParams.delete('view');if(category)url.searchParams.set("category",category);else url.searchParams.delete("category");if(select.value)url.searchParams.set('design',select.value);else url.searchParams.delete('design');history.replaceState(null,'',url);render()}
 select.onchange=saveFilters;render();
 </script></html>
