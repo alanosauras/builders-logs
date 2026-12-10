@@ -38,13 +38,13 @@ article{display:grid;grid-template-columns:50px clamp(164px,17vw,182px) minmax(0
  .links{gap:10px;font-size:13px}
  .categories button{padding:5px 8px}
 }
-.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}.prop{display:inline-block;width:.9em;height:.9em;vertical-align:-.06em;color:#171717}.perf-legend{display:inline-flex;align-items:center;gap:.3em}.boat-title{display:flex;align-items:center;gap:4px}.boat-title h2{min-width:0}.boat-title .prop{flex:none}#design-page:not([hidden]){display:inline-block;margin-bottom:8px;font-size:14px}.hull-label{margin-inline-start:.35em;white-space:nowrap}.suggest{margin:-6px 0 12px}.hull-search{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}.hull-search input{width:9em;font:inherit;padding:5px 8px}.updated{display:inline-block;font:normal 12px Arial,sans-serif}.evidence{flex-basis:100%;display:flex;gap:6px 16px;flex-wrap:wrap}.evidence label{display:inline-flex;align-items:center;gap:3px;cursor:pointer}.weight-legend{display:inline-flex;align-items:center;gap:.3em}@media(max-width:679px){.categories{flex-wrap:nowrap;gap:3px}.categories button{flex:1 1 auto;white-space:nowrap;font-size:clamp(11px,3.4vw,14px);padding:6px 3px}}#lightbox{padding:0;border:0;background:transparent;overflow:visible;max-width:94vw;max-height:90dvh}
+.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}.prop{display:inline-block;width:.9em;height:.9em;vertical-align:-.06em;color:#171717}.perf-legend{display:inline-flex;align-items:center;gap:.3em}.boat-title{display:flex;align-items:center;gap:4px}.boat-title h2{min-width:0}.boat-title .prop{flex:none}.hull-label{margin-inline-start:.35em;white-space:nowrap}.suggest{margin:-6px 0 12px}.hull-search{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}.hull-search input{width:9em;font:inherit;padding:5px 8px}.updated{display:inline-block;font:normal 12px Arial,sans-serif}.evidence{flex-basis:100%;display:flex;gap:6px 16px;flex-wrap:wrap}.evidence label{display:inline-flex;align-items:center;gap:3px;cursor:pointer}.weight-legend{display:inline-flex;align-items:center;gap:.3em}@media(max-width:679px){.categories{flex-wrap:nowrap;gap:3px}.categories button{flex:1 1 auto;white-space:nowrap;font-size:clamp(11px,3.4vw,14px);padding:6px 3px}}#lightbox{padding:0;border:0;background:transparent;overflow:visible;max-width:94vw;max-height:90dvh}
 #lightbox::backdrop{background:rgba(10,17,21,.88)}
 #lightbox img{display:block;max-width:94vw;max-height:90dvh;object-fit:contain;cursor:zoom-out}
 #lightbox button{position:absolute;top:6px;right:6px;background:#fff;color:#222;border-radius:50%;width:36px;height:36px;text-decoration:none;font-size:23px}
 .gallery a[href]{cursor:zoom-in}html:has(#lightbox[open]){overflow:hidden}.links{flex-wrap:wrap;row-gap:2px}.gallery a{min-width:0}.gallery a small{font-size:11px;line-height:1.25}</style>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="propeller" viewBox="0 0 32 32"><g fill="currentColor"><path id="blade" d="M14 14C16 10 14 7 12 4C11 2 14 1 18 1C24 1 27 5 25 9C23 12 19 14 17 16Z"/><use href="#blade" transform="rotate(120 16 16)"/><use href="#blade" transform="rotate(240 16 16)"/><circle cx="16" cy="16" r="4.5"/></g><circle cx="16" cy="16" r="2" fill="white"/></symbol><symbol id="weight" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M6 8h12l4 14H2z"/></symbol></svg>
-<a id="design-page" hidden></a>
+
 <h1>B&amp;B Builder Logs <small class="updated">(last updated <time datetime="2026-12-10">10 Dec. 2026</time>)</small></h1>
 <p class="intro">Explore boats built from B&amp;B plans and kits through builders’ photos, videos, and accounts from the workshop and the water. <a href="https://forms.gle/RQWB4Fr8MJyc5sxDA">Submit your finished boat</a>. Found a boat we should include? <a href="https://bandbyachtdesigns.com/contact">Send us a message</a> so we can review it for the log.</p>
 <label class="hull-search">Search logs by hull number <input id="hull-search" type="search" inputmode="numeric" placeholder="e.g. 1637"></label>
@@ -114,48 +114,6 @@ recentButton.value='recent';
 recentButton.onclick=()=>{hullSearch.value='';recent=!recent;category='';updateDesigns();saveFilters()};
 updateDesigns();
 if(!recent && [...select.options].some(option=>option.value===initialDesign))select.value=initialDesign;
-const designPaths={
-  "Amanda": "amanda",
-  "Bay River Skiff 15": "bay-river-skiff/",
-  "Bay River Skiff 15mk2": "bay-river-skiff/",
-  "Belhaven 19": "belhaven/",
-  "Birder 2": "birder",
-  "Cape Lookout 28": "cl28",
-  "Core Sound 15": "cs15",
-  "Core Sound 17": "core-sound-17/",
-  "Core Sound 17 Mk3": "cs17mk3",
-  "Core Sound 20": "core-sound-20",
-  "Core Sound 20 Mk2": "core-sound-20",
-  "Core Sound 20 Mk3": "cs20mk3",
-  "EC22": "ec-22",
-  "Flyfisher": "flyfisher",
-  "Jessy 12": "jessy12",
-  "Jessy 15": "jessy15",
-  "Jessy 17": "jessy17",
-  "Lapwing": "lapwing",
-  "Marissa": "marissa/",
-  "Moccasin 14": "moccasin14",
-  "Ocracoke 20": "ocracoke-20",
-  "Ocracoke 20 B": "ocracoke20b",
-  "Ocracoke 24": "ocracoke-24",
-  "Ocracoke 256": "ocracoke-256",
-  "Outer Banks 20": "ob-20",
-  "Outer Banks 24": "ob-24",
-  "Outer Banks 26": "OB26",
-  "Princess 22": "princess",
-  "Princess 26": "princess26",
-  "all-spindrifts": "spindrift",
-  "Paw Two 7": "dinghies-and-tenders/catspaw-pram/two-paw-7/",
-  "Paw Two 8": "dinghies-and-tenders/catspaw-pram/two-paw-8/",
-  "Paw cats 8": "dinghies-and-tenders/catspaw-pram/catspaw-8/",
-  "Spindrift 9N": "s9",
-  "Spindrift 10": "s10",
-  "Spindrift 10N": "s10",
-  "Spindrift 11": "s11",
-  "Spindrift 11N": "s11",
-  "Spindrift 12": "s12",
-  "Jessy": "powerboats/jessy-skiffs-12-17/"
-};
 const hullSearch=document.querySelector('#hull-search');
 hullSearch.value=params.get('hull')||'';
 hullSearch.addEventListener('input',saveFilters);
@@ -163,10 +121,6 @@ function render(){
  const query=hullSearch.value.trim();
  const digits=query.replace(/^#\s*/,'');
 
- const designLink=document.querySelector('#design-page');
- const path=recent || query ? null : designPaths[select.value];
- designLink.hidden=!path;
- if(path){designLink.href='https://bandbyachtdesigns.com/'+path;designLink.textContent=select.value===spindriftGroup?'Spindrift designs':select.value+' design'}else{designLink.removeAttribute('href')}
  main.replaceChildren();
  const matches=query ? builds.filter(b=>/^\d+$/.test(digits)&&number(b)===Number(digits)) : recent ? recentBuilds : builds.filter(b=>(!category||b.category===category)&&matchesDesign(b.design,select.value));
  const rows=matches.filter(b=>(!weightFilter.checked||b.finishedWeight)&&(!performanceFilter.checked||b.performance));
