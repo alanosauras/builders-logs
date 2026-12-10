@@ -5,11 +5,11 @@
 <style>
 *{box-sizing:border-box}body{background:white;color:#252e35;font:15px/1.45 Arial,sans-serif;margin:32px auto;padding:0 20px;max-width:1120px}h1{font:600 30px Georgia,serif;margin:0 0 18px}
 header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-bottom:16px;border-bottom:2px solid #657782}select,button{font:inherit}select{background:white;border:1px solid #aab3ba;border-radius:3px;padding:6px}output{margin-left:auto;color:#59636b}
-article{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1fr) 222px;align-items:center;gap:14px;height:100px;border-bottom:1px solid #dce0e3}h2,p{margin:0}h2{font-size:16px}small{display:block;color:#606970}.line{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.links{display:flex;gap:10px}a,button{color:#285575}button{padding:0;border:0;background:none;text-decoration:underline;cursor:pointer}.excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px}.gallery{display:flex;gap:4px}.gallery img{width:70px;height:56px;object-fit:cover;display:block}dialog{max-width:min(540px,92vw);max-height:80vh;border:1px solid #aab3ba;padding:22px}dialog p{white-space:pre-line;margin:12px 0}
-@media(max-width:760px){article{grid-template-columns:58px minmax(0,1fr) 72px;grid-template-rows:52px 48px;height:124px;gap:0 8px;align-content:center}.notes{grid-column:2;grid-row:2}.excerpt{-webkit-line-clamp:1}.gallery{grid-column:3;grid-row:1/3;flex-wrap:wrap;align-content:center}.gallery img{width:32px;height:32px}body{padding:0 12px}.links{gap:8px;font-size:13px}}
-</style>
+article{display:grid;grid-template-columns:50px minmax(160px,235px) minmax(0,1fr) 222px;align-items:center;gap:9px;height:100px;border-bottom:1px solid #dce0e3}h2,p{margin:0}h2{font-size:16px}small{display:block;color:#606970}.line{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.links{display:flex;gap:10px}a,button{color:#285575}button{padding:0;border:0;background:none;text-decoration:underline;cursor:pointer}.excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px}.gallery{display:flex;gap:4px}.gallery img,.missing,.unused{width:70px;height:56px;object-fit:cover;display:block}dialog{max-width:min(540px,92vw);max-height:80vh;border:1px solid #aab3ba;padding:22px}dialog p{white-space:pre-line;margin:12px 0}
+@media(max-width:760px){article{grid-template-columns:58px minmax(0,1fr) 72px;grid-template-rows:52px 48px;height:124px;gap:0 8px;align-content:center}.notes{grid-column:2;grid-row:2}.excerpt{-webkit-line-clamp:1}.gallery{grid-column:3;grid-row:1/3;flex-wrap:wrap;align-content:center}.gallery img,.missing,.unused{width:32px;height:32px}body{padding:0 12px}.links{gap:8px;font-size:13px}}
+.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}</style>
 <h1>B&amp;B Builders Log</h1>
-<header><label for="design">Boat design</label><select id="design"><option value="">All designs</option></select><output id="count"></output></header>
+<nav class="categories" aria-label="Boat category"></nav><header><label for="design">Boat design</label><select id="design"><option value="">All designs</option></select><output id="count"></output></header>
 <main></main><dialog><h2></h2><p></p><form method="dialog"><button>Close</button></form></dialog>
 <script type="module">
 const select=document.querySelector('select'), main=document.querySelector('main'), dialog=document.querySelector('dialog');
@@ -17,11 +17,26 @@ function add(parent,tag,text,style){const el=document.createElement(tag);if(text
 function number(build){return /^\d+$/.test(build.hull)?Number(build.hull):-1}
 const builds=await fetch('builds.json').then(response=>response.json());
 builds.sort((a,b)=>number(b)-number(a)||a.design.localeCompare(b.design));
-for(const design of [...new Set(builds.map(b=>b.design))].sort())select.add(new Option(design,design));
-select.value=new URL(location).searchParams.get('design')||'';
+const params=new URL(location).searchParams;
+const initialDesign=params.get('design');
+const categories=['Paddle','Sailboats','Powerboats'];
+let category=categories.includes(params.get('category'))?params.get('category'):builds.find(b=>b.design===initialDesign)?.category||'';
+const nav=document.querySelector('nav');
+function updateDesigns(){
+ select.length=1;
+ const choices=builds.filter(b=>!category||b.category===category);
+ for(const design of [...new Set(choices.map(b=>b.design))].sort())select.add(new Option(design,design));
+ for(const button of nav.children)button.setAttribute('aria-pressed',String(button.value===category));
+}
+for(const label of categories){
+ const button=add(nav,'button',label);button.value=label;
+ button.onclick=()=>{category=category===label?'':label;updateDesigns();saveFilters()};
+}
+updateDesigns();
+if([...select.options].some(option=>option.value===initialDesign))select.value=initialDesign;
 function render(){
  main.replaceChildren();
- const rows=builds.filter(b=>!select.value||b.design===select.value);
+ const rows=builds.filter(b=>(!category||b.category===category)&&(!select.value||b.design===select.value));
  document.querySelector('output').textContent=rows.length+' builds';
  for(const b of rows){
   const row=add(main,'article'),hull=add(row,'div');
@@ -33,8 +48,17 @@ function render(){
   const notes=add(row,'div',null,'notes');
   if(b.comments){add(notes,'p',b.comments,'excerpt');const more=add(notes,'button','Read note');more.onclick=()=>{dialog.querySelector('h2').textContent=[b.design,b.name].filter(Boolean).join(' · ');dialog.querySelector('p').textContent=b.comments;dialog.showModal()}}
   const gallery=add(row,'div',null,'gallery');
-  for(const [i,url] of (b.localPhotos||[]).entries()){const link=add(gallery,'a');link.href=url;const img=add(link,'img');img.src=url;img.loading='lazy';img.alt=(b.name||b.design)+' photo '+(i+1)}
+  const slots=b.photoSlots||b.localPhotos||[];
+  for(const [i,url] of slots.entries()){
+   const label='Missing photo '+(i+1);
+   if(!url){const slot=add(gallery,'span',null,url===false?'missing':'unused');if(url===false){slot.title=label;slot.setAttribute('role','img');slot.setAttribute('aria-label',label)}continue}
+   const link=add(gallery,'a');link.href=url;
+   const img=add(link,'img');img.loading='lazy';img.alt=(b.name||b.design)+' photo '+(i+1);
+   img.onerror=()=>{link.removeAttribute('href');link.replaceChildren();link.className='missing';link.title=label;link.setAttribute('role','img');link.setAttribute('aria-label',label)};
+   img.src=url;
+  }
  }
 }
-select.onchange=()=>{const url=new URL(location);if(select.value)url.searchParams.set('design',select.value);else url.searchParams.delete('design');history.replaceState(null,'',url);render()};render();
+function saveFilters(){const url=new URL(location);if(category)url.searchParams.set("category",category);else url.searchParams.delete("category");if(select.value)url.searchParams.set('design',select.value);else url.searchParams.delete('design');history.replaceState(null,'',url);render()}
+select.onchange=saveFilters;render();
 </script></html>
