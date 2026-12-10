@@ -633,12 +633,16 @@
     "thread": null,
     "album": "https://photos.app.goo.gl/yHkn2E21WzrDSJJx8",
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/core-sound-20-179-1.webp",
+      "photos/core-sound-20-179-2.webp",
+      "photos/core-sound-20-179-3.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/core-sound-20-179-1.webp",
+      "photos/core-sound-20-179-2.webp",
+      "photos/core-sound-20-179-3.webp"
     ]
   },
   {
@@ -2680,12 +2684,16 @@
     "thread": null,
     "album": "https://photos.app.goo.gl/L6yXufTbjm54U6LJA",
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/spindrift-11n-1441-1.webp",
+      "photos/spindrift-11n-1441-2.webp",
+      "photos/spindrift-11n-1441-3.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/spindrift-11n-1441-1.webp",
+      "photos/spindrift-11n-1441-2.webp",
+      "photos/spindrift-11n-1441-3.webp"
     ]
   },
   {
