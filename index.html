@@ -24,7 +24,7 @@ article{display:grid;grid-template-columns:50px clamp(146px,16vw,174px) minmax(0
 <script type="module">
 const select=document.querySelector('select'), main=document.querySelector('main'), dialog=document.querySelector('dialog');
 function add(parent,tag,text,style){const el=document.createElement(tag);if(text)el.textContent=text;if(style)el.className=style;parent.append(el);return el}
-function number(build){return /^\d+$/.test(build.hull)?Number(build.hull):Infinity}
+function number(build){return /^\d+$/.test(build.hull)?Number(build.hull):-Infinity}
 const [builds, updates, additionalBuilds] = await Promise.all(
  ['builds.json','spindrift-updates.json','additional-builds.json'].map(path => fetch(path,{cache:"no-cache"}).then(response => response.json()))
 );
@@ -42,7 +42,7 @@ for (const update of updates.photos) {
 // The initial import was one batch. New records are appended in publication order.
 const recentBuilds = builds.slice(-10).reverse();
 const modelOrder = new Intl.Collator('en', {numeric:true, sensitivity:'base'});
-builds.sort((a,b)=>modelOrder.compare(a.design,b.design)||number(a)-number(b));
+builds.sort((a,b)=>modelOrder.compare(a.design,b.design)||number(b)-number(a));
 const params=new URL(location).searchParams;
 const initialDesign=params.get('design');
 const categories=['Paddle','Sailboats','Powerboats'];
@@ -50,11 +50,25 @@ let category=categories.includes(params.get('category'))?params.get('category'):
 let recent = params.get('view') === 'recent';
 if (recent) category = '';
 const nav=document.querySelector('nav');
+const spindriftGroup = 'all-spindrifts';
+function isSpindrift(design){return /^Spindrift\b/i.test(design)}
+function matchesDesign(design,selection){
+ return selection===spindriftGroup ? isSpindrift(design) : !selection || design===selection;
+}
 function updateDesigns(){
  select.length=1;
  select.disabled=recent;
  const choices=builds.filter(b=>!category||b.category===category);
- for(const design of [...new Set(choices.map(b=>b.design))].sort())select.add(new Option(design,design));
+ const counts=new Map();
+ for(const {design} of choices)counts.set(design,(counts.get(design)||0)+1);
+ let familyCount=choices.filter(b=>isSpindrift(b.design)).length;
+ for(const [design,count] of counts){
+  if(familyCount && isSpindrift(design)){
+   select.add(new Option('See all Spindrifts ('+familyCount+')',spindriftGroup));
+   familyCount=0;
+  }
+  select.add(new Option(design+' ('+count+')',design));
+ }
  for(const button of nav.children)button.setAttribute('aria-pressed',String(recent ? button.value==='recent' : button.value===category));
 }
 for(const label of categories){
@@ -68,7 +82,7 @@ updateDesigns();
 if(!recent && [...select.options].some(option=>option.value===initialDesign))select.value=initialDesign;
 function render(){
  main.replaceChildren();
- const rows=recent ? recentBuilds : builds.filter(b=>(!category||b.category===category)&&(!select.value||b.design===select.value));
+ const rows=recent ? recentBuilds : builds.filter(b=>(!category||b.category===category)&&matchesDesign(b.design,select.value));
  document.querySelector('output').textContent=rows.length+' builds';
  for(const b of rows){
   const row=add(main,'article'),hull=add(row,'div');
