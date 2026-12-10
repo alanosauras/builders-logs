@@ -76,6 +76,30 @@
         "photos/spindrift-10n-1335-3.webp"
       ],
       "credit": "Images from the Essence of Sailing video series."
+    },
+    {
+      "design": "Core Sound 20 Mk3",
+      "hull": "16",
+      "paths": [
+        "photos/dawn-patrol-2-1.webp",
+        "photos/dawn-patrol-2-2.webp",
+        "photos/dawn-patrol-2-3.webp"
+      ],
+      "resources": [
+        {
+          "label": "Construction album",
+          "url": "https://photos.app.goo.gl/x31T1GQgSfhR7eDz8"
+        },
+        {
+          "label": "Raid Erie album",
+          "url": "https://photos.app.goo.gl/VDpeGpAp75iYgkTbA"
+        }
+      ],
+      "imageCaptions": [
+        "Joining plywood hull panels",
+        "Painted hull before rigging",
+        "Under sail at Raid Erie"
+      ]
     }
   ]
 }

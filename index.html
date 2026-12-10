@@ -71,6 +71,8 @@ for (const update of updates.photos) {
  if (build) {
   build.photoSlots = update.paths;
   build.localPhotos = update.paths;
+  if (update.resources) build.resources = [...(build.resources || []), ...update.resources];
+  if (update.imageCaptions) build.imageCaptions = update.imageCaptions;
   build.comments = [build.comments, update.credit].filter(Boolean).join(' ');
  }
 }
