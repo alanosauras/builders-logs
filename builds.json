@@ -2371,13 +2371,13 @@
     "localPhotos": [
       "photos/6058cecb8298b227.webp",
       "photos/spindrift-10-1385-forum-2.webp",
-      "photos/spindrift-10-1385-forum-3.webp"
+      "photos/spindrift-10-1385-3-verified.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/6058cecb8298b227.webp",
       "photos/spindrift-10-1385-forum-2.webp",
-      "photos/spindrift-10-1385-forum-3.webp"
+      "photos/spindrift-10-1385-3-verified.webp"
     ]
   },
   {
@@ -2391,14 +2391,14 @@
     "video": null,
     "localPhotos": [
       "photos/c18a3ce7409bcc87.webp",
-      "photos/spindrift-10-1329-forum-2.webp",
-      "photos/spindrift-10-1329-forum-3.webp"
+      "photos/spindrift-10-1329-2-verified.webp",
+      "photos/spindrift-10-1329-3-verified.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/c18a3ce7409bcc87.webp",
-      "photos/spindrift-10-1329-forum-2.webp",
-      "photos/spindrift-10-1329-forum-3.webp"
+      "photos/spindrift-10-1329-2-verified.webp",
+      "photos/spindrift-10-1329-3-verified.webp"
     ]
   },
   {
@@ -2646,11 +2646,14 @@
     "thread": null,
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/spindrift-11n-1637-1.webp",
+      "photos/spindrift-11n-1637-2.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
+      "photos/spindrift-11n-1637-1.webp",
+      "photos/spindrift-11n-1637-2.webp",
       null
     ]
   },

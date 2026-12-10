@@ -61,5 +61,26 @@
       "photos/core-sound-20-mk3-20-2.webp",
       "photos/core-sound-20-mk3-20-3.webp"
     ]
+  },
+  {
+    "design": "Spindrift 10",
+    "category": "Sailboats",
+    "hull": "1737",
+    "name": null,
+    "location": null,
+    "comments": "A father and son built their first boat together over nearly two years. Their illustrated construction diary follows the project from kit parts to the rigged dinghy.",
+    "thread": "https://boatbuildlog.com/builds/spindrift-10-a-first-boat-build/",
+    "album": null,
+    "video": null,
+    "photoSlots": [
+      "photos/spindrift-10-1737-1-verified.webp",
+      "photos/spindrift-10-1737-2-verified.webp",
+      "photos/spindrift-10-1737-3-verified.webp"
+    ],
+    "localPhotos": [
+      "photos/spindrift-10-1737-1-verified.webp",
+      "photos/spindrift-10-1737-2-verified.webp",
+      "photos/spindrift-10-1737-3-verified.webp"
+    ]
   }
 ]

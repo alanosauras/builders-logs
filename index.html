@@ -38,11 +38,13 @@ article{display:grid;grid-template-columns:50px clamp(164px,17vw,182px) minmax(0
  .links{gap:10px;font-size:13px}
  .categories button{padding:5px 8px}
 }
-.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}.prop{display:inline-block;width:.9em;height:.9em;vertical-align:-.06em;color:#171717}.perf-legend{display:inline-flex;align-items:center;gap:.3em}.boat-title{display:flex;align-items:center;gap:4px}.boat-title h2{min-width:0}.boat-title .prop{flex:none}.site-nav{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:16px;white-space:nowrap;background:white;border-bottom:1px solid #aab4ba;margin-bottom:10px;font-size:14px}.site-nav a{display:block;padding:7px 0}.site-nav a[hidden]{display:none}.site-nav a:last-child{overflow:hidden;text-overflow:ellipsis}.hull-label{margin-inline-start:.35em;white-space:nowrap}</style>
+.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}.prop{display:inline-block;width:.9em;height:.9em;vertical-align:-.06em;color:#171717}.perf-legend{display:inline-flex;align-items:center;gap:.3em}.boat-title{display:flex;align-items:center;gap:4px}.boat-title h2{min-width:0}.boat-title .prop{flex:none}.site-nav{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:16px;white-space:nowrap;background:white;border-bottom:1px solid #aab4ba;margin-bottom:10px;font-size:14px}.site-nav a{display:block;padding:7px 0}.site-nav a[hidden]{display:none}.site-nav a:last-child{overflow:hidden;text-overflow:ellipsis}.hull-label{margin-inline-start:.35em;white-space:nowrap}.suggest{margin:-6px 0 12px}.hull-search{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}.hull-search input{width:9em;font:inherit;padding:5px 8px}</style>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="propeller" viewBox="0 0 32 32"><g fill="currentColor"><path id="blade" d="M14 14C16 10 14 7 12 4C11 2 14 1 18 1C24 1 27 5 25 9C23 12 19 14 17 16Z"/><use href="#blade" transform="rotate(120 16 16)"/><use href="#blade" transform="rotate(240 16 16)"/><circle cx="16" cy="16" r="4.5"/></g><circle cx="16" cy="16" r="2" fill="white"/></symbol></svg>
 <nav class="site-nav" aria-label="B&amp;B website"><a href="https://bandbyachtdesigns.com/">B&amp;B homepage</a><a id="design-page" hidden></a></nav>
 <h1>B&amp;B Builder Logs</h1>
 <p class="intro">Explore boats built from B&amp;B plans and kits through builders’ photos, videos, and accounts from the workshop and the water. <a href="https://forms.gle/RQWB4Fr8MJyc5sxDA">Submit your finished boat</a>. <span class="perf-legend"><svg class="prop" aria-hidden="true"><use href="#propeller"/></svg> Builder-reported performance</span></p>
+<p class="suggest">Found a build we should include? <a href="https://bandbyachtdesigns.com/contact">Send us a message</a> so we can review it for the log.</p>
+<label class="hull-search">Search all logs by hull number <input id="hull-search" type="search" inputmode="numeric" placeholder="e.g. 1637"></label>
 <nav class="categories" aria-label="Boat category"></nav><header><label for="design">Boat design</label><select id="design"><option value="">All designs</option></select><label><input type="checkbox" id="show-previews" checked> Show log previews</label><output id="count"></output></header>
 <main></main><dialog><h2></h2><p></p><form method="dialog"><button>Close</button></form></dialog>
 <script type="module">
@@ -104,11 +106,11 @@ function updateDesigns(){
 }
 for(const label of categories){
  const button=add(nav,'button',label);button.value=label;
- button.onclick=()=>{recent=false;category=category===label?'':label;updateDesigns();saveFilters()};
+ button.onclick=()=>{hullSearch.value='';recent=false;category=category===label?'':label;updateDesigns();saveFilters()};
 }
 const recentButton=add(nav,'button','Recently added');
 recentButton.value='recent';
-recentButton.onclick=()=>{recent=!recent;category='';updateDesigns();saveFilters()};
+recentButton.onclick=()=>{hullSearch.value='';recent=!recent;category='';updateDesigns();saveFilters()};
 updateDesigns();
 if(!recent && [...select.options].some(option=>option.value===initialDesign))select.value=initialDesign;
 const designPaths={
@@ -152,14 +154,21 @@ const designPaths={
   "Spindrift 12": "s12",
   "Jessy": "powerboats/jessy-skiffs-12-17/"
 };
+const hullSearch=document.querySelector('#hull-search');
+hullSearch.value=params.get('hull')||'';
+hullSearch.addEventListener('input',saveFilters);
 function render(){
+ const query=hullSearch.value.trim();
+ const digits=query.replace(/^#\s*/,'');
+
  const designLink=document.querySelector('#design-page');
- const path=recent ? null : designPaths[select.value];
+ const path=recent || query ? null : designPaths[select.value];
  designLink.hidden=!path;
  if(path){designLink.href='https://bandbyachtdesigns.com/'+path;designLink.textContent=select.value===spindriftGroup?'Spindrift designs':select.value+' design'}else{designLink.removeAttribute('href')}
  main.replaceChildren();
- const rows=recent ? recentBuilds : builds.filter(b=>(!category||b.category===category)&&matchesDesign(b.design,select.value));
- document.querySelector('output').textContent=rows.length+' builds';
+ const rows=query ? builds.filter(b=>/^\d+$/.test(digits)&&number(b)===Number(digits)) : recent ? recentBuilds : builds.filter(b=>(!category||b.category===category)&&matchesDesign(b.design,select.value));
+ document.querySelector('output').textContent=rows.length+(rows.length===1?' build':' builds');
+ if(query&&!rows.length)add(main,'p','No build log with that hull number was found.');
  for(const b of rows){
   const row=add(main,'article'),hull=add(row,'div');
   add(hull,'small','Hull');add(hull,'strong',!Number.isFinite(number(b))?'Unknown':'#'+b.hull);
@@ -210,10 +219,10 @@ function updateReadMore(){
 }
 new ResizeObserver(updateReadMore).observe(main);
 dialog.addEventListener('click',()=>dialog.close());
-function saveFilters(){const url=new URL(location);if(recent)url.searchParams.set('view','recent');else url.searchParams.delete('view');if(category)url.searchParams.set("category",category);else url.searchParams.delete("category");if(select.value)url.searchParams.set('design',select.value);else url.searchParams.delete('design');history.replaceState(null,'',url);render()}
+function saveFilters(){const url=new URL(location);if(hullSearch.value.trim())url.searchParams.set("hull",hullSearch.value.trim());else url.searchParams.delete("hull");if(recent)url.searchParams.set('view','recent');else url.searchParams.delete('view');if(category)url.searchParams.set("category",category);else url.searchParams.delete("category");if(select.value)url.searchParams.set('design',select.value);else url.searchParams.delete('design');history.replaceState(null,'',url);render()}
 previewSwitch.onchange=()=>{
  try {localStorage.setItem('show-log-previews',previewSwitch.checked?'on':'off')} catch {}
  render();
 };
-select.onchange=saveFilters;render();
+select.onchange=()=>{hullSearch.value='';saveFilters()};render();
 </script></html>
