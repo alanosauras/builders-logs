@@ -16,6 +16,20 @@
         "label": "Start the series",
         "url": "https://www.youtube.com/watch?v=Q7UnFk-sg9E"
       }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/item-1-10.webp",
+        "credit": "Video thumbnail · Test sail",
+        "kind": "video",
+        "source": "https://i.ytimg.com/vi/C1qlzXrye6o/hqdefault.jpg"
+      },
+      {
+        "path": "review-photos/item-1-11.webp",
+        "credit": "Video thumbnail · Start the series",
+        "kind": "video",
+        "source": "https://i.ytimg.com/vi/Q7UnFk-sg9E/hqdefault.jpg"
+      }
     ]
   },
   {
@@ -35,7 +49,8 @@
         "label": "Family sailing log",
         "url": "https://messing-about.com/forums/threads/gavia-sail-log.16850/"
       }
-    ]
+    ],
+    "reviewImages": []
   },
   {
     "id": 3,
@@ -54,7 +69,8 @@
         "label": "Shop album",
         "url": "https://photos.app.goo.gl/Zwp4MyeBtXDxw3mM6"
       }
-    ]
+    ],
+    "reviewImages": []
   },
   {
     "id": 4,
@@ -73,7 +89,8 @@
         "label": "Design page",
         "url": "https://bandbyachtdesigns.com/cs17mk3"
       }
-    ]
+    ],
+    "reviewImages": []
   },
   {
     "id": 5,
@@ -91,6 +108,26 @@
       {
         "label": "Boat profile",
         "url": "https://www.woodenboat.asn.au/members-boats?catid=75&id=1288%3Anyatne-a-core-sound-17-mk3&view=article"
+      }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/extra-5-0.webp",
+        "credit": "Peter Batchelor · bringing the CNC-cut kit home",
+        "kind": "photo",
+        "source": "https://batchelors.net/images/CS17-Mk3/24-May-2025/IMG_0746.JPG"
+      },
+      {
+        "path": "review-photos/item-5-3.webp",
+        "credit": "Peter Batchelor · building frame",
+        "kind": "photo",
+        "source": "https://batchelors.net/images/CS17-Mk3/building-frame-2.jpg"
+      },
+      {
+        "path": "review-photos/item-5-2.webp",
+        "credit": "Kelvin Gedye · Nyatne",
+        "kind": "photo",
+        "source": "https://batchelors.net/images/CS17-Mk3/Nyatne-photo-by-Kelvin-Gedye.jpg"
       }
     ]
   },
@@ -111,6 +148,14 @@
         "label": "Construction feature",
         "url": "https://wessexresins.co.uk/2023/07/21/ocracoke-20-b/"
       }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/item-6-12.webp",
+        "credit": "Video thumbnail · Builder interview",
+        "kind": "video",
+        "source": "https://i.ytimg.com/vi/qob7tPFzpYw/hqdefault.jpg"
+      }
     ]
   },
   {
@@ -130,6 +175,14 @@
         "label": "Video",
         "url": "https://www.youtube.com/watch?v=d65fp7ZwU8Q"
       }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/item-7-13.webp",
+        "credit": "Video thumbnail · Video",
+        "kind": "video",
+        "source": "https://i.ytimg.com/vi/d65fp7ZwU8Q/hqdefault.jpg"
+      }
     ]
   },
   {
@@ -145,7 +198,8 @@
         "label": "Small Boats feature",
         "url": "https://smallboatsmonthly.com/article/spindrift-12/"
       }
-    ]
+    ],
+    "reviewImages": []
   },
   {
     "id": 9,
@@ -163,6 +217,14 @@
       {
         "label": "Design history",
         "url": "https://bandbyachtdesigns.com/mark3design"
+      }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/item-9-4.webp",
+        "credit": "B&B Yacht Designs · 2007 Everglades Challenge",
+        "kind": "photo",
+        "source": "https://cdn11.bigcommerce.com/s-n46z22rt03/product_images/uploaded_images/skimmer-in-2007.jpg"
       }
     ]
   },
@@ -183,6 +245,14 @@
         "label": "Messabout video",
         "url": "https://www.youtube.com/watch?v=ifT5UmeUd0M"
       }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/item-10-14.webp",
+        "credit": "Video thumbnail · Messabout video",
+        "kind": "video",
+        "source": "https://i.ytimg.com/vi/ifT5UmeUd0M/hqdefault.jpg"
+      }
     ]
   },
   {
@@ -198,6 +268,14 @@
         "label": "B&B photos and sailing notes",
         "url": "https://bandbyachtdesigns.com/amanda"
       }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/item-11-6.webp",
+        "credit": "B&B Yacht Designs · Mandy under sail",
+        "kind": "photo",
+        "source": "https://cdn11.bigcommerce.com/s-n46z22rt03/images/stencil/original/image-manager/testing-amanda.jpg?t=1690386065"
+      }
     ]
   },
   {
@@ -212,6 +290,14 @@
       {
         "label": "B&B photos and description",
         "url": "https://bandbyachtdesigns.com/amanda"
+      }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/item-12-7.webp",
+        "credit": "B&B Yacht Designs · Sase-Amanda",
+        "kind": "photo",
+        "source": "https://cdn11.bigcommerce.com/s-n46z22rt03/images/stencil/original/image-manager/sase-amanda.jpg?t=1690386118"
       }
     ]
   },
@@ -231,6 +317,14 @@
       {
         "label": "Crew video",
         "url": "https://youtu.be/UtrvJI-zUK8"
+      }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/item-13-15.webp",
+        "credit": "Video thumbnail · Crew video",
+        "kind": "video",
+        "source": "https://i.ytimg.com/vi/UtrvJI-zUK8/hqdefault.jpg"
       }
     ]
   },
@@ -260,7 +354,8 @@
         "label": "B&B boat tour page",
         "url": "https://bandbyachtdesigns.com/core-sound-17/"
       }
-    ]
+    ],
+    "reviewImages": []
   },
   {
     "id": 15,
@@ -274,6 +369,14 @@
       {
         "label": "Race history",
         "url": "https://bandbyachtdesigns.com/watertribe"
+      }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/item-15-5.webp",
+        "credit": "B&B Yacht Designs · 2006 Everglades Challenge",
+        "kind": "photo",
+        "source": "https://cdn11.bigcommerce.com/s-n46z22rt03/product_images/uploaded_images/graham-in-ec.jpg"
       }
     ]
   },
@@ -294,7 +397,8 @@
         "label": "Everglades Challenge",
         "url": "https://bandbyachtdesigns.substack.com/p/everglades-challenge-2026-live"
       }
-    ]
+    ],
+    "reviewImages": []
   },
   {
     "id": 17,
@@ -313,6 +417,20 @@
         "label": "Pungo River video",
         "url": "https://www.youtube.com/watch?v=wkFRTFW7qyQ"
       }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/item-17-16.webp",
+        "credit": "Video thumbnail · Messabout video",
+        "kind": "video",
+        "source": "https://i.ytimg.com/vi/oga0DSbk78k/hqdefault.jpg"
+      },
+      {
+        "path": "review-photos/item-17-17.webp",
+        "credit": "Video thumbnail · Pungo River video",
+        "kind": "video",
+        "source": "https://i.ytimg.com/vi/wkFRTFW7qyQ/hqdefault.jpg"
+      }
     ]
   },
   {
@@ -327,6 +445,26 @@
       {
         "label": "Launch report",
         "url": "https://sundogboatbuilding.blogspot.com/2014/08/launch-of-spindrift-10.html"
+      }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/item-18-8.webp",
+        "credit": "Joe Anderson · launch report",
+        "kind": "photo",
+        "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgB-4rAuiRPivtjnUp1HnejHDYKJQ1dn3dpt6jgVJJIV_ioOQIw-cddQNX25JT7dg9Gs26Da55KrCKJBeLCpmVW6c1PVwjtNOQqz64L1oNk9PUZ1tybvOf63S_Wmo8Am1zv39l4JbCaKiU/s1600/P8220035.jpg"
+      },
+      {
+        "path": "review-photos/item-18-9.webp",
+        "credit": "Joe Anderson · launch report",
+        "kind": "photo",
+        "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1dJt2bwvjUxcn2Fh1pwwAheDsRrw4c4UYLwwQRsI4NAGO_0Eu9CDer4x_HB3Z-LHgcbmfk-t4Rc_Wyhjrf4nr-qY3GOtNK-3zxFOcFCcXjH-p0t_CJTuX7Vkg3ER4USaBSOmEsNUw7Y4/s1600/P8220036.jpg"
+      },
+      {
+        "path": "review-photos/launch-18-0.webp",
+        "credit": "Joe Anderson · launch report",
+        "kind": "photo",
+        "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMDEtWNscA4hADEv351OJtxdrhov_1Au6U33Kpy57I66RfRKVtpiVUUSbvE-ASgsWXU0OGXZUU2oWlX_9Ylh7o2GeRW-pAlMJaLBHG_C730T6T15C98SP_qdYWiDwiKvuPUhHvCuu9NDM/s1600/P8210004.jpg"
       }
     ]
   },
@@ -346,6 +484,20 @@
       {
         "label": "Second video",
         "url": "https://www.youtube.com/watch?v=qewCToLpfKE"
+      }
+    ],
+    "reviewImages": [
+      {
+        "path": "review-photos/item-19-18.webp",
+        "credit": "Video thumbnail · Sailing footage",
+        "kind": "video",
+        "source": "https://i.ytimg.com/vi/-HO3vcMy2Ys/hqdefault.jpg"
+      },
+      {
+        "path": "review-photos/item-19-19.webp",
+        "credit": "Video thumbnail · Second video",
+        "kind": "video",
+        "source": "https://i.ytimg.com/vi/qewCToLpfKE/hqdefault.jpg"
       }
     ]
   },
