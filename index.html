@@ -45,7 +45,7 @@ article{display:grid;grid-template-columns:50px clamp(164px,17vw,182px) minmax(0
 #lightbox::backdrop{background:rgba(10,17,21,.88)}
 #lightbox img{display:block;max-width:94vw;max-height:90dvh;object-fit:contain;cursor:zoom-out}
 #lightbox button{position:absolute;top:6px;right:6px;background:#fff;color:#222;border-radius:50%;width:36px;height:36px;text-decoration:none;font-size:23px}
-.gallery a[href]{cursor:zoom-in}html:has(#lightbox[open]){overflow:hidden}.links{flex-wrap:wrap;row-gap:2px}.gallery a{min-width:0}.gallery a small{font-size:11px;line-height:1.25}</style>
+.gallery a[href]{cursor:zoom-in}html:has(#lightbox[open]){overflow:hidden}.links{flex-wrap:wrap;row-gap:2px}.gallery a{min-width:0}.gallery a small{font-size:11px;line-height:1.25}.note-actions{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}.note-actions:has(>button[hidden]:only-child){display:none}</style>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="propeller" viewBox="0 0 32 32"><g fill="currentColor"><path id="blade" d="M14 14C16 10 14 7 12 4C11 2 14 1 18 1C24 1 27 5 25 9C23 12 19 14 17 16Z"/><use href="#blade" transform="rotate(120 16 16)"/><use href="#blade" transform="rotate(240 16 16)"/><circle cx="16" cy="16" r="4.5"/></g><circle cx="16" cy="16" r="2" fill="white"/></symbol><symbol id="weight" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M6 8h12l4 14H2z"/></symbol></svg>
 
 <h1>B&amp;B Builder Logs <small class="updated">(last updated <time datetime="2026-12-10">10 Dec. 2026</time>)</small></h1>
@@ -150,23 +150,19 @@ function render(){
   if(b.location)add(info,'small',b.location,'location');
   const preview=previews[b.thread];
   const links=add(info,'div',null,'links');
-  for(const [key,label] of [['thread','Build log'],['album','Album'],['video','Video']])if(!(preview && key==='thread') && /^https?:\/\//i.test(b[key]))add(links,'a',label).href=b[key];
-  for(const resource of b.resources||[]){
-   if(/^https?:\/\//i.test(resource.url))add(links,'a',resource.label).href=resource.url;
-  }
   const notes=add(row,'div',null,'notes');
+  const actions=document.createElement('div');
+  actions.className='note-actions';
+  const resources=b.resources||[];
+  const valid=url=>/^https?:\/\//i.test(url);
+  const buildAlbum=valid(b.album)?{label:'Build album',url:b.album}:resources.find(r=>/^(construction|build|shop) album$/i.test(r.label)&&valid(r.url));
+  if(buildAlbum)add(links,'a','Build album').href=buildAlbum.url;
   const performanceNote=typeof b.performance==='string' ? 'Reported performance: '+b.performance : '';
   const description=[preview && preview.summary,performanceNote,typeof b.finishedWeight==="string" && b.finishedWeight,b.comments].filter(Boolean).join('\n\n');
   if(description){
    const excerpt=add(notes,'p',null,'excerpt');
-   if(preview){
-    const count=preview.pages;
-    const label=preview.label+(count?' · '+count+(count===1?' page':' pages'):'');
-    add(excerpt,'a',label).href=preview.url||b.thread;
-    excerpt.append(' — ');
-   }
    excerpt.append(description);
-   const more=add(notes,'button','Read more');
+   const more=add(actions,'button','Read more');
    excerpt.id='note-'+main.children.length;
    more.setAttribute('aria-controls',excerpt.id);
    more.setAttribute('aria-expanded','false');
@@ -177,6 +173,16 @@ function render(){
     excerpt.style.maxHeight=open?excerpt.scrollHeight+'px':'';
    };
   }
+  const count=preview?.pages;
+  const threadLabel=preview ? preview.label+(count?' · '+count+(count===1?' page':' pages'):'') : 'Build log';
+  const seen=new Set([buildAlbum?.url]);
+  for(const resource of [{label:threadLabel,url:preview?.url||b.thread},{label:'Video',url:b.video},...resources]){
+   if(valid(resource.url)&&!seen.has(resource.url)){
+    add(actions,'a',resource.label).href=resource.url;
+    seen.add(resource.url);
+   }
+  }
+  if(actions.childElementCount)notes.append(actions);
   const gallery=add(row,'div',null,'gallery');
   const slots=b.photoSlots||b.localPhotos||[];
   for(const [i,url] of slots.entries()){
@@ -193,7 +199,7 @@ function render(){
 }
 function updateReadMore(){
  for(const note of main.querySelectorAll('.excerpt')){
-  const toggle=note.nextElementSibling;
+  const toggle=note.nextElementSibling.querySelector('button');
   if(toggle.getAttribute('aria-expanded')==='true'){
    note.style.maxHeight=note.scrollHeight+'px';
   }else{
