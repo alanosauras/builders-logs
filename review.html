@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Proposed changes · B&B Builder Logs</title><style>
+*{box-sizing:border-box}body{max-width:920px;margin:auto;padding:1rem;font:16px/1.45 system-ui;color:#151515}h1{font: bold 2rem Georgia;margin-bottom:.3em}h2{font-size:1.12rem;margin:.2rem 0}article{border-top:2px solid #657279;padding:1rem 0}p{margin:.4rem 0}a{color:inherit;text-underline-offset:3px}article a{display:inline-block;margin-right:1rem;padding:.2rem 0}.new{color:#a01b21}.label{font-size:.82rem;font-weight:650}.photos{display:flex;gap:.3rem}.photos a{width:33%;margin:0}.photos img{width:100%;aspect-ratio:1.65;object-fit:cover}nav{position:sticky;top:0;background:white;border-bottom:1px solid #aaa;padding:.5rem 0}button{font:inherit}section{margin:.5rem 0}
+</style><nav><a href="./">Live Builder Logs</a></nav><h1>Builder Logs · proposed changes</h1><p>Black shows the current entry. <span class="new">Red shows proposed wording and links.</span> Use the item number to approve a boat or request a correction.</p><p id="status" role="status">Loading changes…</p><main></main><script type="module">
+const main=document.querySelector('main'),status=document.querySelector('#status');
+function el(parent,tag,value,cls){const n=document.createElement(tag);if(value)n.textContent=value;if(cls)n.className=cls;parent.append(n);return n}
+function link(parent,label,url){if(!/^https?:\/\//i.test(url))return;const a=el(parent,'a',label);a.href=url;a.target='_blank';a.rel='noopener'}
+try{
+const [base,sp,extra,previews,batch]=await Promise.all(['builds.json','spindrift-updates.json','additional-builds.json','log-previews.json','proposed-changes.json'].map(async f=>{const r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw Error(f);return r.json()}));
+const live=[...base,...sp.additions,...extra];for(const update of sp.photos){const b=live.find(x=>x.design===update.design&&x.hull===update.hull);if(b)b.photoSlots=update.paths}
+for(const p of batch){const a=el(main,'article');a.id='item-'+p.id;const isNew=p.action==='add',b=isNew?null:live.find(x=>x.design===p.design&&x.hull===p.hull);if(!isNew&&!b)throw Error('Missing live match for item '+p.id);
+el(a,'div','#'+p.id+' · '+(isNew?'New log':'Edit to live log'),'label');const current=b||p;const group=el(a,'section',null,isNew?'new':'');el(group,'h2',[current.design,current.hull?'Hull #'+current.hull:'Hull unknown',current.name].filter(Boolean).join(', '));el(group,'p',current.location);
+const gallery=el(group,'div',null,'photos');for(const path of current.photoSlots||current.localPhotos||[]){if(!path)continue;const a=el(gallery,'a');a.href=path;a.target='_blank';a.rel='noopener';const img=el(a,'img');img.src=path;img.loading='lazy';img.alt=current.design+' photo'}
+const preview=b&&previews[b.thread];if(preview){link(group,preview.label,preview.url||b.thread);el(group,'p',preview.summary)}
+for(const [k,label] of [['thread','Build log'],['album','Album'],['video','Video']])if(current[k]&&!(preview&&k==='thread'))link(group,label,current[k]);
+for(const k of ['performance','finishedWeight','comments'])if(typeof current[k]==='string')el(group,'p',current[k]);const changes=isNew?group:el(a,'section',null,'new');
+if(!isNew){for(const [k,label] of [['name','Boat name'],['location','Location'],['comments','Replacement description'],['note','Add to description']])if(p[k]){el(changes,'div',label,'label');el(changes,'p',p[k])}}
+for(const r of p.resources||[])link(changes,r.label,r.url)}
+const n=batch.filter(p=>p.action==='add').length;status.textContent=n+' new logs · '+(batch.length-n)+' existing logs with edits';
+}catch(e){status.textContent='Could not load the complete review: '+e.message}
+</script></html>
