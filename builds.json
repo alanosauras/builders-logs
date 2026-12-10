@@ -8,12 +8,16 @@
     "thread": "https://messing-about.com/forums/topic/9473-building-the-bay-river-skiff-15-152/#comment-84796",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/1aba72faa8302ad3.webp",
+      "photos/8066d30b76bfca76.webp",
+      "photos/9b5dfe01a0ed8fc9.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/1aba72faa8302ad3.webp",
+      "photos/8066d30b76bfca76.webp",
+      "photos/9b5dfe01a0ed8fc9.webp"
     ]
   },
   {
@@ -126,12 +130,16 @@
     "thread": "https://messing-about.com/forums/topic/10444-meet-belhaven-19-clementine/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/dc000ca331d12197.webp",
+      "photos/7ae362f1260b14cd.webp",
+      "photos/0198cf30175c2e54.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/dc000ca331d12197.webp",
+      "photos/7ae362f1260b14cd.webp",
+      "photos/0198cf30175c2e54.webp"
     ]
   },
   {
@@ -143,12 +151,16 @@
     "thread": "none",
     "album": "https://goo.gl/photos/tvSMW6PLJAgPCbiH6",
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/c24e9f2de30230f3.webp",
+      "photos/5cd88aee3d662901.webp",
+      "photos/863ba2e97c974a92.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/c24e9f2de30230f3.webp",
+      "photos/5cd88aee3d662901.webp",
+      "photos/863ba2e97c974a92.webp"
     ]
   },
   {
@@ -160,11 +172,14 @@
     "thread": "https://messing-about.com/forums/topic/5888-birder-ii-91-gets-wet/?tab=comments#comment-49991",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/7c0afe8362e2f3f8.webp",
+      "photos/5ff2ef2cdc169eea.webp"
+    ],
     "category": "Paddle",
     "photoSlots": [
-      false,
-      false,
+      "photos/7c0afe8362e2f3f8.webp",
+      "photos/5ff2ef2cdc169eea.webp",
       null
     ]
   },
@@ -261,12 +276,16 @@
     "thread": "https://messing-about.com/forums/topic/11802-core-sound-15-162-%E2%80%94-building-the-%E2%80%9Cnorma-t%E2%80%9D/#comments",
     "album": null,
     "video": "https://www.youtube.com/watch?v=PoHN-7gk1Zs",
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/298caf178610be52.webp",
+      "photos/3b39bd0a54cc46c8.webp",
+      "photos/780f39fb0c517be4.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/298caf178610be52.webp",
+      "photos/3b39bd0a54cc46c8.webp",
+      "photos/780f39fb0c517be4.webp"
     ]
   },
   {
@@ -278,11 +297,14 @@
     "thread": "https://messing-about.com/forums/topic/12481-oz-core-sound-17-build/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/fe814a7ace3610c3.webp",
+      "photos/ba261add7915ce6f.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
+      "photos/fe814a7ace3610c3.webp",
+      "photos/ba261add7915ce6f.webp",
       null
     ]
   },
@@ -296,12 +318,13 @@
     "album": "https://photos.app.goo.gl/eqmYDTTTf2wGMGDf7",
     "video": "https://photos.google.com/share/AF1QipNhKgDJtwJGlhzlKaQ_8tIJ2sWIKII6JI_ZXE3IJkrot0Oelk6WH2P0UkkdsZovAA/photo/AF1QipNQxgKJWpmKMDuoU-TLJp4wvoI26VCgl8WBiqfx?key=ODN0aWE3aC1xZm5SbDhYNFJ6YzBpTGN0NDE4Vmln",
     "localPhotos": [
+      "photos/8e1ad844030f83d1.webp",
       "photos/a4e3b37abc0658a5.webp",
       "photos/54b595c0f5a5c12f.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/8e1ad844030f83d1.webp",
       "photos/a4e3b37abc0658a5.webp",
       "photos/54b595c0f5a5c12f.webp"
     ]
@@ -336,10 +359,12 @@
     "thread": "none",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/07d3f547a30dce58.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/07d3f547a30dce58.webp",
       null,
       null
     ]
@@ -353,12 +378,16 @@
     "thread": "https://messing-about.com/forums/topic/6376-ahoy-cs-17-218-lady-grace-has-launched/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/9d8aa4b650d187ad.webp",
+      "photos/1c5f0c1aeb60f603.webp",
+      "photos/d347f4d9afbcf4ff.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/9d8aa4b650d187ad.webp",
+      "photos/1c5f0c1aeb60f603.webp",
+      "photos/d347f4d9afbcf4ff.webp"
     ]
   },
   {
@@ -370,12 +399,15 @@
     "thread": "https://messing-about.com/forums/topic/5763-building-petunia-cs-17-204/",
     "album": null,
     "video": "https://youtu.be/2f1jspk80BU",
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/3891b9db081d049f.webp",
+      "photos/589a22c580e57e92.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
+      "photos/3891b9db081d049f.webp",
       false,
-      false,
-      false
+      "photos/589a22c580e57e92.webp"
     ]
   },
   {
@@ -387,12 +419,16 @@
     "thread": "https://messing-about.com/forums/topic/6453-interesting-boat/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/415312dcfb1217bb.webp",
+      "photos/8b49980a89d16226.webp",
+      "photos/208cd8ab06052ed6.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/415312dcfb1217bb.webp",
+      "photos/8b49980a89d16226.webp",
+      "photos/208cd8ab06052ed6.webp"
     ]
   },
   {
@@ -404,12 +440,16 @@
     "thread": "https://messing-about.com/forums/topic/10131-cs-17-191-build/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/37ba5eb3614415cc.webp",
+      "photos/b7e281d78ac9d4bb.webp",
+      "photos/10f7970b3025268b.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/37ba5eb3614415cc.webp",
+      "photos/b7e281d78ac9d4bb.webp",
+      "photos/10f7970b3025268b.webp"
     ]
   },
   {
@@ -442,10 +482,12 @@
     "thread": "https://messing-about.com/forums/topic/6865-just-spent-a-week-on-a-core-sound-17/#comment-60231",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/356329eb476dc05d.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/356329eb476dc05d.webp",
       null,
       null
     ]
@@ -459,10 +501,12 @@
     "thread": "https://messing-about.com/forums/topic/10540-capt-bones-core-sound-17-mk-3-14-kit-build/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/1bb1c3af1a3fc853.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/1bb1c3af1a3fc853.webp",
       null,
       null
     ]
@@ -476,10 +520,12 @@
     "thread": "https://messing-about.com/forums/topic/9480-summer-breeze-core-sound-17-mk-3/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/61d6636cfcb42db8.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/61d6636cfcb42db8.webp",
       null,
       null
     ]
@@ -493,12 +539,16 @@
     "thread": "https://messing-about.com/forums/topic/9885-core-sound-17-mkiii-hull-6-avocet/#comment-90383",
     "album": null,
     "video": "https://youtu.be/0-p7sYrBDIM",
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/2e2aff05ffc9f859.webp",
+      "photos/1476e1268fcd0e39.webp",
+      "photos/9d616d421a5c25fa.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/2e2aff05ffc9f859.webp",
+      "photos/1476e1268fcd0e39.webp",
+      "photos/9d616d421a5c25fa.webp"
     ]
   },
   {
@@ -511,12 +561,13 @@
     "album": "https://goo.gl/photos/BS9yxkBbeZsYKKHYA",
     "video": "https://www.youtube.com/watch?v=LSvRVzZYdVQ",
     "localPhotos": [
+      "photos/0811b15957ebf218.webp",
       "photos/ceb7ecd5bb785f34.webp",
       "photos/215cd630daa320f7.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/0811b15957ebf218.webp",
       "photos/ceb7ecd5bb785f34.webp",
       "photos/215cd630daa320f7.webp"
     ]
@@ -551,10 +602,12 @@
     "thread": "https://messing-about.com/forums/topic/9282-cs17-mk3-build-seattle/?tab=comments#comment-82448",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/3a3ea984d1616f1a.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/3a3ea984d1616f1a.webp",
       null,
       null
     ]
@@ -586,13 +639,15 @@
     "album": "https://photos.app.goo.gl/z3GXbdQNEERWDMMN8",
     "video": null,
     "localPhotos": [
-      "photos/e9dfff2e31f25a76.webp"
+      "photos/e9dfff2e31f25a76.webp",
+      "photos/e21dfb7bb17a6ce2.webp",
+      "photos/83d2198a1024d026.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/e9dfff2e31f25a76.webp",
-      false,
-      false
+      "photos/e21dfb7bb17a6ce2.webp",
+      "photos/83d2198a1024d026.webp"
     ]
   },
   {
@@ -604,12 +659,16 @@
     "thread": "https://messing-about.com/forums/topic/5411-core-sound-20-hull-103/#comments",
     "album": "https://goo.gl/photos/GAfPCXY1yCaTj7ok8",
     "video": "https://youtu.be/0sazYaIoJrE",
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/5b1efa695eb7d675.webp",
+      "photos/5bca6b4e60a0705b.webp",
+      "photos/c3a9f331ea0e67bd.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/5b1efa695eb7d675.webp",
+      "photos/5bca6b4e60a0705b.webp",
+      "photos/c3a9f331ea0e67bd.webp"
     ]
   },
   {
@@ -621,10 +680,12 @@
     "thread": "https://web.archive.org/web/20110723215823/http://www.greatfallsboatworks.com/index.html",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/ec96aec29dc52687.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/ec96aec29dc52687.webp",
       null,
       null
     ]
@@ -638,10 +699,12 @@
     "thread": null,
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/010dc5de95315bfb.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/010dc5de95315bfb.webp",
       null,
       null
     ]
@@ -656,12 +719,13 @@
     "album": "http://sail.fsanmiguel.com/?fbclid=IwAR1hSlhKhBpUzTxjkIJQTm5t16o2O5qaurhqgVMT8GVhbRUtvzFuukDvoGI",
     "video": "https://youtu.be/2y7mM_-BQFg",
     "localPhotos": [
+      "photos/28cc8bb17f760f62.webp",
       "photos/3b359faaed9b6eb2.webp",
       "photos/83246812ab3b4978.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/28cc8bb17f760f62.webp",
       "photos/3b359faaed9b6eb2.webp",
       "photos/83246812ab3b4978.webp"
     ]
@@ -675,10 +739,12 @@
     "thread": "https://messing-about.com/forums/topic/11947-update-of-hull-24-build/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/9b70df0de63a8883.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/9b70df0de63a8883.webp",
       null,
       null
     ]
@@ -692,11 +758,14 @@
     "thread": "https://messing-about.com/forums/topic/10749-core-sound-20-mk3-23-williamsburg-va/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/c3bf9d260eb44078.webp",
+      "photos/b99d4d1858fffc0a.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
+      "photos/c3bf9d260eb44078.webp",
+      "photos/b99d4d1858fffc0a.webp",
       null
     ]
   },
@@ -730,10 +799,12 @@
     "thread": "https://messing-about.com/forums/topic/9911-core-sound-20-mark-3-build-chesapeake-va/#comments",
     "album": null,
     "video": "https://youtu.be/Vo-CZPmOcS8",
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/d44d7b8e5222e36a.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/d44d7b8e5222e36a.webp",
       null,
       null
     ]
@@ -747,12 +818,16 @@
     "thread": "https://messing-about.com/forums/topic/9779-aussie-Core Sound 20-35-dragonfly-2/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/78f94826b41a235d.webp",
+      "photos/c54725ff6c6d0736.webp",
+      "photos/8096f0b29dbcf2df.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/78f94826b41a235d.webp",
+      "photos/c54725ff6c6d0736.webp",
+      "photos/8096f0b29dbcf2df.webp"
     ]
   },
   {
@@ -764,12 +839,16 @@
     "thread": "https://messing-about.com/forums/topic/9519-core-sound-20-mk-3-4-chessie/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/16161429bd3d9e32.webp",
+      "photos/3509c951dd817e34.webp",
+      "photos/602dacd457b36342.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/16161429bd3d9e32.webp",
+      "photos/3509c951dd817e34.webp",
+      "photos/602dacd457b36342.webp"
     ]
   },
   {
@@ -781,12 +860,16 @@
     "thread": "https://messing-about.com/forums/topic/9419-core-sound-20-mark-iii-3-skeena/#comments",
     "album": null,
     "video": "https://www.youtube.com/watch?v=otRx-iXDmD8&feature=emb_title",
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/b6ba35af56d3a35b.webp",
+      "photos/ab10144995e26132.webp",
+      "photos/89094da2430a368c.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/b6ba35af56d3a35b.webp",
+      "photos/ab10144995e26132.webp",
+      "photos/89094da2430a368c.webp"
     ]
   },
   {
@@ -878,12 +961,16 @@
     "thread": "https://messing-about.com/forums/topic/9853-fly-fisher-54/?tab=comments#comment-89788",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/426eccd9fefd7e25.webp",
+      "photos/dda578648269b945.webp",
+      "photos/a00cd0391ff3fbd5.webp"
+    ],
     "category": "Paddle",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/426eccd9fefd7e25.webp",
+      "photos/dda578648269b945.webp",
+      "photos/a00cd0391ff3fbd5.webp"
     ]
   },
   {
@@ -917,12 +1004,13 @@
     "album": null,
     "video": null,
     "localPhotos": [
+      "photos/76a87b69197decc9.webp",
       "photos/5748518cba345ea8.webp",
       "photos/6610dc86369f4c1e.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
+      "photos/76a87b69197decc9.webp",
       "photos/5748518cba345ea8.webp",
       "photos/6610dc86369f4c1e.webp"
     ]
@@ -978,12 +1066,16 @@
     "thread": "https://messing-about.com/forums/topic/11864-kendrift-9-1/",
     "album": "https://photos.app.goo.gl/qEPXxA5iNaCdBLzRA",
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/c4ec506288713c9a.webp",
+      "photos/8ed1860c934d636a.webp",
+      "photos/db68ab7a4cbb5c3d.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/c4ec506288713c9a.webp",
+      "photos/8ed1860c934d636a.webp",
+      "photos/db68ab7a4cbb5c3d.webp"
     ]
   },
   {
@@ -995,12 +1087,16 @@
     "thread": "https://messing-about.com/forums/topic/12946-lapwing-27-lula/#comments",
     "album": null,
     "video": "https://photos.google.com/share/AF1QipOc6Xf2ZeT94Jz-lbVDk6Lk6EDgdo90bvFq-G51Gv8e1A2nLHyRpm0HWiulFcoheA?key=LVBNZDNZUnF3eVhWTVc3TjFoRnFVRkxnWGk5Z1pn",
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/4774a92e11b9b3f8.webp",
+      "photos/2fa1b9b46b5a1300.webp",
+      "photos/728aedcafed8d1b1.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/4774a92e11b9b3f8.webp",
+      "photos/2fa1b9b46b5a1300.webp",
+      "photos/728aedcafed8d1b1.webp"
     ]
   },
   {
@@ -1014,12 +1110,13 @@
     "video": "https://youtu.be/0rRIpejJ3-E",
     "localPhotos": [
       "photos/ff2f9cc3b9a72a98.webp",
+      "photos/07df7a574a949992.webp",
       "photos/fc6cec97d89d1b2d.webp"
     ],
     "category": "Sailboats",
     "photoSlots": [
       "photos/ff2f9cc3b9a72a98.webp",
-      false,
+      "photos/07df7a574a949992.webp",
       "photos/fc6cec97d89d1b2d.webp"
     ]
   },
@@ -1032,12 +1129,16 @@
     "thread": "https://messing-about.com/forums/topic/9387-lapwing-20-aka-hirilond%C3%AB/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/e9fb4a627ae2b268.webp",
+      "photos/406cded164ac5b64.webp",
+      "photos/ac0abc24c0f9e9c4.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/e9fb4a627ae2b268.webp",
+      "photos/406cded164ac5b64.webp",
+      "photos/ac0abc24c0f9e9c4.webp"
     ]
   },
   {
@@ -1049,12 +1150,16 @@
     "thread": "https://messing-about.com/forums/topic/9269-marissa-eco-18-went-to-europe-photos-of-build/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/023f2773e7afd6e0.webp",
+      "photos/05a7c07e8589581f.webp",
+      "photos/88360dd02ffe627c.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/023f2773e7afd6e0.webp",
+      "photos/05a7c07e8589581f.webp",
+      "photos/88360dd02ffe627c.webp"
     ]
   },
   {
@@ -1067,13 +1172,15 @@
     "album": null,
     "video": null,
     "localPhotos": [
-      "photos/96c5b5c2c2535bd7.webp"
+      "photos/7ca087e53bebd7f4.webp",
+      "photos/96c5b5c2c2535bd7.webp",
+      "photos/1031082827733cba.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
+      "photos/7ca087e53bebd7f4.webp",
       "photos/96c5b5c2c2535bd7.webp",
-      false
+      "photos/1031082827733cba.webp"
     ]
   },
   {
@@ -1086,12 +1193,13 @@
     "album": "https://photos.app.goo.gl/pi5iHmK9rWZnhLUQ9",
     "video": null,
     "localPhotos": [
+      "photos/3b995076a89c0128.webp",
       "photos/e85e68664c361eb4.webp",
       "photos/427f3287347747ec.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
+      "photos/3b995076a89c0128.webp",
       "photos/e85e68664c361eb4.webp",
       "photos/427f3287347747ec.webp"
     ]
@@ -1187,12 +1295,15 @@
     "thread": "https://messing-about.com/forums/topic/10340-marissa-63/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/25e076b980b2406c.webp",
+      "photos/5540ca5425a37d78.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
+      "photos/25e076b980b2406c.webp",
       false,
-      false,
-      false
+      "photos/5540ca5425a37d78.webp"
     ]
   },
   {
@@ -1247,12 +1358,14 @@
     "album": null,
     "video": null,
     "localPhotos": [
+      "photos/b96d918c5ab4174a.webp",
+      "photos/c2ec883725838241.webp",
       "photos/076f79e409a8c379.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
+      "photos/b96d918c5ab4174a.webp",
+      "photos/c2ec883725838241.webp",
       "photos/076f79e409a8c379.webp"
     ]
   },
@@ -1265,12 +1378,16 @@
     "thread": "https://messing-about.com/forums/topic/10754-bb-yacht-design-marissa-%E2%80%98salty%E2%80%99-for-sale/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/30321435d03d6490.webp",
+      "photos/90023f01563bf4d7.webp",
+      "photos/f161a085ad5f0935.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/30321435d03d6490.webp",
+      "photos/90023f01563bf4d7.webp",
+      "photos/f161a085ad5f0935.webp"
     ]
   },
   {
@@ -1324,11 +1441,14 @@
     "thread": "https://messing-about.com/forums/topic/9499-ocracoke-21/?tab=comments#comment-85207",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/8a485c0b2df4e318.webp",
+      "photos/ede9efebfa52607a.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
+      "photos/8a485c0b2df4e318.webp",
+      "photos/ede9efebfa52607a.webp",
       false
     ]
   },
@@ -1341,12 +1461,16 @@
     "thread": "https://messing-about.com/forums/topic/7419-okcracoke-20-in-nz/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/64f2fc75cfbc2bb9.webp",
+      "photos/3fb26b47a1038796.webp",
+      "photos/1b8e013e92ff9172.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/64f2fc75cfbc2bb9.webp",
+      "photos/3fb26b47a1038796.webp",
+      "photos/1b8e013e92ff9172.webp"
     ]
   },
   {
@@ -1379,12 +1503,16 @@
     "thread": "https://messing-about.com/forums/topic/9890-an-other-oc20-build/?tab=comments#comment-90592",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/bb43ea11be0d8d86.webp",
+      "photos/2ba655eef755ab2a.webp",
+      "photos/56d0229a03728451.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/bb43ea11be0d8d86.webp",
+      "photos/2ba655eef755ab2a.webp",
+      "photos/56d0229a03728451.webp"
     ]
   },
   {
@@ -1396,12 +1524,16 @@
     "thread": "https://messing-about.com/forums/topic/8455-fishman38-ok20/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/e1e31c9a73c19e78.webp",
+      "photos/c3ed40e65e4d225a.webp",
+      "photos/f8428b687d009dc2.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/e1e31c9a73c19e78.webp",
+      "photos/c3ed40e65e4d225a.webp",
+      "photos/f8428b687d009dc2.webp"
     ]
   },
   {
@@ -1413,12 +1545,16 @@
     "thread": "https://messing-about.com/forums/topic/9637-ocracoke-20-in-oz/#comments",
     "album": "https://photos.app.goo.gl/dtsnk2ULNDDXE62D8",
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/ba16c802ccd8e5ba.webp",
+      "photos/c69b85b917e25d04.webp",
+      "photos/1311106786a69dcf.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/ba16c802ccd8e5ba.webp",
+      "photos/c69b85b917e25d04.webp",
+      "photos/1311106786a69dcf.webp"
     ]
   },
   {
@@ -1472,12 +1608,16 @@
     "thread": "https://messing-about.com/forums/topic/10448-oc20b-in-biloxi-ms-usa/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/1fe2166c4921f04b.webp",
+      "photos/6231c31e748a241d.webp",
+      "photos/b7e52fc3a6a35c1f.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/1fe2166c4921f04b.webp",
+      "photos/6231c31e748a241d.webp",
+      "photos/b7e52fc3a6a35c1f.webp"
     ]
   },
   {
@@ -1506,10 +1646,12 @@
     "thread": "https://messing-about.com/forums/topic/9239-ocracoke-24-lucky13/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/8162b94097514e84.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
+      "photos/8162b94097514e84.webp",
       null,
       null
     ]
@@ -1523,10 +1665,12 @@
     "thread": "https://messing-about.com/forums/topic/10636-ocracoke-24-7/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/a8f3d0c93f9ad576.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
+      "photos/a8f3d0c93f9ad576.webp",
       null,
       null
     ]
@@ -1601,12 +1745,16 @@
     "thread": "https://messing-about.com/forums/topic/10120-Ocracoke 256-in-vanuatu/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/1b0a36c608957ceb.webp",
+      "photos/91abbe5c6dc5b389.webp",
+      "photos/9b53c0b4b728edbe.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/1b0a36c608957ceb.webp",
+      "photos/91abbe5c6dc5b389.webp",
+      "photos/9b53c0b4b728edbe.webp"
     ]
   },
   {
@@ -1618,12 +1766,16 @@
     "thread": "https://messing-about.com/forums/topic/10127-ocracoke-256-5/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/a56c118793288d03.webp",
+      "photos/1077b58515590983.webp",
+      "photos/78e623557f02edd8.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/a56c118793288d03.webp",
+      "photos/1077b58515590983.webp",
+      "photos/78e623557f02edd8.webp"
     ]
   },
   {
@@ -1635,12 +1787,16 @@
     "thread": "https://messing-about.com/forums/topic/9974-ocracoke-256-3/",
     "album": "https://photos.app.goo.gl/g3T657PwpgXcHG7q8",
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/dc8a151a0a5368db.webp",
+      "photos/6e09dede78599b8d.webp",
+      "photos/0f679090cc00fa73.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/dc8a151a0a5368db.webp",
+      "photos/6e09dede78599b8d.webp",
+      "photos/0f679090cc00fa73.webp"
     ]
   },
   {
@@ -1671,10 +1827,12 @@
     "thread": "https://messing-about.com/forums/topic/10565-ob-20-center-console/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/b8b728552dba1c93.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
+      "photos/b8b728552dba1c93.webp",
       null,
       null
     ]
@@ -1710,12 +1868,14 @@
     "album": null,
     "video": null,
     "localPhotos": [
+      "photos/e658dcc7897bbc59.webp",
+      "photos/c426fde81e22e25b.webp",
       "photos/c60a0e3ceee66ffb.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
+      "photos/e658dcc7897bbc59.webp",
+      "photos/c426fde81e22e25b.webp",
       "photos/c60a0e3ceee66ffb.webp"
     ]
   },
@@ -1728,12 +1888,16 @@
     "thread": "https://messing-about.com/forums/topic/10861-nz-ob20-54/#comments",
     "album": "https://photos.app.goo.gl/5SoZzrzshBC891Yq5",
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/46a7437d463488c5.webp",
+      "photos/7881a11489136fe4.webp",
+      "photos/00b269e7c87068be.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/46a7437d463488c5.webp",
+      "photos/7881a11489136fe4.webp",
+      "photos/00b269e7c87068be.webp"
     ]
   },
   {
@@ -1745,11 +1909,14 @@
     "thread": "https://messing-about.com/forums/topic/10097-utah-ob20/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/195c10c27b6fcbc1.webp",
+      "photos/7d27f0d485004318.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
+      "photos/195c10c27b6fcbc1.webp",
+      "photos/7d27f0d485004318.webp",
       null
     ]
   },
@@ -1783,10 +1950,12 @@
     "thread": "https://messing-about.com/forums/topic/9835-aussie-open-ob-20-26/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/19f602d679a78925.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
+      "photos/19f602d679a78925.webp",
       null,
       null
     ]
@@ -1800,12 +1969,15 @@
     "thread": "https://messing-about.com/forums/topic/8443-outer-banks-20/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/2bb54c5cc0097048.webp",
+      "photos/34675b0970ca7d76.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
       false,
-      false,
-      false
+      "photos/2bb54c5cc0097048.webp",
+      "photos/34675b0970ca7d76.webp"
     ]
   },
   {
@@ -1819,13 +1991,14 @@
     "video": "https://youtu.be/hA3ibS5tvQU",
     "localPhotos": [
       "photos/8251fe6dfb96a08b.webp",
-      "photos/266574ab70c8c41d.webp"
+      "photos/266574ab70c8c41d.webp",
+      "photos/2c12bbd62f87faa2.webp"
     ],
     "category": "Powerboats",
     "photoSlots": [
       "photos/8251fe6dfb96a08b.webp",
       "photos/266574ab70c8c41d.webp",
-      false
+      "photos/2c12bbd62f87faa2.webp"
     ]
   },
   {
@@ -1858,10 +2031,12 @@
     "thread": "https://messing-about.com/forums/topic/8760-ob-24-2/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/beda6dd014a8bb5b.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
+      "photos/beda6dd014a8bb5b.webp",
       null,
       null
     ]
@@ -1875,12 +2050,16 @@
     "thread": "https://messing-about.com/forums/topic/10031-outer-banks-26-1/#comments",
     "album": "https://goo.gl/photos/42vU3BKQDsnMxbPp9",
     "video": "https://www.youtube.com/watch?v=st5rF_CpAek&feature=youtu.be",
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/d28e85ca21d62e23.webp",
+      "photos/86f5494ee3fcc581.webp",
+      "photos/0aee004ab7223cb5.webp"
+    ],
     "category": "Powerboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/d28e85ca21d62e23.webp",
+      "photos/86f5494ee3fcc581.webp",
+      "photos/0aee004ab7223cb5.webp"
     ]
   },
   {
@@ -1892,11 +2071,14 @@
     "thread": "https://messing-about.com/forums/topic/10812-catspaw-8-799/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/6c8e1da4b17b615e.webp",
+      "photos/1b6e9fe157f58dc7.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
+      "photos/6c8e1da4b17b615e.webp",
+      "photos/1b6e9fe157f58dc7.webp",
       null
     ]
   },
@@ -1909,12 +2091,16 @@
     "thread": "https://messing-about.com/forums/topic/10451-any-interest-in-a-catspaw-build-also-featuring-rabbits/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/3e74ce3ebf808e8f.webp",
+      "photos/1fc2b3eb66c1b9bf.webp",
+      "photos/776748924e543302.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/3e74ce3ebf808e8f.webp",
+      "photos/1fc2b3eb66c1b9bf.webp",
+      "photos/776748924e543302.webp"
     ]
   },
   {
@@ -1926,12 +2112,16 @@
     "thread": "https://messing-about.com/forums/topic/10712-catnip-a-two-paw-7/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/84c989f77e60b9dc.webp",
+      "photos/6fa9f2f8a5225db9.webp",
+      "photos/e06fa89cdcded95a.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/84c989f77e60b9dc.webp",
+      "photos/6fa9f2f8a5225db9.webp",
+      "photos/e06fa89cdcded95a.webp"
     ]
   },
   {
@@ -1943,12 +2133,16 @@
     "thread": "https://messing-about.com/forums/topic/10653-building-a-two-paw-8-for-trailer-camping/",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/494e08944843e6a6.webp",
+      "photos/cf91b135b3cfe976.webp",
+      "photos/1a4af79b94d8a95e.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/494e08944843e6a6.webp",
+      "photos/cf91b135b3cfe976.webp",
+      "photos/1a4af79b94d8a95e.webp"
     ]
   },
   {
@@ -2002,12 +2196,16 @@
     "thread": null,
     "album": "https://photos.app.goo.gl/o27nuHSh4y4zX17q8",
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/afe6363bca1df72d.webp",
+      "photos/8e3cca38c4aa32a9.webp",
+      "photos/9e55170a8906e448.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/afe6363bca1df72d.webp",
+      "photos/8e3cca38c4aa32a9.webp",
+      "photos/9e55170a8906e448.webp"
     ]
   },
   {
@@ -2060,10 +2258,12 @@
     "thread": "https://photos.google.com/share/AF1QipMXh1ApsNW64sM_ZNd1Z1wxA82z_rkclj2PEYUQOaHRvVMkDFySZb4pDdPdcNIksA?key=TUtVSXZtQmFYYWpxUGtOWTBPem44WEtodWJGNHhR&pli=1",
     "album": "https://photos.google.com/share/AF1QipMXh1ApsNW64sM_ZNd1Z1wxA82z_rkclj2PEYUQOaHRvVMkDFySZb4pDdPdcNIksA?key=TUtVSXZtQmFYYWpxUGtOWTBPem44WEtodWJGNHhR&pli=1",
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/5b3df2c527e04287.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/5b3df2c527e04287.webp",
       null,
       null
     ]
@@ -2077,12 +2277,16 @@
     "thread": "https://messing-about.com/forums/topic/8440-princess-26/?do=findComment&comment=80190",
     "album": "https://photos.app.goo.gl/v3wKTXu9Kb53JxWp9",
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/d5dc9ad2ff029dc8.webp",
+      "photos/1eea6acb5cb85327.webp",
+      "photos/420e6580f65c934c.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/d5dc9ad2ff029dc8.webp",
+      "photos/1eea6acb5cb85327.webp",
+      "photos/420e6580f65c934c.webp"
     ]
   },
   {
@@ -2094,10 +2298,12 @@
     "thread": "https://messing-about.com/forums/topic/12581-spindrift-10-build-by-a-9th-grade-girl/",
     "album": null,
     "video": "https://youtu.be/uutQ1r6CDFs",
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/6058cecb8298b227.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/6058cecb8298b227.webp",
       null,
       null
     ]
@@ -2111,10 +2317,12 @@
     "thread": "https://messing-about.com/forums/topic/12029-spindrift-10-1329-seabiscuit/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/c18a3ce7409bcc87.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
+      "photos/c18a3ce7409bcc87.webp",
       null,
       null
     ]
@@ -2246,12 +2454,16 @@
     "thread": "https://messing-about.com/forums/topic/5963-spindrift-733-10-ft-nesting-version/#comments",
     "album": null,
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/0ffe31a4fa39c22f.webp",
+      "photos/d418e85219e94eb0.webp",
+      "photos/4ce7cc96275b2adf.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
-      false
+      "photos/0ffe31a4fa39c22f.webp",
+      "photos/d418e85219e94eb0.webp",
+      "photos/4ce7cc96275b2adf.webp"
     ]
   },
   {
@@ -2339,11 +2551,14 @@
     "thread": "https://messing-about.com/forums/topic/4977-spindrift-11n-composite/?tab=comments#comment-41561",
     "album": "https://messing-about.com/forums/topic/5012-spindrift-11n-composite-progress/",
     "video": null,
-    "localPhotos": [],
+    "localPhotos": [
+      "photos/c57b4195898d2810.webp",
+      "photos/bbf715286cabd5a5.webp"
+    ],
     "category": "Sailboats",
     "photoSlots": [
-      false,
-      false,
+      "photos/c57b4195898d2810.webp",
+      "photos/bbf715286cabd5a5.webp",
       null
     ]
   },
