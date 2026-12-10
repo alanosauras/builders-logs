@@ -38,8 +38,9 @@ article{display:grid;grid-template-columns:50px clamp(164px,17vw,182px) minmax(0
  .links{gap:10px;font-size:13px}
  .categories button{padding:5px 8px}
 }
-.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}.prop{display:inline-block;width:.9em;height:.9em;vertical-align:-.06em;color:#171717}.perf-legend{display:inline-flex;align-items:center;gap:.3em}.boat-title{display:flex;align-items:center;gap:4px}.boat-title h2{min-width:0}.boat-title .prop{flex:none}</style>
+.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}.prop{display:inline-block;width:.9em;height:.9em;vertical-align:-.06em;color:#171717}.perf-legend{display:inline-flex;align-items:center;gap:.3em}.boat-title{display:flex;align-items:center;gap:4px}.boat-title h2{min-width:0}.boat-title .prop{flex:none}.site-nav{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:16px;white-space:nowrap;background:white;border-bottom:1px solid #aab4ba;margin-bottom:10px;font-size:14px}.site-nav a{display:block;padding:7px 0}.site-nav a[hidden]{display:none}.site-nav a:last-child{overflow:hidden;text-overflow:ellipsis}.hull-label{margin-inline-start:.35em;white-space:nowrap}</style>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="propeller" viewBox="0 0 32 32"><g fill="currentColor"><path id="blade" d="M14 14C16 10 14 7 12 4C11 2 14 1 18 1C24 1 27 5 25 9C23 12 19 14 17 16Z"/><use href="#blade" transform="rotate(120 16 16)"/><use href="#blade" transform="rotate(240 16 16)"/><circle cx="16" cy="16" r="4.5"/></g><circle cx="16" cy="16" r="2" fill="white"/></symbol></svg>
+<nav class="site-nav" aria-label="B&amp;B website"><a href="https://bandbyachtdesigns.com/">B&amp;B homepage</a><a id="design-page" hidden></a></nav>
 <h1>B&amp;B Builder Logs</h1>
 <p class="intro">Explore boats built from B&amp;B plans and kits through builders’ photos, videos, and accounts from the workshop and the water. <a href="https://forms.gle/RQWB4Fr8MJyc5sxDA">Submit your finished boat</a>. <span class="perf-legend"><svg class="prop" aria-hidden="true"><use href="#propeller"/></svg> Builder-reported performance</span></p>
 <nav class="categories" aria-label="Boat category"></nav><header><label for="design">Boat design</label><select id="design"><option value="">All designs</option></select><label><input type="checkbox" id="show-previews" checked> Show log previews</label><output id="count"></output></header>
@@ -77,7 +78,7 @@ const categories=['Paddle','Sailboats','Powerboats'];
 let category=categories.includes(params.get('category'))?params.get('category'):builds.find(b=>b.design===initialDesign)?.category||'';
 let recent = params.get('view') === 'recent';
 if (recent) category = '';
-const nav=document.querySelector('nav');
+const nav=document.querySelector('.categories');
 const spindriftGroup = 'all-spindrifts';
 function isSpindrift(design){return /^Spindrift\b/i.test(design)}
 function matchesDesign(design,selection){
@@ -110,7 +111,52 @@ recentButton.value='recent';
 recentButton.onclick=()=>{recent=!recent;category='';updateDesigns();saveFilters()};
 updateDesigns();
 if(!recent && [...select.options].some(option=>option.value===initialDesign))select.value=initialDesign;
+const designPaths={
+  "Bay River Skiff 15": "bay-river-skiff/",
+  "Bay River Skiff 15mk2": "bay-river-skiff/",
+  "Belhaven 19": "belhaven/",
+  "Birder 2": "birder",
+  "Cape Lookout 28": "cl28",
+  "Core Sound 15": "cs15",
+  "Core Sound 17": "core-sound-17/",
+  "Core Sound 17 Mk3": "cs17mk3",
+  "Core Sound 20": "core-sound-20",
+  "Core Sound 20 Mk2": "core-sound-20",
+  "Core Sound 20 Mk3": "cs20mk3",
+  "EC22": "ec-22",
+  "Flyfisher": "flyfisher",
+  "Jessy 12": "jessy12",
+  "Jessy 15": "jessy15",
+  "Jessy 17": "jessy17",
+  "Lapwing": "lapwing",
+  "Marissa": "marissa/",
+  "Moccasin 14": "moccasin14",
+  "Ocracoke 20": "ocracoke-20",
+  "Ocracoke 20 B": "ocracoke20b",
+  "Ocracoke 24": "ocracoke-24",
+  "Ocracoke 256": "ocracoke-256",
+  "Outer Banks 20": "ob-20",
+  "Outer Banks 24": "ob-24",
+  "Outer Banks 26": "OB26",
+  "Princess 22": "princess",
+  "Princess 26": "princess26",
+  "all-spindrifts": "spindrift",
+  "Paw Two 7": "dinghies-and-tenders/catspaw-pram/two-paw-7/",
+  "Paw Two 8": "dinghies-and-tenders/catspaw-pram/two-paw-8/",
+  "Paw cats 8": "dinghies-and-tenders/catspaw-pram/catspaw-8/",
+  "Spindrift 9N": "s9",
+  "Spindrift 10": "s10",
+  "Spindrift 10N": "s10",
+  "Spindrift 11": "s11",
+  "Spindrift 11N": "s11",
+  "Spindrift 12": "s12",
+  "Jessy": "powerboats/jessy-skiffs-12-17/"
+};
 function render(){
+ const designLink=document.querySelector('#design-page');
+ const path=recent ? null : designPaths[select.value];
+ designLink.hidden=!path;
+ if(path){designLink.href='https://bandbyachtdesigns.com/'+path;designLink.textContent=select.value===spindriftGroup?'Spindrift designs':select.value+' design'}else{designLink.removeAttribute('href')}
  main.replaceChildren();
  const rows=recent ? recentBuilds : builds.filter(b=>(!category||b.category===category)&&matchesDesign(b.design,select.value));
  document.querySelector('output').textContent=rows.length+' builds';
@@ -125,7 +171,7 @@ function render(){
   const heading=add(title,'h2',b.design,'line');
   heading.title=b.design;
   const hullLabel=Number.isFinite(number(b))?'Hull #'+b.hull:'Hull unknown';
-  heading.append(', '+hullLabel);
+  heading.append(',');add(heading,'span',' '+hullLabel,'hull-label');
   if(b.name)add(heading,'span',', '+b.name,'desktop-boat-name');
   if(b.name)add(info,'small',b.name,'line').title=b.name;
   if(b.location)add(info,'small',b.location,'location');
