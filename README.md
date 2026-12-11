@@ -4,6 +4,25 @@ Browse finished B&B boats by design and hull number. The catalog brings together
 
 [Live catalog](https://alanosauras.github.io/builders-logs/) · [Ten recently added logs](https://alanosauras.github.io/builders-logs/?view=recent) · [Builder submission form](https://forms.gle/RQWB4Fr8MJyc5sxDA)
 
+## Catalog layout and editorial rules
+
+The following describes the proposed card layout in Alan’s review preview. The maintenance instructions farther down describe the live catalog and its current JSON fields.
+
+- **Main card.** Use black text. Show the design, hull number or “Hull unknown,” boat name and agreed city-level location when known, and the verified boat photos. Keep the optional **Info box** to two or three sentences of existing builder or B&B copy cleared for public use. Leave unknown optional details blank.
+- **About this boat.** Use one expandable section beneath the card and show only groups with material. Use consistent labels for the Messing About forum build log, builder website or blog, B&B articles, outside articles, photo albums, YouTube channels and videos. Keep the verified forum page count and a summary of up to three sentences with the forum link. Point readers to the original material for the full story.
+- **Builder reports.** Give performance, finished weight and testimonials their own fields inside **About this boat**. Attribute figures to the builder, state reported test or weighing conditions, and label estimates.
+- **Filters.** **With videos** finds boats with a linked video, series or relevant YouTube channel. **Featured builds** is a handpicked selection.
+- **Privacy.** Omit builders’ and owners’ personal names from public copy, captions, credits, quotes, link labels and public catalog data fields. Use neutral link labels for outside sources, whose pages may identify their authors. Use names privately when needed to verify the boat. Check legacy copy and captions for identifiers before migrating them.
+
+## Monthly Builder Log review
+
+The **B&B Monthly Builder Log Review** scheduled task runs on the first Monday of each month around 8 a.m. Eastern, beginning January 4, 2027. To change its schedule, sources or email format, edit the task under **Scheduled** in ChatGPT. This README records the workflow. The weekly **B&B Builder Watch** can supply leads for the monthly review.
+
+1. Search the public Messing About B&B forum, YouTube, builder sites and other relevant public sources. Compare finds with the current catalog on GitHub and earlier recommendations. Verify the actual boat by design and hull number where possible, supported by the boat name, thread ID, photos or other evidence. Flag uncertain matches for Alan.
+2. Propose a new entry for a verified finished B&B boat missing from the catalog. For existing entries, propose additions that fill a meaningful gap, such as the first verified video or a newly found channel devoted to that specific boat. A later owner’s channel belongs on the original boat’s log. Preserve the existing entry, including its copy and links. Skip routine forum replies, routine uploads from already-linked channels, sale listings and ownership changes.
+3. Email Alan a short private review with one section for each proposed new entry or addition. Show the relevant existing fields in **black** and exact proposed additions in **red**. For a new boat, show the full proposed entry in red. Use “Existing” and “Proposed addition” labels so the distinction also works without color. Include the verified design and hull number when available, direct source links and a sentence on why each proposal belongs. Send a short note if nothing qualifies. If email delivery is unavailable, put the review and delivery issue in the scheduled task result.
+4. Wait for Alan’s separate approval before changing GitHub or posting publicly. Keep proposed public copy brief and link to the source.
+
 ## Start with the private builder spreadsheet
 
 **Alan maintains the B&B builder spreadsheet as the authoritative hull register.** B&B continues to record kit and plan sales and assign hull numbers there. GitHub holds the selected public logs. The two are maintained separately. Serious checks of hull identity, ownership, duplicate entries or conflicting locations require access to the current private spreadsheet. Ask Alan for a lookup if you lack access. An old export is a snapshot.
@@ -11,7 +30,7 @@ Browse finished B&B boats by design and hull number. The catalog brings together
 1. Gather the candidate from a Google Form response, builder email, forum thread or Builder Watch. Confirm the actual boat was finished. A kit sale alone establishes a register entry, not a finished build.
 2. Look for the same forum thread ID first. The old forum uses `/topic/10340-…` and the newer forum uses `/threads/….10340/` for the same thread. Then cross-reference **design variant plus hull number** in the current spreadsheet and all three catalog data files. Numbers repeat across designs, and one builder may own several boats.
 3. Check the boat name, photos, city and state/province, and launch evidence. Use the builder’s name or email privately to distinguish candidates. A sailing destination may differ from the builder’s location. Leave uncertain fields blank. Bring conflicting hull assignments to Alan before changing them.
-4. Confirm the material is suitable for public use. Publish the boat name and agreed city-level location. Keep personal contact details, street addresses, purchase records, private correspondence and spreadsheet exports out of this public repository, including issues and pull requests.
+4. Confirm the material is suitable for public use. Publish the boat name and agreed city-level location. Keep builders’ and owners’ personal names, personal contact details, street addresses, purchase records, private correspondence and spreadsheet exports out of this public repository, including issues and pull requests.
 5. Alan reviews proposed additions before publication. Form responses and Builder Watch findings are leads for manual review. A completion announcement can document a launch; label it as such unless a construction diary is verified.
 
 ## Add one finished boat using GitHub
