@@ -6,13 +6,10 @@ Browse finished B&B boats by design and hull number. The catalog brings together
 
 ## Catalog layout and editorial rules
 
-The following describes the proposed card layout in Alan’s review preview. The maintenance instructions farther down describe the live catalog and its current JSON fields.
-
-- **Main card.** Use black text. Show the design, hull number or “Hull unknown,” boat name and agreed city-level location when known, and the verified boat photos. Keep the optional **Info box** to two or three sentences of existing builder or B&B copy cleared for public use. Leave unknown optional details blank.
-- **About this boat.** Use one expandable section beneath the card and show only groups with material. Use consistent labels for the Messing About forum build log, builder website or blog, B&B articles, outside articles, photo albums, YouTube channels and videos. Keep the verified forum page count and a summary of up to three sentences with the forum link. Point readers to the original material for the full story.
-- **Builder reports.** Give performance, finished weight and testimonials their own fields inside **About this boat**. Attribute figures to the builder, state reported test or weighing conditions, and label estimates.
-- **Filters.** **With videos** finds boats with a linked video, series or relevant YouTube channel. **Featured builds** is a handpicked selection.
-- **Privacy.** Omit builders’ and owners’ personal names from public copy, captions, credits, quotes, link labels and public catalog data fields. Use neutral link labels for outside sources, whose pages may identify their authors. Use names privately when needed to verify the boat. Check legacy copy and captions for identifiers before migrating them.
+- **Main card.** Use black text. Show the design, hull number or “Hull unknown,” boat name, agreed city-level location when known, and verified boat photos.
+- **Description.** Show two or three sentences based on the build thread, builder site or best available material. If there is no usable information, display “No information available.” Keep the description visible and use **Read more** for longer notes, reported performance, finished weight or a testimonial. Attribute figures and label estimates.
+- **Links.** Put the forum, website, blog, articles, albums and videos beneath the description. Links wrap as space allows. Include the verified forum page count when available. Point readers to the original material for the full story.
+- **Privacy.** Keep builder and owner names out of card copy, captions, credits, quotes and link labels. Use neutral link labels for outside sources, whose pages may identify their authors. Use names privately when verifying a boat.
 
 ## Monthly Builder Log review
 
@@ -49,7 +46,7 @@ The **B&B Monthly Builder Log Review** scheduled task runs on the first Monday o
   "category": "Sailboats",
   "name": null,
   "location": null,
-  "comments": null,
+  "description": null,
   "thread": null,
   "album": null,
   "video": null,
@@ -63,7 +60,8 @@ The **B&B Monthly Builder Log Review** scheduled task runs on the first Monday o
 | `design`, `hull` | Store the hull as a **string**, e.g. `"809"`. If a finished boat has been approved with an unknown hull, follow the existing unique `unkn1`, `unkn2` convention within that design. Check all data files before choosing the key. The page displays it as “Unknown.” |
 | `category` | Exactly `Paddle`, `Sailboats` or `Powerboats`. |
 | `name`, `location` | Boat name and publishable city, state/province and country when known. Use JSON `null` for missing values. |
-| `comments` | Original builder or B&B notes. Preserve existing wording when adding research. |
+| `description` | Reviewed card text, usually two or three sentences. Set this on new records. It takes precedence over the migrated text in `catalog-notes.json`. |
+| `note`, `testimonial` | Optional reviewed text shown under **Read more**. Omit personal names. |
 | `thread`, `album`, `video` | Public HTTP(S) destinations. Test them signed out. A blog, report or launch announcement can occupy the thread field; its preview label can describe the source precisely. |
 | `photoSlots` | Three positions, left to right. A local path such as `"photos/marissa-63-framing.webp"` displays an image. `false` draws an outlined rectangle for a known missing photo. `null` reserves a position with no known photo. |
 | `localPhotos` | List just the working local paths, in the same order as the occupied slots. The page also uses this field as a fallback on older records. |
@@ -74,9 +72,10 @@ The **B&B Monthly Builder Log Review** scheduled task runs on the first Monday o
 | File | What it controls |
 | --- | --- |
 | [builds.json](builds.json) | The main imported catalog, including subsequent corrections to those records. |
-| [spindrift-updates.json](spindrift-updates.json) | Earlier additions plus photo overrides. An override replaces the matching record’s photo slots and local paths at display time and appends any credit to its comments. |
+| [spindrift-updates.json](spindrift-updates.json) | Earlier additions plus photo overrides. An override replaces the matching record’s photo slots and local paths at display time. |
 | [additional-builds.json](additional-builds.json) | Later approved additions. Append new records here in publication order. |
-| [log-previews.json](log-previews.json) | Optional source labels, page counts, summaries and alternate working links, keyed by the **exact** thread URL in the record. |
+| [log-previews.json](log-previews.json) | Optional source labels, page counts and alternate working links, keyed by the **exact** thread URL in the record. |
+| [catalog-notes.json](catalog-notes.json) | Reviewed descriptions and supplemental notes for the original catalog, keyed by design and hull. A duplicate design/hull can include its thread URL as a third key element. |
 | [index.html](index.html) | Layout, filters, sorting, rendering, propeller legend, submission-form link and mobile styling. |
 
 Find the record in its owning file and edit it there. The page loads the main catalog first, then the Spindrift additions, then the later additions. It skips an added record when an exact design/hull pair already exists. **Appending a duplicate will not update the original.** Some imported entries share a design/hull but point to different sources; inspect both before combining anything.
@@ -87,7 +86,7 @@ For a hull or design correction, check for a collision and update any matching p
 
 - **Photos.** Aim for three distinct, verified photos per boat. An approved, completed boat can be published with fewer and filled in later. Label video thumbnails separately. Prefer an early construction view, a later build detail and a launch or underway shot. Confirm the boat in the actual post; replies can show someone else’s boat. Use the largest available original, check orientation, and open every saved file at full size. A small forum preview can look fine in the row but disappointing when opened. Preserve resolution, avoid upscaling and record a quality limitation in the change description. For replaced photos, identify the source post and whether each is the original or a substitute.
 - **Recovery.** Try the original file, the migrated thread using its numeric ID, the builder’s album and the Wayback Machine. When a lost category page has no capture, look for individual archived diary installments. Verify a capture contains the build itself and its pictures. Save accepted photos locally so future changes on the forum cannot break them.
-- **Previews.** Read the relevant posts before writing one short sentence about what a visitor will find. Verify the final page from the forum pagination. Omit the count for blogs, albums and unverified threads. A preview entry can look like `{"label":"Build thread","pages":6,"summary":"The builder documents fitting the nesting bulkheads and testing the nested hull."}` under its source URL. A verified Wayback or migrated destination can go in an optional `url` field. Previews appear automatically.
+- **Previews.** Read the relevant posts before writing one short sentence about what a visitor will find. Verify the final page from the forum pagination. Omit the count for blogs, albums and unverified threads. Put the approved summary in the record’s `description` or edit its reviewed entry in `catalog-notes.json`. A source entry can look like `{"label":"Build thread","pages":6}` under its source URL. A verified Wayback or migrated destination can go in an optional `url` field.
 - **Performance.** Attribute numbers to the boat that was actually tested. Keep knots separate from mph and litres/hour separate from gallons/hour. Include engine, prop, RPM, load, current and test conditions where reported. Distinguish an initial prop trial from later results and an estimate from a measurement. Record direct post links in the review notes. Submit newly found figures to Alan for review before adding them publicly. The performance filter uses the `performance` field.
 
 For a builder-reported finished weight already present in the comments, set `finishedWeight` to `true`. To add a verified figure from the linked log, set it to a sentence with units and weighing conditions. Label estimates explicitly. Update the visible date and the `datetime` on the title’s `<time>` element when publishing changes.
@@ -112,10 +111,10 @@ Before and after merging, verify:
 
 - The page loads, the affected model’s count is correct, and a new boat appears once under its design and in Recently added.
 - Each photo opens, the source links reach the right boat, and named but missing photos have the intended blank rectangles.
-- **Read more** appears for overflowing descriptions. Test the finished-weight and performance checkboxes individually and together, tap the expanded note to dismiss it, and check the propeller against the actual performance text.
+- The description and links are visible, and **Read more** opens any supplemental notes. Test the finished-weight and performance checkboxes individually and together, tap the expanded note to dismiss it, and check the propeller against the actual performance text.
 - On a phone, the three photos share one row above the description. On a tablet or desktop, check the title, three-photo strip, description and the link labels.
 - After merging to `main`, check the Pages deployment in GitHub Actions, then open the affected design on the public site. If the old version appears, refresh and check the published JSON and photo paths directly.
 
-If a log disappears, check the category/design filter, JSON syntax, exact design/hull pair and whether an earlier file already contains it. If an image edit seems ignored, check the Spindrift photo overrides and filename case. If preview text disappears after a link repair, compare the preview key with the record’s thread URL character for character.
+If a log disappears, check the category/design filter, JSON syntax, exact design/hull pair and whether an earlier file already contains it. If an image edit seems ignored, check the Spindrift photo overrides and filename case. If a link label or page count disappears after a link repair, compare the source key with the record’s thread URL character for character.
 
 To undo a published change, revert the relevant commit or merged pull request. For a command-line checkout, use `git revert COMMIT_SHA`, review the resulting change, and publish it through the same branch workflow. For a multi-file repair, revert the data and its associated photo changes together, then recheck the live log.

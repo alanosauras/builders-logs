@@ -4,9 +4,9 @@
 <title>B&amp;B Builder Logs</title>
 <base target="_blank">
 <style>
-*{box-sizing:border-box}body{background:white;color:#252e35;font:15px/1.45 Arial,sans-serif;margin:32px auto;padding:0 20px;max-width:1120px}h1{font:600 30px Georgia,serif;margin:0 0 6px}.intro{margin:0 0 16px}
-header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-bottom:16px;border-bottom:2px solid #657782}select,button{font:inherit}select{background:white;border:1px solid #aab3ba;border-radius:3px;padding:6px}output{margin-left:auto;color:#59636b}
-article{display:grid;grid-template-columns:50px clamp(164px,17vw,182px) minmax(0,1fr) clamp(240px,30vw,330px);align-items:center;gap:9px;height:100px;border-bottom:1px solid #aab4ba}h2,p{margin:0}h2{font-size:16px}small{display:block;color:#606970}.line{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.links{display:flex;gap:8px;white-space:nowrap}a,button{color:#285575}button{padding:0;border:0;background:none;text-decoration:underline;cursor:pointer}.excerpt{font-size:14px;line-height:1.45;max-height:2.9em;overflow:hidden;white-space:pre-line;transition:max-height .24s ease}.boat-title h2 .prop{margin-inline-start:.35em}@media(prefers-reduced-motion:reduce){.excerpt{transition:none}}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.gallery img,.missing,.unused{width:100%;aspect-ratio:5/4;height:auto;object-fit:cover;display:block}
+*{box-sizing:border-box}body{background:white;color:#000;font:15px/1.45 Arial,sans-serif;margin:32px auto;padding:0 20px;max-width:1120px}h1{font:600 30px Georgia,serif;margin:0 0 6px}.intro{margin:0 0 16px}
+header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-bottom:16px;border-bottom:2px solid #657782}select,button{font:inherit}select{background:white;border:1px solid #aab3ba;border-radius:3px;padding:6px}output{margin-left:auto;color:#000}
+article{display:grid;grid-template-columns:50px clamp(164px,17vw,182px) minmax(0,1fr) clamp(240px,30vw,330px);align-items:center;gap:9px;height:100px;border-bottom:1px solid #aab4ba}h2,p{margin:0}h2{font-size:16px}small{display:block;color:#000}.line{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.links{display:flex;gap:8px;white-space:nowrap}a,button{color:#000}button{padding:0;border:0;background:none;text-decoration:underline;cursor:pointer}.excerpt{font-size:14px;line-height:1.45;max-height:2.9em;overflow:hidden;white-space:pre-line;transition:max-height .24s ease}.boat-title h2 .prop{margin-inline-start:.35em}@media(prefers-reduced-motion:reduce){.excerpt{transition:none}}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.gallery img,.missing,.unused{width:100%;aspect-ratio:5/4;height:auto;object-fit:cover;display:block}
 .desktop-boat-name{display:none}
  .boat-title h2.line{white-space:normal}
 @media (min-width:680px){
@@ -41,14 +41,23 @@ article{display:grid;grid-template-columns:50px clamp(164px,17vw,182px) minmax(0
  .links{gap:10px;font-size:13px}
  .categories button{padding:5px 8px}
 }
-.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#284856;color:white}.prop{display:inline-block;width:.9em;height:.9em;vertical-align:-.06em;color:#171717}.perf-legend{display:inline-flex;align-items:center;gap:.3em}.boat-title{display:flex;align-items:center;gap:4px}.boat-title h2{min-width:0}.boat-title .prop{flex:none}.hull-label{margin-inline-start:.35em;white-space:nowrap}.suggest{margin:-6px 0 12px}.hull-search{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}.hull-search input{width:9em;font:inherit;padding:5px 8px}.updated{display:inline-block;font:normal 12px Arial,sans-serif}.evidence{flex-basis:100%;display:flex;gap:6px 16px;flex-wrap:wrap}.evidence label{display:inline-flex;align-items:center;gap:3px;cursor:pointer}.weight-legend{display:inline-flex;align-items:center;gap:.3em}@media(max-width:679px){.categories{flex-wrap:nowrap;gap:3px}.categories button{flex:1 1 auto;white-space:nowrap;font-size:clamp(11px,3.4vw,14px);padding:6px 3px}}#lightbox{padding:0;border:0;background:transparent;overflow:visible;max-width:94vw;max-height:90dvh}
+.missing{border:1px solid #a9b2b8;background:white}.unused{visibility:hidden}.categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.categories button{border:1px solid #c0c8cd;padding:6px 12px;text-decoration:none;border-radius:3px}.categories button[aria-pressed=true]{background:#e4e8eb;color:#000}.prop{display:inline-block;width:.9em;height:.9em;vertical-align:-.06em;color:#000}.perf-legend{display:inline-flex;align-items:center;gap:.3em}.boat-title{display:flex;align-items:center;gap:4px}.boat-title h2{min-width:0}.boat-title .prop{flex:none}.hull-label{margin-inline-start:.35em;white-space:nowrap}.suggest{margin:-6px 0 12px}.hull-search{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}.hull-search input{width:9em;font:inherit;padding:5px 8px}.updated{display:inline-block;font:normal 12px Arial,sans-serif}.evidence{flex-basis:100%;display:flex;gap:6px 16px;flex-wrap:wrap}.evidence label{display:inline-flex;align-items:center;gap:3px;cursor:pointer}.weight-legend{display:inline-flex;align-items:center;gap:.3em}@media(max-width:679px){.categories{flex-wrap:nowrap;gap:3px}.categories button{flex:1 1 auto;white-space:nowrap;font-size:clamp(11px,3.4vw,14px);padding:6px 3px}}#lightbox{padding:0;border:0;background:transparent;overflow:visible;max-width:94vw;max-height:90dvh}
 #lightbox::backdrop{background:rgba(10,17,21,.88)}
 #lightbox img{display:block;max-width:94vw;max-height:90dvh;object-fit:contain;cursor:zoom-out}
-#lightbox button{position:absolute;top:6px;right:6px;background:#fff;color:#222;border-radius:50%;width:36px;height:36px;text-decoration:none;font-size:23px}
-.gallery a[href]{cursor:zoom-in}html:has(#lightbox[open]){overflow:hidden}.links{flex-wrap:wrap;row-gap:2px}.gallery a{min-width:0}.gallery a small{font-size:11px;line-height:1.25}.note-actions{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}.note-actions:has(>button[hidden]:only-child){display:none}</style>
+#lightbox button{position:absolute;top:6px;right:6px;background:#fff;color:#000;border-radius:50%;width:36px;height:36px;text-decoration:none;font-size:23px}
+.gallery a[href]{cursor:zoom-in}html:has(#lightbox[open]){overflow:hidden}.links{flex-wrap:wrap;row-gap:2px}.gallery a{min-width:0}.gallery a small{font-size:11px;line-height:1.25}.note-actions{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}.note-actions:has(>button[hidden]:only-child){display:none}
+html,body,input,select,button,a,output,small {color:#000}
+.description {max-width:76ch;font-size:15px}
+.more-notes {margin-top:4px;font-size:14px}
+.more-notes summary {cursor:pointer;text-decoration:underline;width:fit-content}
+.more-content {display:grid;gap:4px;margin-top:4px;max-width:76ch}
+.resource-links {display:flex;flex-wrap:wrap;gap:2px 0;margin:5px 0 0;padding:0;list-style:none;font-size:14px}
+.resource-links li {max-width:100%;margin-inline-end:14px}
+.resource-links a {display:inline-block;padding:3px 0;overflow-wrap:anywhere}
+</style>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="propeller" viewBox="0 0 32 32"><g fill="currentColor"><path id="blade" d="M14 14C16 10 14 7 12 4C11 2 14 1 18 1C24 1 27 5 25 9C23 12 19 14 17 16Z"/><use href="#blade" transform="rotate(120 16 16)"/><use href="#blade" transform="rotate(240 16 16)"/><circle cx="16" cy="16" r="4.5"/></g><circle cx="16" cy="16" r="2" fill="white"/></symbol><symbol id="weight" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M6 8h12l4 14H2z"/></symbol></svg>
 
-<h1>B&amp;B Builder Logs <small class="updated">(last updated <time datetime="2026-12-10">10 Dec. 2026</time>)</small></h1>
+<h1>B&amp;B Builder Logs <small class="updated">(last updated <time datetime="2026-12-11">11 Dec. 2026</time>)</small></h1>
 <p class="intro">Explore boats built from B&amp;B plans and kits through builders’ photos, videos, and accounts from the workshop and the water. <a href="https://forms.gle/RQWB4Fr8MJyc5sxDA">Submit your finished boat</a>. Found a boat we should include? <a href="https://bandbyachtdesigns.com/contact">Send us a message</a> so we can review it for the log.</p>
 <label class="hull-search">Search logs by hull number <input id="hull-search" type="search" inputmode="numeric" placeholder="e.g. 1637"></label>
 <nav class="categories" aria-label="Boat category"></nav><header><label for="design">Boat design</label><select id="design"><option value="">All designs</option></select><output id="count"></output><div class="evidence"><label><input type="checkbox" id="weight-filter"> <span class="weight-legend"><svg class="prop" aria-hidden="true"><use href="#weight"/></svg> Reported weight</span></label><label><input type="checkbox" id="performance-filter"> <span class="perf-legend"><svg class="prop" aria-hidden="true"><use href="#propeller"/></svg> Reported performance</span></label></div></header>
@@ -58,13 +67,15 @@ const select=document.querySelector('select'), main=document.querySelector('main
 function add(parent,tag,text,style){const el=document.createElement(tag);if(text)el.textContent=text;if(style)el.className=style;parent.append(el);return el}
 const previewsRequest=fetch('log-previews.json',{cache:'no-cache'})
  .then(response=>response.json()).catch(()=>({}));
+const notesRequest=fetch('catalog-notes.json',{cache:'no-cache'})
+ .then(response=>response.json()).catch(()=>({}));
 function number(build){return /^\d+$/.test(build.hull)?Number(build.hull):-Infinity}
 const [importedBuilds, updates, additionalBuilds] = await Promise.all(
  ['builds.json','spindrift-updates.json','additional-builds.json'].map(path => fetch(path,{cache:"no-cache"}).then(response => response.json()))
 );
 const builds = importedBuilds.filter(build => build.published !== false);
 for (const entry of [...updates.additions, ...additionalBuilds]) {
- if (!builds.some(build => build.design === entry.design && build.hull === entry.hull)) builds.push(entry);
+ if (entry.published !== false && !builds.some(build => build.design === entry.design && build.hull === entry.hull)) builds.push(entry);
 }
 for (const update of updates.photos) {
  const build = builds.find(entry => entry.design === update.design && entry.hull === update.hull);
@@ -72,11 +83,9 @@ for (const update of updates.photos) {
   build.photoSlots = update.paths;
   build.localPhotos = update.paths;
   if (update.resources) build.resources = [...(build.resources || []), ...update.resources];
-  if (update.imageCaptions) build.imageCaptions = update.imageCaptions;
-  build.comments = [build.comments, update.credit].filter(Boolean).join(' ');
  }
 }
-const previews=await previewsRequest;
+const [previews,catalogNotes]=await Promise.all([previewsRequest,notesRequest]);
 // The initial import was one batch. New records are appended in publication order.
 const recentBuilds = builds.slice(-10).reverse();
 const modelOrder = new Intl.Collator('en', {numeric:true, sensitivity:'base'});
@@ -148,41 +157,8 @@ function render(){
   if(b.name)add(heading,'span',', '+b.name,'desktop-boat-name');
   if(b.name)add(info,'small',b.name,'line').title=b.name;
   if(b.location)add(info,'small',b.location,'location');
-  const preview=previews[b.thread];
-  const links=add(info,'div',null,'links');
   const notes=add(row,'div',null,'notes');
-  const actions=document.createElement('div');
-  actions.className='note-actions';
-  const resources=b.resources||[];
-  const valid=url=>/^https?:\/\//i.test(url);
-  const buildAlbum=valid(b.album)?{label:'Build album',url:b.album}:resources.find(r=>/^(construction|build|shop) album$/i.test(r.label)&&valid(r.url));
-  if(buildAlbum)add(links,'a','Build album').href=buildAlbum.url;
-  const performanceNote=typeof b.performance==='string' ? 'Reported performance: '+b.performance : '';
-  const description=[preview && preview.summary,performanceNote,typeof b.finishedWeight==="string" && b.finishedWeight,b.comments].filter(Boolean).join('\n\n');
-  if(description){
-   const excerpt=add(notes,'p',null,'excerpt');
-   excerpt.append(description);
-   const more=add(actions,'button','Read more');
-   excerpt.id='note-'+main.children.length;
-   more.setAttribute('aria-controls',excerpt.id);
-   more.setAttribute('aria-expanded','false');
-   more.onclick=()=>{
-    const open=more.getAttribute('aria-expanded')==='false';
-    more.setAttribute('aria-expanded',String(open));
-    more.textContent=open?'Show less':'Read more';
-    excerpt.style.maxHeight=open?excerpt.scrollHeight+'px':'';
-   };
-  }
-  const count=preview?.pages;
-  const threadLabel=preview ? preview.label+(count?' · '+count+(count===1?' page':' pages'):'') : 'Build log';
-  const seen=new Set([buildAlbum?.url]);
-  for(const resource of [{label:threadLabel,url:preview?.url||b.thread},{label:'Video',url:b.video},...resources]){
-   if(valid(resource.url)&&!seen.has(resource.url)){
-    add(actions,'a',resource.label).href=resource.url;
-    seen.add(resource.url);
-   }
-  }
-  if(actions.childElementCount)notes.append(actions);
+  renderNotes(notes,b);
   const gallery=add(row,'div',null,'gallery');
   const slots=b.photoSlots||b.localPhotos||[];
   for(const [i,url] of slots.entries()){
@@ -191,20 +167,102 @@ function render(){
    const link=add(gallery,'a');link.href=url;
    const img=add(link,'img');img.loading='lazy';img.alt=(b.name||b.design)+' photo '+(i+1);
    img.onerror=()=>{link.removeAttribute('href');link.replaceChildren();link.className='missing';link.title=label;link.setAttribute('role','img');link.setAttribute('aria-label',label)};
-   if(b.imageCaptions?.[i]){img.alt=b.imageCaptions[i];link.title=img.alt;add(link,'small',img.alt)}
    img.src=url;
   }
  }
- updateReadMore();
 }
-function updateReadMore(){
- for(const note of main.querySelectorAll('.excerpt')){
-  const toggle=note.nextElementSibling.querySelector('button');
-  if(toggle.getAttribute('aria-expanded')==='true'){
-   note.style.maxHeight=note.scrollHeight+'px';
-  }else{
-   toggle.hidden=note.scrollHeight<=2*parseFloat(getComputedStyle(note).lineHeight)+1;
+
+const sourceLabels=new Map([
+ ['Build thread','Messabout build thread'],
+ ['Builder’s website','Builder website'],
+ ['Builder’s blog','Builder blog'],
+ ['Owner’s report','Owner report'],
+ ['Builder’s report','Builder report'],
+ ['Prototype diary','Prototype build diary'],
+ ['Sale listing','Archived sale listing']
+]);
+const allowedLabels=new Set([
+ 'Messabout forum post','Messabout build thread','Launch report','Refit notes',
+ 'Design discussion','Sailing report','Prototype build diary','Archived website',
+ 'Builder website','Photo album','Builder blog','Photo report','Builder document',
+ 'Owner report','Completion report','Builder report','Cruising article','Photo diary',
+ 'Archived build diary','Archived design profile','Archived sale listing','Build album',
+ 'Video','Video series','YouTube channel','Builder website & video series','B&B article','Article'
+]);
+function sourceLabel(url,label){
+ const {hostname,pathname}=new URL(url);
+ if(/^(?:(?:www|m)\.)?youtube\.com$|^youtu\.be$/.test(hostname)){
+  if(/^\/(?:@|channel\/|c\/|user\/)/.test(pathname))return 'YouTube channel';
+  return pathname==='/playlist'||/series/i.test(label)?'Video series':'Video';
+ }
+ const normalized=sourceLabels.get(label)||label;
+ if(allowedLabels.has(normalized))return normalized;
+ if(/(?:build|construction|shop) album/i.test(label))return 'Build album';
+ if(/album/i.test(label)||['photos.google.com','photos.app.goo.gl'].includes(hostname))return 'Photo album';
+ if(/(?:video|footage|start the series)/i.test(label)){
+  if(hostname==='batchelors.net')return 'Builder website & video series';
+  return /series|videos/i.test(label)?'Video series':'Video';
+ }
+ if(hostname==='messing-about.com'||hostname==='www.messing-about.com')return 'Messabout forum post';
+ if(/(?:^|\.)bandbyachtdesigns\.com$/.test(hostname)||hostname==='bandbyachtdesigns.substack.com')return 'B&B article';
+ if(/blog|diary/i.test(label)||/\.(?:blogspot|wordpress)\.com$/.test(hostname))return 'Builder blog';
+ if(/website|dinghy page/i.test(label)||hostname==='batchelors.net')return 'Builder website';
+ return 'Article';
+}
+function boatLinks(boat){
+ const preview=previews[boat.thread];
+ const links=[];
+ const seen=new Set();
+ const candidates=[
+  {url:preview?.url||boat.thread,label:preview?.label,pages:preview?.pages},
+  {url:boat.album,label:'Build album'},
+  {url:boat.video,label:'Video'},
+  ...(boat.resources||[])
+ ];
+ for(const {url,label,pages} of candidates){
+  if(typeof url!=='string'||!URL.canParse(url)||!/^https?:\/\//i.test(url))continue;
+  const parsed=new URL(url);
+  const key=parsed.host.replace(/^www\./,'')+parsed.pathname.replace(/\/$/,'')+parsed.search;
+  if(seen.has(key))continue;
+  seen.add(key);
+  links.push({url,type:sourceLabel(url,label||''),pages});
+ }
+ return links;
+}
+function renderNotes(notes,boat){
+ const key=[boat.design,boat.hull];
+ const notesCopy=catalogNotes[JSON.stringify([...key,boat.thread])]||catalogNotes[JSON.stringify(key)]||{};
+ const sourceLinks=boatLinks(boat);
+ const fallback=sourceLinks.length?'Sources for this boat are linked below. No description is available.':'No information available.';
+ add(notes,'p',boat.description||notesCopy.description||fallback,'description');
+ const extra=[
+  ['Build note',boat.note||notesCopy.note],
+  ['Performance',typeof boat.performance==='string' ? boat.performance : notesCopy.performance],
+  ['Finished weight',typeof boat.finishedWeight==='string' ? boat.finishedWeight : notesCopy.weight],
+  ['Builder testimonial',boat.testimonial]
+ ].filter(([,value])=>value);
+ if(extra.length){
+  const details=add(notes,'details',null,'more-notes');
+  const toggle=add(details,'summary','Read more');
+  details.addEventListener('toggle',()=>{toggle.textContent=details.open?'Read less':'Read more'});
+  const content=add(details,'div',null,'more-content');
+  for(const [label,value] of extra){
+   const paragraph=add(content,'p');
+   add(paragraph,'strong',label+'. ');
+   paragraph.append(value);
   }
+ }
+ if(!sourceLinks.length) return;
+ const links=add(notes,'ul',null,'resource-links');
+ const occurrences=new Map();
+ for(const link of sourceLinks){
+  const count=(occurrences.get(link.type)||0)+1;
+  occurrences.set(link.type,count);
+  const item=add(links,'li');
+  const title=link.type+(count>1?' '+count:'')+(link.pages?' · '+link.pages+(link.pages===1?' page':' pages'):'');
+  const anchor=add(item,'a',title);
+  anchor.href=link.url;
+  anchor.rel='noopener noreferrer';
  }
 }
 const lightbox=document.querySelector('#lightbox');
@@ -242,11 +300,15 @@ main.addEventListener('click',event=>{
 });
 lightbox.addEventListener('click',()=>lightbox.close());
 lightbox.addEventListener('close',()=>fullPhoto.removeAttribute('src'));
-new ResizeObserver(updateReadMore).observe(main);
 
-function saveFilters(){const url=new URL(location);for(const [filter,key] of [[weightFilter,'weight'],[performanceFilter,'performance']]){if(filter.checked)url.searchParams.set(key,'1');else url.searchParams.delete(key)}if(hullSearch.value.trim())url.searchParams.set("hull",hullSearch.value.trim());else url.searchParams.delete("hull");if(recent)url.searchParams.set('view','recent');else url.searchParams.delete('view');if(category)url.searchParams.set("category",category);else url.searchParams.delete("category");if(select.value)url.searchParams.set('design',select.value);else url.searchParams.delete('design');history.replaceState(null,'',url);render()}
-const weightFilter=document.querySelector('#weight-filter'),performanceFilter=document.querySelector('#performance-filter');
-for(const [filter,key] of [[weightFilter,'weight'],[performanceFilter,'performance']]){
+
+function saveFilters(){const url=new URL(location);for(const [filter,key] of filters){if(filter.checked)url.searchParams.set(key,'1');else url.searchParams.delete(key)}if(hullSearch.value.trim())url.searchParams.set("hull",hullSearch.value.trim());else url.searchParams.delete("hull");if(recent)url.searchParams.set('view','recent');else url.searchParams.delete('view');if(category)url.searchParams.set("category",category);else url.searchParams.delete("category");if(select.value)url.searchParams.set('design',select.value);else url.searchParams.delete('design');try { history.replaceState(null,'',url); } catch (error) {
+ if(error.name!=='SecurityError') throw error;
+ }render()}
+const weightFilter=document.querySelector('#weight-filter');
+const performanceFilter=document.querySelector('#performance-filter');
+const filters=[[weightFilter,'weight'],[performanceFilter,'performance']];
+for(const [filter,key] of filters){
  filter.checked=params.get(key)==='1';
  filter.onchange=saveFilters;
 }
