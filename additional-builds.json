@@ -603,7 +603,15 @@
         "url": "https://messing-about.com/forums/threads/spindrift-11n-with-ilca-laser-parts.17021/"
       }
     ],
-    "localPhotos": [],
-    "photoSlots": []
+    "localPhotos": [
+      "photos/spindrift-11n-1683-construction.jpg",
+      "photos/spindrift-11n-1683-nested-on-deck.jpg",
+      "photos/spindrift-11n-1683-finished.jpg"
+    ],
+    "photoSlots": [
+      "photos/spindrift-11n-1683-construction.jpg",
+      "photos/spindrift-11n-1683-nested-on-deck.jpg",
+      "photos/spindrift-11n-1683-finished.jpg"
+    ]
   }
 ]
