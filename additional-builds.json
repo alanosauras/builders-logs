@@ -587,5 +587,23 @@
         "url": "https://www.youtube.com/watch?v=qewCToLpfKE"
       }
     ]
+  },
+  {
+    "design": "Spindrift 11N",
+    "hull": "1683",
+    "category": "Sailboats",
+    "name": null,
+    "location": null,
+    "description": "Built from 4 mm plywood and fiberglass, this nesting dinghy launched in July 2024. The build thread shares construction photos and tips, and a follow-up covers the Laser/ILCA rig.",
+    "thread": "https://messing-about.com/forums/threads/spindrift-11n-1683-build-photos-tips.16901/",
+    "finishedWeight": "The builder reported about 40 kg (88 lb) at completion.",
+    "resources": [
+      {
+        "label": "Laser rig follow-up",
+        "url": "https://messing-about.com/forums/threads/spindrift-11n-with-ilca-laser-parts.17021/"
+      }
+    ],
+    "localPhotos": [],
+    "photoSlots": []
   }
 ]
