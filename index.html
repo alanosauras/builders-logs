@@ -189,10 +189,23 @@ const allowedLabels=new Set([
  'Archived build diary','Archived design profile','Archived sale listing','Build album',
  'Video','Video series','Laser rig follow-up','YouTube channel','Builder website & video series','B&B article','Article'
 ]);
+const videoLabels=new Set([
+ "Capsize and recovery",
+ "Side reentry",
+ "Recovery with two aboard",
+ "Boat tour",
+ "Standing-lug rig under sail",
+ "Build video · Part 2",
+ "Build video · Part 3",
+ "Build video · Part 4",
+ "Dinghy build",
+ "Splash test"
+]);
 function sourceLabel(url,label){
  const {hostname,pathname}=new URL(url);
  if(/^(?:(?:www|m)\.)?youtube\.com$|^youtu\.be$/.test(hostname)){
   if(/^\/(?:@|channel\/|c\/|user\/)/.test(pathname))return 'YouTube channel';
+  if(videoLabels.has(label))return label;
   return pathname==='/playlist'||/series/i.test(label)?'Video series':'Video';
  }
  const normalized=sourceLabels.get(label)||label;

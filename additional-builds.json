@@ -116,6 +116,18 @@
       {
         "label": "Start the series",
         "url": "https://www.youtube.com/watch?v=Q7UnFk-sg9E"
+      },
+      {
+        "label": "Build video · Part 2",
+        "url": "https://www.youtube.com/watch?v=g5fkP1ClxqE"
+      },
+      {
+        "label": "Build video · Part 3",
+        "url": "https://www.youtube.com/watch?v=dgZHf2VZlRk"
+      },
+      {
+        "label": "Build video · Part 4",
+        "url": "https://www.youtube.com/watch?v=wE5AgDayNR0"
       }
     ]
   },
@@ -555,6 +567,18 @@
       {
         "label": "Launch report",
         "url": "https://sundogboatbuilding.blogspot.com/2014/08/launch-of-spindrift-10.html"
+      },
+      {
+        "label": "Capsize and recovery",
+        "url": "https://www.youtube.com/watch?v=m9bsr7RT_H4"
+      },
+      {
+        "label": "Side reentry",
+        "url": "https://www.youtube.com/watch?v=cMLL5q8M4N4"
+      },
+      {
+        "label": "Recovery with two aboard",
+        "url": "https://www.youtube.com/watch?v=ah3HCGJfb4U"
       }
     ]
   },
@@ -613,5 +637,25 @@
       "photos/spindrift-11n-1683-nested-on-deck.jpg",
       "photos/spindrift-11n-1683-finished.jpg"
     ]
+  },
+  {
+    "design": "Spindrift 9N",
+    "hull": "unkn1",
+    "category": "Sailboats",
+    "name": null,
+    "location": "Mindelo, Cape Verde",
+    "description": "WhiteSpotPirates built a modified 9-foot nesting Spindrift in Mindelo after their tender was stolen. One video follows the plywood build, and the second shows the finished dinghy’s splash test.",
+    "resources": [
+      {
+        "label": "Dinghy build",
+        "url": "https://www.youtube.com/watch?v=uP_Q59JJR_8"
+      },
+      {
+        "label": "Splash test",
+        "url": "https://www.youtube.com/watch?v=fbjphUqhFTg"
+      }
+    ],
+    "localPhotos": [],
+    "photoSlots": []
   }
 ]
