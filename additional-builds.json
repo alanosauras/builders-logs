@@ -657,5 +657,28 @@
     ],
     "localPhotos": [],
     "photoSlots": []
+  },
+  {
+    "design": "Ocracoke 20 B",
+    "hull": "111",
+    "category": "Powerboats",
+    "name": "The Good Job",
+    "location": "Wellfleet, MA, USA",
+    "description": "This Ocracoke 20 B was launched in August 2023 with a pilothouse of the builder's own design (not a B&B design). The builders report that she runs great at around 24 knots and will do 30 in smooth water with a 90 hp outboard.",
+    "note": "The builders say the wheelhouse adds a bit of weight and windage, as does the fishing gear they stow aboard. About 70 hours on the motor in 2025.",
+    "thread": null,
+    "album": "https://photos.app.goo.gl/18swmPFogtQPMxTq7",
+    "video": null,
+    "photoSlots": [
+      "photos/ocracoke-20-b-111-planked-hull.webp",
+      "photos/ocracoke-20-b-111-pilothouse.webp",
+      "photos/ocracoke-20-b-111-afloat.webp"
+    ],
+    "localPhotos": [
+      "photos/ocracoke-20-b-111-planked-hull.webp",
+      "photos/ocracoke-20-b-111-pilothouse.webp",
+      "photos/ocracoke-20-b-111-afloat.webp"
+    ],
+    "performance": true
   }
 ]
