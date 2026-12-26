@@ -680,5 +680,26 @@
       "photos/ocracoke-20-b-111-afloat.webp"
     ],
     "performance": true
+  },
+  {
+    "design": "Amanda",
+    "hull": "95",
+    "category": "Sailboats",
+    "name": null,
+    "location": null,
+    "description": "Built at the B&B workshop in Bayboro. The album follows the build from joining the hull panels to paint.",
+    "thread": null,
+    "album": "https://photos.app.goo.gl/wi4ZxU6vSdvnTUZe9",
+    "video": null,
+    "photoSlots": [
+      "photos/amanda-95-hull-together.webp",
+      "photos/amanda-95-glassed.webp",
+      "photos/amanda-95-painted.webp"
+    ],
+    "localPhotos": [
+      "photos/amanda-95-hull-together.webp",
+      "photos/amanda-95-glassed.webp",
+      "photos/amanda-95-painted.webp"
+    ]
   }
 ]
